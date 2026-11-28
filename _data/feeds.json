@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28T19:22:29Z",
-  "cutoff": "2026-10-29T19:22:24Z",
+  "generated": "2026-11-28T20:22:07Z",
+  "cutoff": "2026-10-29T20:22:02Z",
   "feed_count": 104,
-  "item_count": 276,
+  "item_count": 275,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.4.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.4.0",
+      "published": "2026-11-28T19:43:40Z",
+      "preview": "45.4.0 (2026-11-28) Features deps: update renovate-base-image to v14.2.0 (main) ( #48481 ) ( 9bf2a5d )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.3.3",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.3.3",
@@ -139,14 +147,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.1.0",
       "published": "2026-11-26T17:46:19Z",
       "preview": "45.1.0 (2026-11-26) Features deps: update renovate-base-image to v14.1.0 (main) ( #48435 ) ( d75307e )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.0.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.0.2",
-      "published": "2026-11-26T17:13:05Z",
-      "preview": "45.0.2 (2026-11-26) Build System deps: update dependency minimatch to v11.0.9 (main) ( #48433 ) ( 0659263 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -2219,14 +2219,6 @@
       "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.5",
       "published": "2026-10-29T21:42:59Z",
       "preview": "1.13.5",
-      "source": "OpenTofu releases",
-      "category": "Infrastructure as Code"
-    },
-    {
-      "title": "v1.12.11",
-      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.11",
-      "published": "2026-10-29T19:37:42Z",
-      "preview": "BUG FIXES: Fixed panic when provided invalid state encryption configuration. ( #4784 )",
       "source": "OpenTofu releases",
       "category": "Infrastructure as Code"
     }
