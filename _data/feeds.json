@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28T17:22:15Z",
-  "cutoff": "2026-10-29T17:22:09Z",
+  "generated": "2026-11-28T19:22:29Z",
+  "cutoff": "2026-10-29T19:22:24Z",
   "feed_count": 104,
-  "item_count": 277,
+  "item_count": 276,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.3.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.3.3",
+      "published": "2026-11-28T18:48:37Z",
+      "preview": "45.3.3 (2026-11-28) Miscellaneous Chores deps: update dependency npm-run-all2 to v9.1.0 (main) ( #48472 ) ( 317eb07 ) deps: update dependency oxlint-tsgolint to v7.0.2008 (main) ( #48475 ) ( 82bb454 ) deps: update jdx/jactionlint action to v2.7.0 (main) ( #48474 ) ( bf2a28d ) deps: update jdx/mise-action action to v5.4.0 (main) ( #48480 ) ( eac8c93 ) Build System deps: update dependency @yarnpkg/core to v4.9.3 (main) ( #48479 ) ( 52d0b8d )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "1.19.2",
       "url": "https://github.com/pypa/pipx/releases/tag/1.19.2",
@@ -139,14 +147,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.0.2",
       "published": "2026-11-26T17:13:05Z",
       "preview": "45.0.2 (2026-11-26) Build System deps: update dependency minimatch to v11.0.9 (main) ( #48433 ) ( 0659263 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.0.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.0.1",
-      "published": "2026-11-26T16:54:30Z",
-      "preview": "45.0.1 (2026-11-26) Build System deps: update dependency glob to v14.0.6 (main) ( #48432 ) ( cc503c6 ) Continuous Integration don't fail dry-run-major when a major is already pending on the base ( #48430 ) ( 9cba15e ), closes #48429 only allow major bump from next-major when targeting main ( #48429 ) ( ada36fb )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -2227,14 +2227,6 @@
       "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.11",
       "published": "2026-10-29T19:37:42Z",
       "preview": "BUG FIXES: Fixed panic when provided invalid state encryption configuration. ( #4784 )",
-      "source": "OpenTofu releases",
-      "category": "Infrastructure as Code"
-    },
-    {
-      "title": "v1.13.4",
-      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.4",
-      "published": "2026-10-29T18:35:38Z",
-      "preview": "1.13.4",
       "source": "OpenTofu releases",
       "category": "Infrastructure as Code"
     }
