@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T02:27:14Z",
-  "cutoff": "2026-10-30T02:27:07Z",
+  "generated": "2026-11-29T12:27:17Z",
+  "cutoff": "2026-10-30T12:27:11Z",
   "feed_count": 104,
   "item_count": 270,
   "categories": [
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.11.15",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.11.15",
+      "published": "2026-11-29T12:22:14Z",
+      "preview": "(backend) breaking remove the ubi backend by @jdx in [ #1616 …",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.11.15",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.11.15",
+      "published": "2026-11-29T12:21:24Z",
+      "preview": "Release mise-oci 2026.11.15",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.11.15",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.11.15",
+      "published": "2026-11-29T12:21:05Z",
+      "preview": "Release mise-system 2026.11.15",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.11.15",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.11.15",
+      "published": "2026-11-29T12:20:46Z",
+      "preview": "Release vfox 2026.11.15",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.11.15",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.11.15",
+      "published": "2026-11-29T12:20:28Z",
+      "preview": "Release mise-system-packages 2026.11.15",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.11.15",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.11.15",
+      "published": "2026-11-29T12:20:09Z",
+      "preview": "Release mise-ui 2026.11.15",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.11.15",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.11.15",
+      "published": "2026-11-29T12:19:52Z",
+      "preview": "Release mise-util 2026.11.15",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.11.15",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.11.15",
+      "published": "2026-11-29T12:19:34Z",
+      "preview": "Release mise-sigstore 2026.11.15",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.11.15",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.11.15",
+      "published": "2026-11-29T12:19:17Z",
+      "preview": "Release mise-settings 2026.11.15",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-lsp-v2026.11.2",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-lsp-v2026.11.2",
+      "published": "2026-11-29T12:18:42Z",
+      "preview": "Release mise-lsp 2026.11.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "45.4.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.4.0",
@@ -319,30 +399,6 @@
       "category": "System"
     },
     {
-      "title": "v2026.11.14: Experimental cache.sandbox for cached tasks",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.11.14",
-      "published": "2026-11-24T11:00:43Z",
-      "preview": "Cached tasks can now run in an experimental Linux sandbox. The sandbox blocks reads and writes that the task's cache declaration doesn't cover, so the task fails instead of storing a wrong result. mise hook-env , mise env and mise ls also run faster in projects with many tools. Added cache.sandbox for cached tasks (experimental, enforced on Linux only). A cached task is only correct if everything that affects its result is part of the cache key. With cache.sandbox = true , mise uses Landlock to restrict the task to its cache declaration. A read or write outside that declaration now makes the t",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-daemons-v2026.11.14",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.11.14",
-      "published": "2026-11-24T09:24:56Z",
-      "preview": "Release mise-daemons 2026.11.14",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.11.14",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.11.14",
-      "published": "2026-11-24T09:24:39Z",
-      "preview": "Release mise-oci 2026.11.14",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "2.11.3",
       "url": "https://github.com/composer/composer/releases/tag/2.11.3",
       "published": "2026-11-24T09:24:30Z",
@@ -351,68 +407,12 @@
       "category": "PHP"
     },
     {
-      "title": "mise-system-v2026.11.14",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.11.14",
-      "published": "2026-11-24T09:24:23Z",
-      "preview": "Release mise-system 2026.11.14",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "2.2.33",
       "url": "https://github.com/composer/composer/releases/tag/2.2.33",
       "published": "2026-11-24T09:24:06Z",
       "preview": "Security: Fixed code execution when running Composer in an untrusted project with a crafted vendor directory, bypassing the fix for CVE-2024-24821 ( GHSA-374h-4mh9-7rpm ) Security: Fixed package metadata such as descriptions, support/funding links and license names being rendered as console markup, an invalid style tag in them could also make show , licenses , audit and even install / update fail ( #13293 ) Security: Sanitize URL-embedded credentials in RemoteFilesystem error messages ( #13267 ) Fixed a crash on PHP < 5.5 on Windows when downloading over HTTPS with curl ( #13277 ) Full Changel",
       "source": "Composer releases",
       "category": "PHP"
-    },
-    {
-      "title": "vfox-v2026.11.14",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.11.14",
-      "published": "2026-11-24T09:24:05Z",
-      "preview": "Release vfox 2026.11.14",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.11.14",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.11.14",
-      "published": "2026-11-24T09:23:49Z",
-      "preview": "Release mise-system-packages 2026.11.14",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.11.14",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.11.14",
-      "published": "2026-11-24T09:23:32Z",
-      "preview": "Release mise-ui 2026.11.14",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.11.14",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.11.14",
-      "published": "2026-11-24T09:23:15Z",
-      "preview": "Release mise-util 2026.11.14",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.11.14",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.11.14",
-      "published": "2026-11-24T09:22:58Z",
-      "preview": "Release mise-sigstore 2026.11.14",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.11.14",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.11.14",
-      "published": "2026-11-24T09:22:43Z",
-      "preview": "Release mise-settings 2026.11.14",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "Security incident on hex.pm",
