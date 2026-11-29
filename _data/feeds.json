@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-29T22:22:16Z",
-  "cutoff": "2026-10-30T22:22:10Z",
+  "generated": "2026-11-29T23:22:29Z",
+  "cutoff": "2026-10-30T23:22:23Z",
   "feed_count": 104,
-  "item_count": 270,
+  "item_count": 271,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v12.25.1",
+      "title": "pnpm 12.25.1",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v12.25.1",
-      "published": "2026-11-29T21:25:01Z",
-      "preview": "=v12.25.1",
+      "published": "2026-11-29T22:40:44Z",
+      "preview": "Patch Changes A crate installed globally with rustup can now run cargo and rustc outside a Rust project. pnpm sets stable as the default toolchain of the rustup it installs. cargo dylint failed with \"Could not find git dependency root\" before it had built its lint library. Add the crate again to fix an existing install. Platinum Sponsors Gold Sponsors",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
@@ -211,6 +211,14 @@
       "url": "https://pnpm.io/blog/releases/12.25.0",
       "published": "2026-11-29T00:00:00Z",
       "preview": "This release lets pnpm add -g crate: and pnx crate: build and run Rust crates, lets pnpm pack take package specs, and adds dotted keys to pnpm config set. pnpm patch-commit now records changes to binary files. The release carries security fixes. pnpm now refuses a tarball, git, or...",
+      "source": "pnpm Blog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "pnpm 12.25.1",
+      "url": "https://pnpm.io/blog/releases/12.25.1",
+      "published": "2026-11-29T00:00:00Z",
+      "preview": null,
       "source": "pnpm Blog",
       "category": "JavaScript"
     },
