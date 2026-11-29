@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T15:22:26Z",
-  "cutoff": "2026-10-30T15:22:21Z",
+  "generated": "2026-11-29T16:22:27Z",
+  "cutoff": "2026-10-30T16:22:21Z",
   "feed_count": 104,
   "item_count": 268,
   "categories": [
@@ -23,12 +23,92 @@
   ],
   "items": [
     {
-      "title": "v2026.11.15",
+      "title": "v2026.11.15: Broad security hardening, ubi backend removed, and trust on typed commands",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.11.15",
-      "published": "2026-11-29T12:22:14Z",
-      "preview": "(backend) breaking remove the ubi backend by @jdx in [ #1616 …",
+      "published": "2026-11-29T15:38:23Z",
+      "preview": "Most of this release is security hardening. mise now checks more strictly what an untrusted checkout, a lockfile, a download host or a plugin can make it do, and the ubi: backend has been removed. A mise command you type in a project on a terminal now trusts that project's config instead of prompting. New features include mise trust --worktrees , a node option for npm: tools, global Git config, LaunchDaemons and per-host template values in bootstrap, and best-effort FreeBSD binaries. Many of the security fixes fail closed: an install or mise lock that used to go ahead quietly can now stop with",
       "source": "mise releases",
       "category": "Multi-language"
+    },
+    {
+      "title": "@verdaccio/tarball@14.0.0-next-9.47",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Ftarball%4014.0.0-next-9.47",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "@verdaccio/test-helper@5.0.0-next-9.48",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Ftest-helper%405.0.0-next-9.48",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "@verdaccio/ui-theme@9.0.0-next-9.47",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Fui-theme%409.0.0-next-9.47",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "@verdaccio/url@14.0.0-next-9.47",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Furl%4014.0.0-next-9.47",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "@verdaccio/web@9.0.0-next-9.47",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Fweb%409.0.0-next-9.47",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio-audit@14.0.0-next-9.47",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-audit%4014.0.0-next-9.47",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio-auth-memory@14.0.0-next-9.47",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-auth-memory%4014.0.0-next-9.47",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio-htpasswd@14.0.0-next-9.47",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-htpasswd%4014.0.0-next-9.47",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio-memory@14.0.0-next-9.47",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-memory%4014.0.0-next-9.47",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio@9.0.0-next-9.47",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio%409.0.0-next-9.47",
+      "published": "2026-11-29T15:30:06Z",
+      "preview": "chore: update versions (next-9) ( #6509 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
     },
     {
       "title": "mise-oci-v2026.11.15",
@@ -821,86 +901,6 @@
       "preview": "Today the RubyGems team released Gemstash 2.9.0, which fixes 8 security vulnerabilities affecting earlier versions. The most serious one is an unauthenticated remote code execution bug, rated Critical with a CVSS v4.0 score of 10.0. If you run Gemstash anywhere, please upgrade to 2.9.0 right away, or turn the service off until you can. What is Gemstash and how does it relate to the RubyGems CLI and RubyGems.org? Gemstash is a small Ruby server that sits between RubyGems and Bundler clients and an upstream gem source, which is RubyGems.org by default. It caches gems so installs are faster and k",
       "source": "RubyGems Blog",
       "category": "Ruby"
-    },
-    {
-      "title": "@verdaccio/tarball@14.0.0-next-9.46",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Ftarball%4014.0.0-next-9.46",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@verdaccio/test-helper@5.0.0-next-9.47",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Ftest-helper%405.0.0-next-9.47",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@verdaccio/ui-theme@9.0.0-next-9.46",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Fui-theme%409.0.0-next-9.46",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@verdaccio/url@14.0.0-next-9.46",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Furl%4014.0.0-next-9.46",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@verdaccio/web@9.0.0-next-9.46",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Fweb%409.0.0-next-9.46",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-audit@14.0.0-next-9.46",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-audit%4014.0.0-next-9.46",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-auth-memory@14.0.0-next-9.46",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-auth-memory%4014.0.0-next-9.46",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-htpasswd@14.0.0-next-9.46",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-htpasswd%4014.0.0-next-9.46",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-memory@14.0.0-next-9.46",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-memory%4014.0.0-next-9.46",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio@9.0.0-next-9.46",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio%409.0.0-next-9.46",
-      "published": "2026-11-18T21:27:56Z",
-      "preview": "chore: update versions (next-9) ( #6477 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
     },
     {
       "title": "Stricter checks for uploaded distributions on PyPI",
