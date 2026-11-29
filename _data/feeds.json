@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-29T12:27:17Z",
-  "cutoff": "2026-10-30T12:27:11Z",
+  "generated": "2026-11-29T14:22:39Z",
+  "cutoff": "2026-10-30T14:22:32Z",
   "feed_count": 104,
-  "item_count": 270,
+  "item_count": 269,
   "categories": [
     ".NET",
     "C/C++",
@@ -2173,14 +2173,6 @@
       "preview": "The Gradle team is excited to announce Gradle 9.9.0 RC1. Here are the highlights of this release: Performance improvements for Kotlin DSL compilation Test filtering for non-method JUnit Platform tests Wrapper settings preserved on upgrade Predefined groups in the Problems API Read the Release Notes We would like to thank the following community members for their contributions to this release of Gradle: devareddy05 , DragonFSKY , fru1tworld , Ivan Khanas , Jeremy Schoemaker , John Burns , Labh R Jethe , monkey , Nelson Osacky , Roberto Perez Alcolea , Róbert Papp , SeungTaek Lim , Stefan Oehme ",
       "source": "Gradle releases",
       "category": "Maven"
-    },
-    {
-      "title": "2.11.1",
-      "url": "https://github.com/composer/composer/releases/tag/2.11.1",
-      "published": "2026-10-30T14:17:07Z",
-      "preview": "Added a warning when the cache dir is on a Windows drive while running in WSL, as this makes filesystem operations very slow ( #13175 ) Fixed GitLab CI job tokens failing to authenticate against the GitLab Composer package registry, which requires HTTP Basic auth rather than the JOB-TOKEN header ( #13180 ) Fixed every update aborting with a SecurityException when a PHP extension reports a name that is not a valid platform package name ( #13184 ) Fixed require and remove dropping empty require / require-dev / repositories keys from composer.json when the command had not emptied them itself ( #1",
-      "source": "Composer releases",
-      "category": "PHP"
     }
   ]
 }
