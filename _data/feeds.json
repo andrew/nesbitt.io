@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T23:22:29Z",
-  "cutoff": "2026-10-30T23:22:23Z",
+  "generated": "2026-11-30T04:27:28Z",
+  "cutoff": "2026-10-31T04:27:23Z",
   "feed_count": 104,
   "item_count": 271,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-11-30T03:57:53Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
     {
       "title": "pnpm 12.25.1",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v12.25.1",
@@ -373,14 +381,6 @@
       "preview": "This release adds pnpm audit deprecations and pnpm audit engines, moves install warnings into a checks footer above Done in, and lets global installs link approved agent skills. It carries a security fix: pnpm now reads every package tarball the way npm does, or refuses it. pnpm approve ...",
       "source": "pnpm Blog",
       "category": "JavaScript"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-11-25T15:19:13Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "v0.406.0",
