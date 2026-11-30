@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-30T15:23:30Z",
-  "cutoff": "2026-10-31T15:22:55Z",
+  "generated": "2026-11-30T16:24:50Z",
+  "cutoff": "2026-10-31T16:24:43Z",
   "feed_count": 104,
-  "item_count": 286,
+  "item_count": 288,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v0.407.0",
+      "url": "https://github.com/dependabot/dependabot-core/releases/tag/v0.407.0",
+      "published": "2026-11-30T16:07:00Z",
+      "preview": "What's Changed JavaScript and TypeScript npm_and_yarn: keep escaped backslashes when updating package.json by @v-sachin-sandhu in #16964 npm: treat a non-object engines value in package.json as absent by @v-sachin-sandhu in #16875 hex: use public Mix task for update checks by @jeffwidman in #15814 Python Pass index_urls when updating uncompiled requirement files by @koenvincent in #16961 uv: compare hash counts with the same version of a package by @v-sachin-sandhu in #16899 Elixir hex: use public Mix tasks for lockfile updates by @jeffwidman in #15813 hex: finalize parser helper transport by ",
+      "source": "Dependabot Core releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "2.35.0 (30-Nov-2026)",
+      "url": "https://github.com/conan-io/conan/releases/tag/2.35.0",
+      "published": "2026-11-30T16:05:30Z",
+      "preview": "Feature: Skip thread pool creation for downloads and uploads of a single package or with parallel set to 1. ( #20562 ) Feature: Improve the look and feel of the conan graph info --format=html output. ( #20548 ) Feature: Cache the compiled Jinja2 templates of most generators for a faster generate() . ( #20538 ) Feature: Support GCC 13.5 and intel-cc 2026.2 in settings.yml . ( #20537 ) Feature: Support iOS 26.7 and 27.1, and version 27.2 of macOS, iOS, watchOS, tvOS and visionOS. ( #20536 ) Feature: Validate the Xcode integrations with the JSON project format ( .xcproj ) introduced in Xcode 27.2",
+      "source": "Conan releases",
+      "category": "C/C++"
+    },
+    {
+      "title": "45.6.2",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.6.2",
+      "published": "2026-11-30T15:46:41Z",
+      "preview": "45.6.2 (2026-11-30) Build System deps: update dependency cronstrue to v3.44.0 (main) ( #48502 ) ( 741a54a )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "v1.13.11",
       "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11",
@@ -365,14 +389,6 @@
       "preview": "The Gradle team is excited to announce Gradle 9.9.3. Here are the highlights of this release: Performance improvements for Kotlin DSL compilation Test filtering for non-method JUnit Platform tests Wrapper settings preserved on upgrade Predefined groups in the Problems API Read the Release Notes We would like to thank the following community members for their contributions to this release of Gradle: Aurimas , devareddy05 , DragonFSKY , fru1tworld , Ivan Khanas , Jeremy Schoemaker , John Burns , Labh R Jethe , Marcin Mycek , monkey , Nelson Osacky , Roberto Perez Alcolea , Róbert Papp , SeungTae",
       "source": "Gradle releases",
       "category": "Maven"
-    },
-    {
-      "title": "45.3.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.3.0",
-      "published": "2026-11-27T14:48:13Z",
-      "preview": "45.3.0 (2026-11-27) Features presets/default: treat more production depTypes as fix in :semanticPrefixFixDepsChoreOthers ( #48458 ) ( faf868e ), closes #48456",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "7.0.17",
