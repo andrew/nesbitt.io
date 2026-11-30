@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-30T08:29:49Z",
-  "cutoff": "2026-10-31T08:29:44Z",
+  "generated": "2026-11-30T09:28:32Z",
+  "cutoff": "2026-10-31T09:28:26Z",
   "feed_count": 104,
-  "item_count": 271,
+  "item_count": 273,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2.29.8",
+      "url": "https://github.com/pdm-project/pdm/releases/tag/2.29.8",
+      "published": "2026-11-30T09:07:05Z",
+      "preview": "Features & Improvements Retain dependency extra markers in lockfiles and evaluate them against the parent package's extras when traversing dependencies. ( #2638 ) Allow specifying lock targets in pyproject.toml via tool.pdm.lock.targets . ( #3188 ) Add python.auto_install config (env var PDM_PYTHON_AUTO_INSTALL ) to disable automatically installing a Python interpreter when no matching one is found. ( #4022 ) Bug Fixes Stop the HTTP cache from being cleared every time a client is created, which made concurrent hash fetching fail and left packages without files in pdm.lock and exported pylock.t",
+      "source": "PDM releases",
+      "category": "Python"
+    },
+    {
+      "title": "7.0.18",
+      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.18",
+      "published": "2026-11-30T08:53:23Z",
+      "preview": "What's Changed bundle/cleanup: skip formulae removed from core by @hyuraku in #24822 benchmark: read hyperfine 2 JSON exports by @krehel in #24825 List official tap items once by @krehel in #24833 rubocops/lines: split class_inheritance, add correction by @cho-m in #24834 Record attestation distribution contract by @MikeMcQuaid in #24831 Fix cask xattr copying with sudo by @MikeMcQuaid in #24832 brew.sh: force Ruby only for the current command by @krehel in #24837 Expose cask runners separately from syntax jobs by @MikeMcQuaid in #24826 Detect changed packages with brew test-bot by @MikeMcQuai",
+      "source": "Homebrew releases",
+      "category": "System"
+    },
     {
       "title": "45.5.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.5.0",
