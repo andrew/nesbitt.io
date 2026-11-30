@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T09:28:32Z",
-  "cutoff": "2026-10-31T09:28:26Z",
+  "generated": "2026-11-30T10:24:18Z",
+  "cutoff": "2026-10-31T10:24:11Z",
   "feed_count": 104,
   "item_count": 273,
   "categories": [
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.11.16",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.11.16",
+      "published": "2026-11-30T09:29:59Z",
+      "preview": "(bootstrap) install Xcode Command Line Tools headlessly with [b…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.11.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.11.16",
+      "published": "2026-11-30T09:29:05Z",
+      "preview": "Release mise-oci 2026.11.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.11.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.11.16",
+      "published": "2026-11-30T09:28:47Z",
+      "preview": "Release mise-system 2026.11.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.11.16",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.11.16",
+      "published": "2026-11-30T09:28:27Z",
+      "preview": "Release vfox 2026.11.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.11.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.11.16",
+      "published": "2026-11-30T09:28:07Z",
+      "preview": "Release mise-system-packages 2026.11.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.11.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.11.16",
+      "published": "2026-11-30T09:27:47Z",
+      "preview": "Release mise-ui 2026.11.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.11.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.11.16",
+      "published": "2026-11-30T09:27:28Z",
+      "preview": "Release mise-util 2026.11.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.11.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.11.16",
+      "published": "2026-11-30T09:27:08Z",
+      "preview": "Release mise-sigstore 2026.11.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.11.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.11.16",
+      "published": "2026-11-30T09:26:49Z",
+      "preview": "Release mise-settings 2026.11.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-tls-v2026.11.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-tls-v2026.11.0",
+      "published": "2026-11-30T09:25:46Z",
+      "preview": "Release mise-tls 2026.11.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "v2.29.8",
       "url": "https://github.com/pdm-project/pdm/releases/tag/2.29.8",
@@ -85,14 +165,6 @@
       "preview": "This release candidate is expected to be the last before the Maven 4.0.0 GA release, which we aim to publish in the coming weeks, pending community feedback. 🚀 New features and improvements Log API enhancements and mojo MDC ( #12690 ) @gnodet Optimize reactor sort and phase comparator performance ( #12901 ) @gnodet Add AsyncDrainWriter to eliminate PrintWriter lock contention ( #12892 ) @gnodet Add validation for Plexus-based plugin dependency injection ( #12649 ) @slawekjaranowski 🔧 Maintenance Externalize default lifecycle plugin versions to POM properties ( #13137 ) @gnodet 🐛 Bug Fixes Impr",
       "source": "Maven releases",
       "category": "Maven"
-    },
-    {
-      "title": "v2026.11.15: Broad security hardening, ubi backend removed, and trust on typed commands",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.11.15",
-      "published": "2026-11-29T15:38:23Z",
-      "preview": "Most of this release is security hardening. mise now checks more strictly what an untrusted checkout, a lockfile, a download host or a plugin can make it do, and the ubi: backend has been removed. A mise command you type in a project on a terminal now trusts that project's config instead of prompting. New features include mise trust --worktrees , a node option for npm: tools, global Git config, LaunchDaemons and per-host template values in bootstrap, and best-effort FreeBSD binaries. Many of the security fixes fail closed: an install or mise lock that used to go ahead quietly can now stop with",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "@verdaccio/tarball@14.0.0-next-9.47",
@@ -173,78 +245,6 @@
       "preview": "chore: update versions (next-9) ( #6509 )",
       "source": "Verdaccio releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "mise-oci-v2026.11.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.11.15",
-      "published": "2026-11-29T12:21:24Z",
-      "preview": "Release mise-oci 2026.11.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.11.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.11.15",
-      "published": "2026-11-29T12:21:05Z",
-      "preview": "Release mise-system 2026.11.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.11.15",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.11.15",
-      "published": "2026-11-29T12:20:46Z",
-      "preview": "Release vfox 2026.11.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.11.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.11.15",
-      "published": "2026-11-29T12:20:28Z",
-      "preview": "Release mise-system-packages 2026.11.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.11.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.11.15",
-      "published": "2026-11-29T12:20:09Z",
-      "preview": "Release mise-ui 2026.11.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.11.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.11.15",
-      "published": "2026-11-29T12:19:52Z",
-      "preview": "Release mise-util 2026.11.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.11.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.11.15",
-      "published": "2026-11-29T12:19:34Z",
-      "preview": "Release mise-sigstore 2026.11.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.11.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.11.15",
-      "published": "2026-11-29T12:19:17Z",
-      "preview": "Release mise-settings 2026.11.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-lsp-v2026.11.2",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-lsp-v2026.11.2",
-      "published": "2026-11-29T12:18:42Z",
-      "preview": "Release mise-lsp 2026.11.2",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "pnpm 12.25.0",
