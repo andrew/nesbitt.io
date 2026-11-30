@@ -7,6 +7,7 @@ tags:
   - git-pkgs
   - github-actions
   - supply-chain
+  - announcement
 at_uri: "at://did:plc:q3moczhdry2263q35ffqqzs5/site.standard.document/3mnklpluntz2m"
 ---
 

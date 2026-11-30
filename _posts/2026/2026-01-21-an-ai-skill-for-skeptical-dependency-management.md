@@ -6,6 +6,7 @@ description: "A skill that makes Claude Code evaluate packages before suggesting
 tags:
   - package-managers
   - tools
+  - announcement
 at_uri: "at://did:plc:q3moczhdry2263q35ffqqzs5/site.standard.document/3mnklpfwyi72e"
 ---
 

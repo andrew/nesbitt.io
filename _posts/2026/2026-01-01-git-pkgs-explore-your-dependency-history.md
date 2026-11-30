@@ -8,6 +8,7 @@ tags:
   - git
   - tools
   - git-pkgs
+  - announcement
 at_uri: "at://did:plc:q3moczhdry2263q35ffqqzs5/site.standard.document/3mnklpd6w4p2e"
 ---
 

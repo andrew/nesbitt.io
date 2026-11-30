@@ -7,6 +7,7 @@ tags:
   - security
   - tools
   - ai
+  - announcement
 at_uri: "at://did:plc:q3moczhdry2263q35ffqqzs5/site.standard.document/3mp4pn75fkp2t"
 ---
 
