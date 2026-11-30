@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T16:24:50Z",
-  "cutoff": "2026-10-31T16:24:43Z",
+  "generated": "2026-11-30T17:23:21Z",
+  "cutoff": "2026-10-31T17:22:29Z",
   "feed_count": 104,
   "item_count": 288,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.6.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.6.3",
+      "published": "2026-11-30T17:18:53Z",
+      "preview": "45.6.3 (2026-11-30) Bug Fixes manager/gleam: extract table dependencies and skip path and git ones ( #48443 ) ( ef7815c ) platform/github: restore fresh branch when reopening autoclosed PR fails ( #48401 ) ( db7f73d )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "v0.407.0",
       "url": "https://github.com/dependabot/dependabot-core/releases/tag/v0.407.0",
@@ -373,14 +381,6 @@
       "preview": "What's Changed registry-client: trust only the CAs in npm_config_cafile by @evert in #2156 cli-sdk: check the public npm mirror for vlt updates by @ruyadorno in #2186 cli-sdk: retry a failed update check after an hour by @ruyadorno in #2187 cli-sdk: skip the update notifier on vlt install -g vlt by @ruyadorno in #2188 cli-sdk: skip the update notifier inside package scripts by @ruyadorno in #2189 cli-sdk: skip the update notifier for a project-local vlt by @ruyadorno in #2191 cli-sdk: fall back to the default update check interval by @ruyadorno in #2193 docs: list the remaining update notifier",
       "source": "vlt CLI releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "45.3.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.3.1",
-      "published": "2026-11-27T16:47:50Z",
-      "preview": "45.3.1 (2026-11-27) Bug Fixes deps: update renovate-base-image to v14.1.1 (main) ( #48465 ) ( e05f35f )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "9.9.3",
