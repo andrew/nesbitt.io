@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01T17:28:04Z",
-  "cutoff": "2026-11-01T17:27:58Z",
+  "generated": "2026-12-01T18:33:56Z",
+  "cutoff": "2026-11-01T18:33:50Z",
   "feed_count": 104,
-  "item_count": 292,
+  "item_count": 302,
   "categories": [
     ".NET",
     "C/C++",
@@ -197,6 +197,46 @@
       "preview": "ty, Astral's Python type checker and language server, is now stable and ready for production use.",
       "source": "Astral Blog",
       "category": "Python"
+    },
+    {
+      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+      "published": "2026-11-30T23:04:03Z",
+      "preview": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di… The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+      "published": "2026-11-30T21:12:27Z",
+      "preview": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+      "published": "2026-11-30T19:59:59Z",
+      "preview": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "GitHub Code Quality enablement and disablement fixes",
+      "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+      "published": "2026-11-30T19:41:45Z",
+      "preview": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha… The post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "npm batch approval releases for staged packages",
+      "url": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+      "published": "2026-11-30T17:36:51Z",
+      "preview": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authenti… The post npm batch approval releases for staged packages appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
     },
     {
       "title": "45.6.3",
@@ -495,6 +535,14 @@
       "category": "JavaScript"
     },
     {
+      "title": "Copilot code review billing will default to the organization",
+      "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+      "published": "2026-11-25T22:18:03Z",
+      "preview": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele… The post Copilot code review billing will default to the organization appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
       "title": "v0.406.0",
       "url": "https://github.com/dependabot/dependabot-core/releases/tag/v0.406.0",
       "published": "2026-11-25T15:17:26Z",
@@ -591,6 +639,14 @@
       "category": "System"
     },
     {
+      "title": "More predictable notifications on GitHub.com",
+      "url": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
+      "published": "2026-11-24T16:40:59Z",
+      "preview": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of… The post More predictable notifications on GitHub.com appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
       "title": "v5.8.11",
       "url": "https://github.com/podman-container-tools/podman/releases/tag/v5.8.11",
       "published": "2026-11-24T16:38:17Z",
@@ -671,6 +727,14 @@
       "category": "Python"
     },
     {
+      "title": "Issue statuses and repository boards are in public preview",
+      "url": "https://blog.github.com/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
+      "published": "2026-11-23T20:37:11Z",
+      "preview": "Open or closed doesn’t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what’s in flight and what to work on next, then… The post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
       "title": "v1.13.10",
       "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.10",
       "published": "2026-11-23T19:10:12Z",
@@ -679,12 +743,28 @@
       "category": "Infrastructure as Code"
     },
     {
+      "title": "Secret scanning reduces false positives for Slack",
+      "url": "https://blog.github.com/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/",
+      "published": "2026-11-23T18:32:59Z",
+      "preview": "Secret scanning now reduces false-positive detections for Slack secrets. The post Secret scanning reduces false positives for Slack appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
       "title": "1.19.0",
       "url": "https://github.com/pypa/pipx/releases/tag/1.19.0",
       "published": "2026-11-23T18:09:54Z",
       "preview": "Features pipx list shows each environment's shell completions and identifies missing or misplaced completion files ( #2495 ) by @gaborbernat and @kunalkshah1 . Bug fixes Continue pipx interpreter upgrade across remaining standalone builds and environments when upgrading one fails, and report failed environments alongside any completed upgrades in --output json ( #2481 ) by @Cyber-Marty and @gaborbernat . Honor repeated --only-binary and --no-binary resets in pipx run --backend uv for apps and scripts ( #2483 ) by @xixi-box and @gaborbernat . The reinstall hint from pipx upgrade keeps --suffix ",
       "source": "pipx releases",
       "category": "Python"
+    },
+    {
+      "title": "Code coverage uploads now flag invalid report formats",
+      "url": "https://blog.github.com/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats/",
+      "published": "2026-11-23T15:28:36Z",
+      "preview": "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn’t in a supported format, the upload step fails and the Actions log shows… The post Code coverage uploads now flag invalid report formats appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
     },
     {
       "title": "7.0.16",
