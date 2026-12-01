@@ -7,6 +7,7 @@ tags:
   - open-source
   - maintainers
   - announcement
+at_uri: "at://did:plc:q3moczhdry2263q35ffqqzs5/site.standard.document/3n3m2qq5s6b23"
 ---
 
 I've been getting [24 Pull Requests](https://github.com/24pullrequests/24pullrequests) ready to run again this December. Since 2012 people have used it to send pull requests to open source projects in the run-up to Christmas, and the maintainers on the receiving end never signed up for any of it. A pull request is now quick to generate and as slow as ever to review. Back in February I wrote about [leaving a fix on my fork](/2026/02/13/respectful-open-source.html) because the maintainer was already overloaded.
