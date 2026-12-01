@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01T15:28:44Z",
-  "cutoff": "2026-11-01T15:28:39Z",
+  "generated": "2026-12-01T17:28:04Z",
+  "cutoff": "2026-11-01T17:27:58Z",
   "feed_count": 104,
-  "item_count": 291,
+  "item_count": 292,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.9.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.9.1",
+      "published": "2026-12-01T17:04:10Z",
+      "preview": "45.9.1 (2026-12-01) Bug Fixes manager/helm-values: skip images containing template variables ( #47237 ) ( 959ba29 ), closes #43263 npm: use nested lockfile entry for nested overrides ( #47357 ) ( c7bb1e6 ) Documentation manager/github-actions: correct gh actions-lock behaviour with the SHA pinning policy ( #48546 ) ( 461879c ) Miscellaneous Chores deps: update cbrgm/pr-size-labeler-action action to v1.4.2 (main) ( #48538 ) ( 0a10808 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.9.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.9.0",
@@ -183,6 +191,14 @@
       "category": "Infrastructure"
     },
     {
+      "title": "ty 1.0",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "published": "2026-12-01T00:00:00Z",
+      "preview": "ty, Astral's Python type checker and language server, is now stable and ready for production use.",
+      "source": "Astral Blog",
+      "category": "Python"
+    },
+    {
       "title": "45.6.3",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.6.3",
       "published": "2026-11-30T17:18:53Z",
@@ -245,14 +261,6 @@
       "preview": "Tag build swift-DEVELOPMENT-SNAPSHOT-2026-11-29-a",
       "source": "Swift Package Manager releases",
       "category": "Registries"
-    },
-    {
-      "title": "45.6.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.6.0",
-      "published": "2026-11-30T12:13:13Z",
-      "preview": "45.6.0 (2026-11-30) Features presets/replacements: kaniko to osscontainertools/kanino ( #46240 ) ( b74f6c1 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "v2.29.8",
