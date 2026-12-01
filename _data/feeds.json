@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01T22:27:45Z",
-  "cutoff": "2026-11-01T22:27:39Z",
+  "generated": "2026-12-01T23:25:12Z",
+  "cutoff": "2026-11-01T23:25:06Z",
   "feed_count": 104,
-  "item_count": 305,
+  "item_count": 304,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v12.26.0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
+      "published": "2026-12-01T23:04:48Z",
+      "preview": "=v12.26.0",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
     {
       "title": "0.13.12",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
@@ -93,14 +101,6 @@
       "preview": "Release Notes Released on 2026-12-01. Preview features Require preview features recorded in uv.lock to be enabled before using its resolution, including with --frozen ( astral-sh/uv#23382 ) Allow uv check to select ty 1.x by default when no version is locked or requested ( astral-sh/uv#23482 ) Accept PEP 825 wheel variant dependency markers without applying variant-aware evaluation ( astral-sh/uv#23374 ) Bug fixes Select credentials from the most specific matching URL path prefix ( astral-sh/uv#23456 ) Preserve full versions when normalizing wildcard requirements that omit the dot before * ( a",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "v12.26.0",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
-      "published": "2026-12-01T18:51:30Z",
-      "preview": "=v12.26.0",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "45.9.1",
@@ -2453,14 +2453,6 @@
       "preview": "Forgejo is removing OpenID Authentication 2.0 support in 2027.",
       "source": "Forgejo Blog",
       "category": "Infrastructure"
-    },
-    {
-      "title": "0.19.4-beta",
-      "url": "https://github.com/elm/compiler/releases/tag/0.19.4-beta",
-      "published": "2026-11-01T23:19:43Z",
-      "preview": "bump to 0.19.4",
-      "source": "Elm releases",
-      "category": "Registries"
     }
   ]
 }
