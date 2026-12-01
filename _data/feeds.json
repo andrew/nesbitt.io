@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01T18:33:56Z",
-  "cutoff": "2026-11-01T18:33:50Z",
+  "generated": "2026-12-01T19:25:57Z",
+  "cutoff": "2026-11-01T19:25:51Z",
   "feed_count": 104,
-  "item_count": 302,
+  "item_count": 304,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v10.4.1 🌈",
+      "url": "https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1",
+      "published": "2026-12-01T19:17:13Z",
+      "preview": "Changes 🧰 Maintenance chore: update known checksums for 0.13.11 @ github-actions[bot] ( #1158 ) chore: update known checksums for 0.13.10 @ github-actions[bot] ( #1157 ) Show the version in release workflow run names @eifinger ( #1151 ) 📚 Documentation docs: update version references to v10.4.0 @ github-actions[bot] ( #1150 ) ⬆️ Dependency updates chore(deps): bump zizmorcore/zizmor-action from 0.7.1 to 0.8.0 @ dependabot[bot] ( #1154 )",
+      "source": "setup-uv releases",
+      "category": "Python"
+    },
+    {
+      "title": "0.13.11",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.11",
+      "published": "2026-12-01T18:57:58Z",
+      "preview": "Release Notes Released on 2026-12-01. Preview features Require preview features recorded in uv.lock to be enabled before using its resolution, including with --frozen ( astral-sh/uv#23382 ) Allow uv check to select ty 1.x by default when no version is locked or requested ( astral-sh/uv#23482 ) Accept PEP 825 wheel variant dependency markers without applying variant-aware evaluation ( astral-sh/uv#23374 ) Bug fixes Select credentials from the most specific matching URL path prefix ( astral-sh/uv#23456 ) Preserve full versions when normalizing wildcard requirements that omit the dot before * ( a",
+      "source": "uv releases",
+      "category": "Python"
+    },
+    {
+      "title": "v12.26.0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
+      "published": "2026-12-01T18:51:30Z",
+      "preview": "=v12.26.0",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
     {
       "title": "45.9.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.9.1",
@@ -1243,14 +1267,6 @@
       "url": "https://github.com/pnpm/pnpm/releases/tag/v11.28.13",
       "published": "2026-11-17T20:12:21Z",
       "preview": "pnpm 11.28.13 includes a security fix. After the default or a scoped registry changed, pnpm install could skip the minimumReleaseAge and trustPolicy checks against the new registry. It also fixes pnpm audit dropping advisories with string ids, offline installs failing the minimumReleaseAge check, and peer and injected-package resolution bugs. Patch Changes Security pnpm install now re-verifies lockfile resolutions when the default registry or a scoped registry changes. Before, it reused the result cached for the previous registry and skipped the minimumReleaseAge and trustPolicy checks against",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "pnpr 0.1.0-alpha.21",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.21",
-      "published": "2026-11-17T20:02:40Z",
-      "preview": "pnpr 0.1.0-alpha.21 decides access with grants stored in the database and makes teams instance-wide. It cannot open a database from an earlier alpha release, so existing deployments must be reset. Minor Changes pnpr refuses a database created by an earlier alpha release. Drop its pnpr tables together with the hosted store, and pnpr creates them afresh. On PostgreSQL, pnpr sorts and compares package names, versions, and other keys by bytes, as it does on SQLite and MySQL. Patch Changes pnpr now decides who may do what with grants. A grant gives accounts, teams or built-in groups a set of action",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
