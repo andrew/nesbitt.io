@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T00:59:16Z",
-  "cutoff": "2026-11-01T00:59:10Z",
+  "generated": "2026-12-01T05:30:49Z",
+  "cutoff": "2026-11-01T05:30:45Z",
   "feed_count": 104,
   "item_count": 290,
   "categories": [
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.0",
+      "published": "2026-12-01T04:59:03Z",
+      "preview": "(audit) rate advisories from CVSS v4 vectors and include CVSS i…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-daemons-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.0",
+      "published": "2026-12-01T04:58:31Z",
+      "preview": "Release mise-daemons 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.0",
+      "published": "2026-12-01T04:58:26Z",
+      "preview": "Release mise-oci 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.0",
+      "published": "2026-12-01T04:58:20Z",
+      "preview": "Release mise-system 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.0",
+      "published": "2026-12-01T04:58:14Z",
+      "preview": "Release vfox 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.0",
+      "published": "2026-12-01T04:58:09Z",
+      "preview": "Release mise-system-packages 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.0",
+      "published": "2026-12-01T04:58:03Z",
+      "preview": "Release mise-ui 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.0",
+      "published": "2026-12-01T04:57:58Z",
+      "preview": "Release mise-util 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.0",
+      "published": "2026-12-01T04:57:53Z",
+      "preview": "Release mise-sigstore 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.0",
+      "published": "2026-12-01T04:57:48Z",
+      "preview": "Release mise-settings 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "45.6.4",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.6.4",
@@ -117,86 +197,6 @@
       "preview": "45.5.1 (2026-11-30) Bug Fixes workers/repository: extract reused branches with vulnerability alert rules ( #48473 ) ( 1405d3c ) Documentation community-tools: document age+popularity requirement ( #48467 ) ( cf33665 ) Miscellaneous Chores deps: lock file maintenance (main) ( #48493 ) ( 3a48271 ) Continuous Integration presets/monorepo: fail when monorepo.json source URLs are replaced ( #48464 ) ( 4c8763a ), closes #44780",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v2026.11.16: Bootstrap fleet management: pull mode, rolling applies, macOS host settings, and hardware-backed age keys",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.11.16",
-      "published": "2026-11-30T11:32:50Z",
-      "preview": "Most of this release extends mise bootstrap for managing fleets of machines, such as self-hosted CI runners. It adds a signed pull mode, rolling and parallel remote applies, and many new macOS host settings. Age-encrypted [env] values can now be decrypted with hardware-backed keys, and three security changes tighten what an untrusted project can make mise do. Read Breaking Changes before upgrading shared or CI machines. Highlights Running a fleet: hosts can pull signed config commits on their own ( mise bootstrap pull ). mise bootstrap remote can now roll out in batches with health checks, run",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.11.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.11.16",
-      "published": "2026-11-30T09:29:05Z",
-      "preview": "Release mise-oci 2026.11.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.11.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.11.16",
-      "published": "2026-11-30T09:28:47Z",
-      "preview": "Release mise-system 2026.11.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.11.16",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.11.16",
-      "published": "2026-11-30T09:28:27Z",
-      "preview": "Release vfox 2026.11.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.11.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.11.16",
-      "published": "2026-11-30T09:28:07Z",
-      "preview": "Release mise-system-packages 2026.11.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.11.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.11.16",
-      "published": "2026-11-30T09:27:47Z",
-      "preview": "Release mise-ui 2026.11.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.11.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.11.16",
-      "published": "2026-11-30T09:27:28Z",
-      "preview": "Release mise-util 2026.11.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.11.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.11.16",
-      "published": "2026-11-30T09:27:08Z",
-      "preview": "Release mise-sigstore 2026.11.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.11.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.11.16",
-      "published": "2026-11-30T09:26:49Z",
-      "preview": "Release mise-settings 2026.11.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-tls-v2026.11.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-tls-v2026.11.0",
-      "published": "2026-11-30T09:25:46Z",
-      "preview": "Release mise-tls 2026.11.0",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "v2.29.8",
