@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T20:29:39Z",
-  "cutoff": "2026-11-01T20:29:32Z",
+  "generated": "2026-12-01T21:27:42Z",
+  "cutoff": "2026-11-01T21:27:37Z",
   "feed_count": 104,
   "item_count": 304,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.11.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.11.0",
+      "published": "2026-12-01T21:11:59Z",
+      "preview": "45.11.0 (2026-12-01) Features manager: let lock file maintenance without lock files skip the minimum release age ( #48543 ) ( 7c18c53 ) Miscellaneous Chores deps: update astral-sh/setup-uv action to v10.4.1 (main) ( #48554 ) ( d6bb51c ) deps: update dependency astral-sh/uv to v0.13.11 (main) ( #48555 ) ( 4420e24 ) Code Refactoring manager: group lock file maintenance metadata into lockFileMaintenanceSupport ( #48544 ) ( b474d87 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "published": "2026-12-01T21:10:28Z",
+      "preview": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf… The post Upcoming GitHub platform limits protect the customer experience appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "The GitHub command palette, rebuilt",
       "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
@@ -301,14 +317,6 @@
       "preview": "Feature: Skip thread pool creation for downloads and uploads of a single package or with parallel set to 1. ( #20562 ) Feature: Improve the look and feel of the conan graph info --format=html output. ( #20548 ) Feature: Cache the compiled Jinja2 templates of most generators for a faster generate() . ( #20538 ) Feature: Support GCC 13.5 and intel-cc 2026.2 in settings.yml . ( #20537 ) Feature: Support iOS 26.7 and 27.1, and version 27.2 of macOS, iOS, watchOS, tvOS and visionOS. ( #20536 ) Feature: Validate the Xcode integrations with the JSON project format ( .xcproj ) introduced in Xcode 27.2",
       "source": "Conan releases",
       "category": "C/C++"
-    },
-    {
-      "title": "45.6.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.6.2",
-      "published": "2026-11-30T15:46:41Z",
-      "preview": "45.6.2 (2026-11-30) Build System deps: update dependency cronstrue to v3.44.0 (main) ( #48502 ) ( 741a54a )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "v1.13.11",
@@ -773,14 +781,6 @@
       "preview": "1.13.10 SECURITY ADVISORIES: Upgrade Go toolchain to 1.27.4 to address GO-2026-6859, an HTTP/1 server crash due to a MaxBytesReader header race. ( #4831 ) BUG FIXES: Overriding resources for indexed modules now works correctly during tofu test . ( #4859 ) Fix symbol libraries preventing plan when used in modules. ( #4816 Fix symbol libraries crash when uninitialized. ( #4861 ) Full Changelog : v1.13.9...v1.13.10",
       "source": "OpenTofu releases",
       "category": "Infrastructure as Code"
-    },
-    {
-      "title": "Secret scanning reduces false positives for Slack",
-      "url": "https://blog.github.com/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/",
-      "published": "2026-11-23T18:32:59Z",
-      "preview": "Secret scanning now reduces false-positive detections for Slack secrets. The post Secret scanning reduces false positives for Slack appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
     },
     {
       "title": "1.19.0",
