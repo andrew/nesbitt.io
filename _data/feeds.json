@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T23:25:12Z",
-  "cutoff": "2026-11-01T23:25:06Z",
+  "generated": "2026-12-02T00:54:52Z",
+  "cutoff": "2026-11-02T00:54:45Z",
   "feed_count": 104,
   "item_count": 304,
   "categories": [
@@ -23,12 +23,36 @@
   ],
   "items": [
     {
-      "title": "v12.26.0",
+      "title": "pnpm 12.26",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
-      "published": "2026-12-01T23:04:48Z",
-      "preview": "=v12.26.0",
+      "published": "2026-12-02T00:41:13Z",
+      "preview": "This release installs command-line tools such as jq and the GitHub CLI from their publishers' releases. It also adds separate supportedArchitectures lists for lockfile coverage and local downloads, and adds sideEffectsCache.key for builds that target other runtimes. The release carries security fixes. Scripts now run with an absolute /bin/sh , and pnpm view strips control characters from registry metadata. Minor Changes pnpm can install command-line tools such as jq, ripgrep, and the GitHub CLI from the archives their publishers release. pnpm add gh@aqua:cli/cli adds \"gh\": \"aqua:cli/cli@^2.106",
       "source": "pnpm releases",
       "category": "JavaScript"
+    },
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-02T00:23:19Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
+    {
+      "title": "pnpm 12.26.0",
+      "url": "https://pnpm.io/blog/releases/12.26.0",
+      "published": "2026-12-02T00:00:00Z",
+      "preview": "This release installs command-line tools such as jq and the GitHub CLI from their publishers' releases. It also adds separate supportedArchitectures lists for lockfile coverage and local downloads, and adds sideEffectsCache.key for builds that target other runtimes. The release carries security...",
+      "source": "pnpm Blog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "45.11.2",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.11.2",
+      "published": "2026-12-01T23:50:00Z",
+      "preview": "45.11.2 (2026-12-01) Miscellaneous Chores deps: update dependency astral-sh/uv to v0.13.12 (main) ( #48564 ) ( 19ef6ad ) deps: update dependency uv to v0.13.12 (main) ( #48565 ) ( 824ec58 ) Build System deps: update dependency cronstrue to v3.50.0 (main) ( #48561 ) ( 85e927d )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
     },
     {
       "title": "0.13.12",
@@ -263,14 +287,6 @@
       "category": "Multi-language"
     },
     {
-      "title": "45.6.4",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.6.4",
-      "published": "2026-12-01T00:55:27Z",
-      "preview": "45.6.4 (2026-12-01) Miscellaneous Chores deps: update linters to v1.95.0 (main) ( #48504 ) ( 82f1bfd ) Build System deps: update aws-sdk-js-v3 monorepo to v3.1176.0 (main) ( #48510 ) ( 7903539 ) deps: update dependency cronstrue to v3.46.0 (main) ( #48508 ) ( 6942e2a ) deps: update node.js to v26.14.0 (main) ( #48511 ) ( cb306c7 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
       "title": "ty 1.0",
       "url": "https://astral.sh/blog/ty-1.0",
       "published": "2026-12-01T00:00:00Z",
@@ -381,14 +397,6 @@
       "preview": "🐛 Bug fixes fix: Fix makePom dropping organization-only exclusions by @seveneves in #10117 fix: Fix makePom dropping extra classifiers by @eed3si9n in #10113 fix: Fix BOM no longer managing transitive dependencies by @Dichotomia in #10119 fix: Fix makePom listing sources and docs artifacts by @eed3si9n in #10121 fix: Prevent Scala.JS linking on compilation by @anatoliykmetyuk in #10110 fix: Fix JVM client used instead of sbtn on x86_64 musl-based Linux by @francisdb in #10102 fix: Fix slow sbt script startup by @francisdb in #10103 fix: Fix publishLocal failing on Windows when the published ja",
       "source": "sbt releases",
       "category": "Maven"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-11-30T03:57:53Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "An introduction to wheel variants for Python package maintainers",
@@ -2445,14 +2453,6 @@
       "preview": "What's Changed Preserve working directories when switching users by @MikeMcQuaid in #24360 Add desktop entries for AppImage casks by @syntactic-spice in #24343 bundle: reject failed uv inventories by @edel67 in #24363 search: Suppress headers in quiet mode by @abitrolly in #24366 Preserve sudo routing when switching users by @MikeMcQuaid in #24361 Replace # No zap stanza required comments by @bevanjkay in #24369 Allow resetting Git remotes to their defaults by @MikeMcQuaid in #24368 List formula versions using bash by @krehel in #24373 dev-cmd/bump: search pull requests by short name by @bevan",
       "source": "Homebrew releases",
       "category": "System"
-    },
-    {
-      "title": "Removing OpenID 2.0 Support",
-      "url": "https://forgejo.org/2026-11-removing-openid/",
-      "published": "2026-11-02T00:00:00Z",
-      "preview": "Forgejo is removing OpenID Authentication 2.0 support in 2027.",
-      "source": "Forgejo Blog",
-      "category": "Infrastructure"
     }
   ]
 }
