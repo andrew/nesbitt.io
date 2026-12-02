@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02T08:34:09Z",
-  "cutoff": "2026-11-02T08:34:04Z",
+  "generated": "2026-12-02T09:31:18Z",
+  "cutoff": "2026-11-02T09:31:12Z",
   "feed_count": 104,
-  "item_count": 306,
+  "item_count": 305,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.1",
+      "published": "2026-12-02T09:30:57Z",
+      "preview": "(bootstrap) add abandon_process_group and low_priority_io to la…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.1",
+      "published": "2026-12-02T09:30:09Z",
+      "preview": "Release mise-oci 2026.12.1",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.1",
+      "published": "2026-12-02T09:29:59Z",
+      "preview": "Release mise-system 2026.12.1",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.1",
+      "published": "2026-12-02T09:29:48Z",
+      "preview": "Release vfox 2026.12.1",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.1",
+      "published": "2026-12-02T09:29:43Z",
+      "preview": "Release mise-system-packages 2026.12.1",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.1",
+      "published": "2026-12-02T09:29:35Z",
+      "preview": "Release mise-ui 2026.12.1",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.1",
+      "published": "2026-12-02T09:29:30Z",
+      "preview": "Release mise-util 2026.12.1",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.1",
+      "published": "2026-12-02T09:29:23Z",
+      "preview": "Release mise-sigstore 2026.12.1",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.1",
+      "published": "2026-12-02T09:29:18Z",
+      "preview": "Release mise-settings 2026.12.1",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-lsp-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-lsp-v2026.12.0",
+      "published": "2026-12-02T09:29:04Z",
+      "preview": "Release mise-lsp 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "v0.52.0",
       "url": "https://github.com/obi1kenobi/cargo-semver-checks/releases/tag/v0.52.0",
@@ -215,92 +295,12 @@
       "category": "C/C++"
     },
     {
-      "title": "v2026.12.0: Parallel inline scripts in tasks, CVSS v4 audit ratings, and removed 2026.12.0 deprecations",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.0",
-      "published": "2026-12-01T07:13:29Z",
-      "preview": "Tasks can now run inline scripts in parallel, and monorepo tasks run with only their own project's [env] . mise audit can now rate advisories that have only a CVSS v4 vector. Downloads now retry when GitHub answers with status 618. This release also removes config spellings that were deprecated for removal in 2026.12.0. Read Breaking Changes before upgrading. Breaking Changes Config forms deprecated for removal in 2026.12.0 are now gone. A config that uses the removed directive forms fails to parse, and the removed setting is ignored. #16293 Removed Use instead [env] mise.file = ... ( env.mise",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "v2.16.0",
       "url": "https://github.com/goharbor/harbor/releases/tag/v2.16.0",
       "published": "2026-12-01T06:19:37Z",
       "preview": "Known Issue Harbor fails to create replication policy when the upstream is Harbor and username password is empty #24508 What's Changed Exciting New Features 🎉 Update artifact_accessory to add source column to identify accessory by @stonezdj in #23144 feat: replace redis with valkey as cache backend by @chlins in #23157 Full Multi-Architecture Enablement for Harbor (amd64 + arm64) by @ranimandepudi in #22311 Add ListReferrers API to registry client and update parseScopes by @stonezdj in #23170 Proxy the referrer API to upstream registry with paging and local merge by @stonezdj in #23237 feat(ui",
       "source": "Harbor releases",
       "category": "Containers"
-    },
-    {
-      "title": "mise-daemons-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.0",
-      "published": "2026-12-01T04:58:31Z",
-      "preview": "Release mise-daemons 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.0",
-      "published": "2026-12-01T04:58:26Z",
-      "preview": "Release mise-oci 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.0",
-      "published": "2026-12-01T04:58:20Z",
-      "preview": "Release mise-system 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.0",
-      "published": "2026-12-01T04:58:14Z",
-      "preview": "Release vfox 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.0",
-      "published": "2026-12-01T04:58:09Z",
-      "preview": "Release mise-system-packages 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.0",
-      "published": "2026-12-01T04:58:03Z",
-      "preview": "Release mise-ui 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.0",
-      "published": "2026-12-01T04:57:58Z",
-      "preview": "Release mise-util 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.0",
-      "published": "2026-12-01T04:57:53Z",
-      "preview": "Release mise-sigstore 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.0",
-      "published": "2026-12-01T04:57:48Z",
-      "preview": "Release mise-settings 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "ty 1.0",
@@ -2460,14 +2460,6 @@
       "published": "2026-11-02T15:13:01Z",
       "preview": "apt Debian release 3.3.3ubuntu0.1",
       "source": "APT releases",
-      "category": "System"
-    },
-    {
-      "title": "7.0.12",
-      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.12",
-      "published": "2026-11-02T08:36:59Z",
-      "preview": "What's Changed Preserve working directories when switching users by @MikeMcQuaid in #24360 Add desktop entries for AppImage casks by @syntactic-spice in #24343 bundle: reject failed uv inventories by @edel67 in #24363 search: Suppress headers in quiet mode by @abitrolly in #24366 Preserve sudo routing when switching users by @MikeMcQuaid in #24361 Replace # No zap stanza required comments by @bevanjkay in #24369 Allow resetting Git remotes to their defaults by @MikeMcQuaid in #24368 List formula versions using bash by @krehel in #24373 dev-cmd/bump: search pull requests by short name by @bevan",
-      "source": "Homebrew releases",
       "category": "System"
     }
   ]
