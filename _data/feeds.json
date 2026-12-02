@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02T06:44:28Z",
-  "cutoff": "2026-11-02T06:44:22Z",
+  "generated": "2026-12-02T07:35:07Z",
+  "cutoff": "2026-11-02T07:34:57Z",
   "feed_count": 104,
-  "item_count": 305,
+  "item_count": 306,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,10 +23,26 @@
   ],
   "items": [
     {
+      "title": "v10.4.1 🌈 Update bundled known checksums for 0.13.0/0.13.1",
+      "url": "https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1",
+      "published": "2026-12-02T06:57:53Z",
+      "preview": "Changes This release only updates the bundled known checksums 🧰 Maintenance chore: update known checksums for 0.13.11 @ github-actions[bot] ( #1158 ) chore: update known checksums for 0.13.10 @ github-actions[bot] ( #1157 ) Show the version in release workflow run names @eifinger ( #1151 ) 📚 Documentation docs: update version references to v10.4.0 @ github-actions[bot] ( #1150 ) ⬆️ Dependency updates chore(deps): bump zizmorcore/zizmor-action from 0.7.1 to 0.8.0 @ dependabot[bot] ( #1154 )",
+      "source": "setup-uv releases",
+      "category": "Python"
+    },
+    {
       "title": "v0.52.0",
       "url": "https://github.com/obi1kenobi/cargo-semver-checks/releases/tag/v0.52.0",
-      "published": "2026-12-02T06:43:23Z",
+      "published": "2026-12-02T06:53:29Z",
       "preview": "No content.",
+      "source": "cargo-semver-checks releases",
+      "category": "Rust"
+    },
+    {
+      "title": "v0.51.0",
+      "url": "https://github.com/obi1kenobi/cargo-semver-checks/releases/tag/v0.51.0",
+      "published": "2026-12-02T06:44:44Z",
+      "preview": "In this release C-ABI variadic functions are new in Rust 1.99, and this is the first time a new language feature has had immediate SemVer linting support in the corresponding cargo-semver-checks release 🎉 Six new lints for variadic functions: function_no_longer_variadic function_now_variadic inherent_method_no_longer_variadic inherent_method_now_variadic trait_method_no_longer_variadic trait_method_now_variadic Bugfix in inherent_method_now_doc_hidden when multiple impl blocks for the same type have the same method name Support for symlinks inside git repos used by the --baseline-rev flag Than",
       "source": "cargo-semver-checks releases",
       "category": "Rust"
     },
@@ -117,14 +133,6 @@
       "preview": "45.10.0 (2026-12-01) Features platform/bitbucket-server: support automergeStrategy ( #47597 ) ( 0586eb0 ) Bug Fixes deps: update renovate-base-image to v14.6.1 (main) ( #48552 ) ( bd46945 ) manager/github-actions: preserve ratchet comment prefix on update ( #47239 ) ( 3eae332 ), closes #28645 Miscellaneous Chores deps: update dependency @biomejs/biome to v2.6.9 (main) ( #48548 ) ( fd98494 ) deps: update jdx/mise-action action to v5.5.0 (main) ( #48553 ) ( 0d0febd )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v10.4.1 🌈",
-      "url": "https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1",
-      "published": "2026-12-01T19:17:13Z",
-      "preview": "Changes 🧰 Maintenance chore: update known checksums for 0.13.11 @ github-actions[bot] ( #1158 ) chore: update known checksums for 0.13.10 @ github-actions[bot] ( #1157 ) Show the version in release workflow run names @eifinger ( #1151 ) 📚 Documentation docs: update version references to v10.4.0 @ github-actions[bot] ( #1150 ) ⬆️ Dependency updates chore(deps): bump zizmorcore/zizmor-action from 0.7.1 to 0.8.0 @ dependabot[bot] ( #1154 )",
-      "source": "setup-uv releases",
-      "category": "Python"
     },
     {
       "title": "0.13.11",
