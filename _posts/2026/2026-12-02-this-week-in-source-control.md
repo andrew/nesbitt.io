@@ -11,7 +11,13 @@ tags:
 
 This week's version control and forge news, gathered from release feeds for source control clients and forges, the [Lobsters vcs tag](https://lobste.rs/t/vcs), Hacker News, and my boosts on [Mastodon](https://mastodon.social/@andrewnez). Package management news is in the Saturday [This Week in Package Management](/2026/11/28/this-week-in-package-management.html) roundup.
 
-## Releases
+## Security
+
+SAP [told dpa](https://www.faz.net/agenturmeldungen/dpa/sap-haben-verdaechtige-aktivitaeten-identifiziert-201721612.html) (article in German) on 26 November that it had identified suspicious activities and taken measures to protect customers. According to an internal notice that dpa saw in part, the activity was found within GitHub, described there as SAP's platform for developer productivity and software delivery, and employees were told to check whether they need to change credentials.
+
+SAP said it has found no sign of unauthorised access to customers' business data. Der Spiegel had reported the incident as a hacker attack, which SAP did not confirm.
+
+## Clients
 
 [Git v2.98.0-rc0](https://github.com/git/git/releases/tag/v2.98.0-rc0) is the first preview of 2.98, described in its [release notes](https://github.com/git/git/blob/v2.98.0-rc0/Documentation/RelNotes/2.98.0.adoc) as the antepenultimate release before Git 3.0. Changes include:
 
@@ -32,33 +38,9 @@ This week's version control and forge news, gathered from release feeds for sour
 
 Also out: [Mercurial 7.2.5](https://foss.heptapod.net/mercurial/mercurial-devel/-/tags/7.2.5).
 
-## GitHub
-
-From 1 February 2027 GitHub will [reject OAuth authorisation requests](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps) whose redirect URI contains a URL fragment, for OAuth apps and GitHub Apps alike. A fragment can be used to intercept an authorisation code or token during a redirect. Until then, affected apps show a warning in their settings and a caution message to users signing in. GitHub Enterprise Server is unaffected.
-
-GitHub secret scanning's `slack_incoming_webhook_url` detector [now matches only](https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack) URLs in Slack's incoming-webhook format.
-
-## Elsewhere
-
-[Meet the Gitea Core Team](https://blog.gitea.com/meet-the-gitea-core-team/) (bircni, delvh and TheFox0x7, Gitea Blog) gives Gitea's roles new names: maintainers become collaborators, mergers become maintainers, and the Technical Oversight Committee becomes the Gitea Core Team. The Core Team has the committee's composition, with three seats elected by the community and three appointed by the Gitea company. Collaborator status lapses after three months without activity, counted from 1 December, and is restored on request.
-
-The three community members, elected in June after a 6:6 tie settled by random draw, have had their terms extended from 31 December 2026 to 31 December 2027 in place of a winter election. A seven-day poll of the other collaborators and maintainers returned 6 votes for extending the terms, 2 for holding the election and 4 with no preference.
-
 [Clove](https://clove.fast/) ([pierre-borckmans](https://github.com/pierre-borckmans/clove)) creates Git worktrees for coding agents with dependencies and dev shell already set up, plus local files such as `.env`. Clove stores a golden image, which is one worktree of the base branch with dependencies installed. Each new worktree is a copy-on-write clone of that image, registered as a regular Git worktree. On macOS each clone is an APFS disk image copied with one `clonefile` call, and on Linux a btrfs snapshot.
 
 The author reports on the site that on a monorepo with about 35,000 files and 4,500 npm packages, setting up a plain `git worktree add` checkout took over a minute and 3.1 GB, against about a second and 6 MB for a clone. After each fetch or pull, a background service reruns the setup steps whose inputs changed and updates the golden image. Clove is MIT licensed and ships a desktop app alongside its CLI and TUI.
-
-In a [Mastodon thread](https://cosocial.ca/@mhoye/117706249916828074) responding to my post [The Contributor Pledge](/2026/11/30/the-contributor-pledge.html), mhoye proposes reversing who starts a contribution. Forks would periodically publish their fixes and additions to upstream in a searchable, browsable form, and upstream would cherry-pick patches and start the discussion. mhoye argues that pull requests make the contributor the one who starts each exchange, and links that to maintainer burnout from AI-generated contributions.
-
-[BugStage](https://bugstage.dev) is a self-hosted Git web server and discussion board for open source projects with a single maintainer, from the author of PocketBase. Contributions go through discussions in place of pull requests: contributors paste code into a thread or upload a patch file made with `git diff`.
-
-Guests and regular users get read-only Git access over HTTPS, and the maintainer alone can write, over SSH. Users can subscribe to project events such as new releases and security fixes. There is no built-in CI, and build and release flows are scripted through PocketBase's server-side hooks and Web APIs.
-
-Git operations run through [go-git](https://github.com/go-git/go-git), and the author reports that a full clone of PocketBase, with more than 2,500 commits and 290 tags, takes around 5 minutes, or about 3 seconds with `--depth=1`. The author runs an instance at [ganigeorgiev.com](https://ganigeorgiev.com) and [moved PocketBase's repository](https://github.com/pocketbase/pocketbase/issues/7872) to it on 26 October, with no GitHub mirror.
-
-SAP [told dpa](https://www.faz.net/agenturmeldungen/dpa/sap-haben-verdaechtige-aktivitaeten-identifiziert-201721612.html) (article in German) on 26 November that it had identified suspicious activities and taken measures to protect customers. According to an internal notice that dpa saw in part, the activity was found within GitHub, described there as SAP's platform for developer productivity and software delivery, and employees were told to check whether they need to change credentials.
-
-SAP said it has found no sign of unauthorised access to customers' business data. Der Spiegel had reported the incident as a hacker attack, which SAP did not confirm.
 
 [jjack](https://github.com/david-crespo/jjack) (David Crespo) is a CLI and TypeScript library for managing stacks of GitHub pull requests from jj. It began as a port of the `native-stacks` branch of jj-spr. When a change lower in a stack is edited, jjack adds a commit to that pull request's branch and merge commits to the branches above it, so every branch is updated with an ordinary push and reviewers see the update as new commits.
 
@@ -67,5 +49,23 @@ Pull requests can be listed in a JSON stack file, where one entry can cover seve
 In [Source Control From Hell](https://frantic.im/git/), Alex Kotliarskyi describes the process at a first job building a Delphi help desk application. Developers uploaded changes to a shared folder on a Windows server and described them by hand in a ticket, and the tech lead copied them into an integration folder. Anyone about to upload announced it aloud to the room.
 
 Kotliarskyi wrote a FAR Manager plugin that locked the folder, then found Git in 2009 and proposed it to the tech lead, who turned it down.
+
+## Forges
+
+From 1 February 2027 GitHub will [reject OAuth authorisation requests](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps) whose redirect URI contains a URL fragment, for OAuth apps and GitHub Apps alike. A fragment can be used to intercept an authorisation code or token during a redirect. Until then, affected apps show a warning in their settings and a caution message to users signing in. GitHub Enterprise Server is unaffected.
+
+GitHub secret scanning's `slack_incoming_webhook_url` detector [now matches only](https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack) URLs in Slack's incoming-webhook format.
+
+[Meet the Gitea Core Team](https://blog.gitea.com/meet-the-gitea-core-team/) (bircni, delvh and TheFox0x7, Gitea Blog) gives Gitea's roles new names: maintainers become collaborators, mergers become maintainers, and the Technical Oversight Committee becomes the Gitea Core Team. The Core Team has the committee's composition, with three seats elected by the community and three appointed by the Gitea company. Collaborator status lapses after three months without activity, counted from 1 December, and is restored on request.
+
+The three community members, elected in June after a 6:6 tie settled by random draw, have had their terms extended from 31 December 2026 to 31 December 2027 in place of a winter election. A seven-day poll of the other collaborators and maintainers returned 6 votes for extending the terms, 2 for holding the election and 4 with no preference.
+
+[BugStage](https://bugstage.dev) is a self-hosted Git web server and discussion board for open source projects with a single maintainer, from the author of PocketBase. Contributions go through discussions in place of pull requests: contributors paste code into a thread or upload a patch file made with `git diff`.
+
+Guests and regular users get read-only Git access over HTTPS, and the maintainer alone can write, over SSH. Users can subscribe to project events such as new releases and security fixes. There is no built-in CI, and build and release flows are scripted through PocketBase's server-side hooks and Web APIs.
+
+Git operations run through [go-git](https://github.com/go-git/go-git), and the author reports that a full clone of PocketBase, with more than 2,500 commits and 290 tags, takes around 5 minutes, or about 3 seconds with `--depth=1`. The author runs an instance at [ganigeorgiev.com](https://ganigeorgiev.com) and [moved PocketBase's repository](https://github.com/pocketbase/pocketbase/issues/7872) to it on 26 October, with no GitHub mirror.
+
+In a [Mastodon thread](https://cosocial.ca/@mhoye/117706249916828074) responding to my post [The Contributor Pledge](/2026/11/30/the-contributor-pledge.html), mhoye proposes reversing who starts a contribution. Forks would periodically publish their fixes and additions to upstream in a searchable, browsable form, and upstream would cherry-pick patches and start the discussion. mhoye argues that pull requests make the contributor the one who starts each exchange, and links that to maintainer burnout from AI-generated contributions.
 
 Send links for next week to [@andrewnez@mastodon.social](https://mastodon.social/@andrewnez).
