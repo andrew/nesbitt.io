@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T07:35:07Z",
-  "cutoff": "2026-11-02T07:34:57Z",
+  "generated": "2026-12-02T08:34:09Z",
+  "cutoff": "2026-11-02T08:34:04Z",
   "feed_count": 104,
   "item_count": 306,
   "categories": [
@@ -23,20 +23,20 @@
   ],
   "items": [
     {
+      "title": "v0.52.0",
+      "url": "https://github.com/obi1kenobi/cargo-semver-checks/releases/tag/v0.52.0",
+      "published": "2026-12-02T07:35:49Z",
+      "preview": "In this release 20 new lints! Seven check for breaking changes by default, and thirteen are opt-in checks for API additions. One older lint has been retired, bringing the total to 279. 51 existing lints received fixes to avoid false-positives and cover more cases , covering methods, associated constants, enums, traits, and derives. Support for checking procedural macro crates, both in workspaces and when selected with --package . Windows ARM64 users can now install a native binary with cargo binstall cargo-semver-checks . ✨ This adorable animation was made by @dekirisu ✨ This release requires ",
+      "source": "cargo-semver-checks releases",
+      "category": "Rust"
+    },
+    {
       "title": "v10.4.1 🌈 Update bundled known checksums for 0.13.0/0.13.1",
       "url": "https://github.com/astral-sh/setup-uv/releases/tag/v10.4.1",
       "published": "2026-12-02T06:57:53Z",
       "preview": "Changes This release only updates the bundled known checksums 🧰 Maintenance chore: update known checksums for 0.13.11 @ github-actions[bot] ( #1158 ) chore: update known checksums for 0.13.10 @ github-actions[bot] ( #1157 ) Show the version in release workflow run names @eifinger ( #1151 ) 📚 Documentation docs: update version references to v10.4.0 @ github-actions[bot] ( #1150 ) ⬆️ Dependency updates chore(deps): bump zizmorcore/zizmor-action from 0.7.1 to 0.8.0 @ dependabot[bot] ( #1154 )",
       "source": "setup-uv releases",
       "category": "Python"
-    },
-    {
-      "title": "v0.52.0",
-      "url": "https://github.com/obi1kenobi/cargo-semver-checks/releases/tag/v0.52.0",
-      "published": "2026-12-02T06:53:29Z",
-      "preview": "No content.",
-      "source": "cargo-semver-checks releases",
-      "category": "Rust"
     },
     {
       "title": "v0.51.0",
