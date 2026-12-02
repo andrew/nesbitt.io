@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T10:29:35Z",
-  "cutoff": "2026-11-02T10:29:29Z",
+  "generated": "2026-12-02T11:28:27Z",
+  "cutoff": "2026-11-02T11:28:22Z",
   "feed_count": 104,
   "item_count": 305,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.12.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.12.0",
+      "published": "2026-12-02T10:48:24Z",
+      "preview": "45.12.0 (2026-12-02) Features manager/circleci: support Functions ( #48258 ) ( 89d88cb ) workers: skip lock file maintenance for package files without lock files ( #48563 ) ( eb7b3d1 ) Bug Fixes manager/mix: treat an empty mix.lock as missing ( #48562 ) ( b87b974 ) Miscellaneous Chores deps: update dependency @types/node to v24.19.3 (main) ( #48568 ) ( 09a4c6f ) Continuous Integration release: retry the mkdocs build and restore its asset cache first ( #48570 ) ( 07499c7 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
@@ -283,14 +291,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.6.6",
       "published": "2026-12-01T08:51:13Z",
       "preview": "45.6.6 (2026-12-01) Bug Fixes deps: update renovate-base-image to v14.2.2 (main) ( #48516 ) ( 6f8333b )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.6.5",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.6.5",
-      "published": "2026-12-01T07:52:55Z",
-      "preview": "45.6.5 (2026-12-01) Bug Fixes deps: update renovate-base-image to v14.2.1 (main) ( #48514 ) ( b4f3d22 ) Build System deps: update dependency node to v26.14.0 (main) ( #48515 ) ( 2b674f9 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
