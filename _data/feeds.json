@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T17:27:00Z",
-  "cutoff": "2026-11-02T17:26:54Z",
+  "generated": "2026-12-02T20:28:49Z",
+  "cutoff": "2026-11-02T20:28:43Z",
   "feed_count": 104,
   "item_count": 295,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "7.0.19",
+      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.19",
+      "published": "2026-12-02T19:59:00Z",
+      "preview": "What's Changed Test casks in taps created by brew tap-new by @MikeMcQuaid in #24844 Fix the recurring expense link for maintainers by @MikeMcQuaid in #24855 command_path: print paths only when all found by @hyuraku in #24854 analytics: batch install reports after download by @iMichka in #24561 cask: stop reinstalling current self-updating casks by @HaraldNordgren in #24853 brew.rb: exit 141 when piped output is closed early by @krehel in #24852 os/mac/hardware/cpu: add M6 by @fxcoudert in #24857 Require descriptions in homebrew/cask by @MikeMcQuaid in #24851 Stabilise the launchctl uninstall s",
+      "source": "Homebrew releases",
+      "category": "System"
+    },
+    {
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "published": "2026-12-02T18:22:05Z",
+      "preview": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "Billing usage report API limited to the past 24 months",
       "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
@@ -371,14 +387,6 @@
       "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
       "published": "2026-11-30T19:59:59Z",
       "preview": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "GitHub Code Quality enablement and disablement fixes",
-      "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
-      "published": "2026-11-30T19:41:45Z",
-      "preview": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha… The post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -2373,14 +2381,6 @@
       "preview": null,
       "source": "Zig News",
       "category": "Registries"
-    },
-    {
-      "title": "26.3",
-      "url": "https://github.com/pypa/pip/releases/tag/26.3",
-      "published": "2026-11-02T19:29:21Z",
-      "preview": "Release 26.3",
-      "source": "pip releases",
-      "category": "Python"
     }
   ]
 }
