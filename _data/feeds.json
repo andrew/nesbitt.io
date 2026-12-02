@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T16:31:16Z",
-  "cutoff": "2026-11-02T16:31:09Z",
+  "generated": "2026-12-02T17:27:00Z",
+  "cutoff": "2026-11-02T17:26:54Z",
   "feed_count": 104,
   "item_count": 295,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "Billing usage report API limited to the past 24 months",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "published": "2026-12-02T16:31:54Z",
+      "preview": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Usage reports now include a user ID column",
+      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+      "published": "2026-12-02T16:07:21Z",
+      "preview": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… The post Usage reports now include a user ID column appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "pull_request_target enforcement begins December 2",
       "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
@@ -367,14 +383,6 @@
       "category": "JavaScript"
     },
     {
-      "title": "npm batch approval releases for staged packages",
-      "url": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
-      "published": "2026-11-30T17:36:51Z",
-      "preview": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authenti… The post npm batch approval releases for staged packages appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
       "title": "v0.407.0",
       "url": "https://github.com/dependabot/dependabot-core/releases/tag/v0.407.0",
       "published": "2026-11-30T16:07:00Z",
@@ -636,14 +644,6 @@
       "published": "2026-11-26T00:00:00Z",
       "preview": "This release adds pnpm audit deprecations and pnpm audit engines, moves install warnings into a checks footer above Done in, and lets global installs link approved agent skills. It carries a security fix: pnpm now reads every package tarball the way npm does, or refuses it. pnpm approve ...",
       "source": "pnpm Blog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Copilot code review billing will default to the organization",
-      "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
-      "published": "2026-11-25T22:18:03Z",
-      "preview": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele… The post Copilot code review billing will default to the organization appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
       "category": "JavaScript"
     },
     {
