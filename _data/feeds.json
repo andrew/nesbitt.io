@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T15:29:16Z",
-  "cutoff": "2026-11-03T15:29:10Z",
+  "generated": "2026-12-03T16:31:46Z",
+  "cutoff": "2026-11-03T16:31:39Z",
   "feed_count": 104,
   "item_count": 301,
   "categories": [
@@ -22,6 +22,70 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.14.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.14.1",
+      "published": "2026-12-03T15:53:58Z",
+      "preview": "45.14.1 (2026-12-03) Bug Fixes presets/monorepo: add meta/lexical source URL to lexical monorepo ( #48585 ) ( ae534ed ) Documentation allow trailing commas in the configuration JSON schema ( #48584 ) ( 40096d6 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "pixi-build-cmake-v0.4.9",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-cmake-v0.4.9",
+      "published": "2026-12-03T15:53:26Z",
+      "preview": "chore(release): bump version to v0.86.0 ( #7656 )",
+      "source": "pixi releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "pixi-build-mojo-v0.2.10",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-mojo-v0.2.10",
+      "published": "2026-12-03T15:53:26Z",
+      "preview": "chore(release): bump version to v0.86.0 ( #7656 )",
+      "source": "pixi releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "pixi-build-python-v0.8.9",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-python-v0.8.9",
+      "published": "2026-12-03T15:53:26Z",
+      "preview": "chore(release): bump version to v0.86.0 ( #7656 )",
+      "source": "pixi releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "pixi-build-r-v0.2.2",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-r-v0.2.2",
+      "published": "2026-12-03T15:53:26Z",
+      "preview": "chore(release): bump version to v0.86.0 ( #7656 )",
+      "source": "pixi releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "pixi-build-rattler-build-v0.4.9",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-rattler-build-v0.4.9",
+      "published": "2026-12-03T15:53:26Z",
+      "preview": "chore(release): bump version to v0.86.0 ( #7656 )",
+      "source": "pixi releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "pixi-build-ros-v0.8.0",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-ros-v0.8.0",
+      "published": "2026-12-03T15:53:26Z",
+      "preview": "chore(release): bump version to v0.86.0 ( #7656 )",
+      "source": "pixi releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "pixi-build-rust-v0.5.9",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-rust-v0.5.9",
+      "published": "2026-12-03T15:53:26Z",
+      "preview": "chore(release): bump version to v0.86.0 ( #7656 )",
+      "source": "pixi releases",
+      "category": "Multi-language"
+    },
     {
       "title": "45.14.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.14.0",
@@ -373,14 +437,6 @@
       "preview": "Release Notes Released on 2026-12-01. Preview features Require preview features recorded in uv.lock to be enabled before using its resolution, including with --frozen ( astral-sh/uv#23382 ) Allow uv check to select ty 1.x by default when no version is locked or requested ( astral-sh/uv#23482 ) Accept PEP 825 wheel variant dependency markers without applying variant-aware evaluation ( astral-sh/uv#23374 ) Bug fixes Select credentials from the most specific matching URL path prefix ( astral-sh/uv#23456 ) Preserve full versions when normalizing wildcard requirements that omit the dot before * ( a",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "45.9.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.9.1",
-      "published": "2026-12-01T17:04:10Z",
-      "preview": "45.9.1 (2026-12-01) Bug Fixes manager/helm-values: skip images containing template variables ( #47237 ) ( 959ba29 ), closes #43263 npm: use nested lockfile entry for nested overrides ( #47357 ) ( c7bb1e6 ) Documentation manager/github-actions: correct gh actions-lock behaviour with the SHA pinning policy ( #48546 ) ( 461879c ) Miscellaneous Chores deps: update cbrgm/pr-size-labeler-action action to v1.4.2 (main) ( #48538 ) ( 0a10808 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "swift-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
@@ -1975,54 +2031,6 @@
       "category": "System"
     },
     {
-      "title": "pixi-build-cmake-v0.4.8",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-cmake-v0.4.8",
-      "published": "2026-11-10T08:54:30Z",
-      "preview": "chore(release): bump backend versions ( #7485 )",
-      "source": "pixi releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "pixi-build-mojo-v0.2.9",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-mojo-v0.2.9",
-      "published": "2026-11-10T08:54:30Z",
-      "preview": "chore(release): bump backend versions ( #7485 )",
-      "source": "pixi releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "pixi-build-python-v0.8.8",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-python-v0.8.8",
-      "published": "2026-11-10T08:54:30Z",
-      "preview": "chore(release): bump backend versions ( #7485 )",
-      "source": "pixi releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "pixi-build-r-v0.2.1",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-r-v0.2.1",
-      "published": "2026-11-10T08:54:30Z",
-      "preview": "chore(release): bump backend versions ( #7485 )",
-      "source": "pixi releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "pixi-build-rattler-build-v0.4.8",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-rattler-build-v0.4.8",
-      "published": "2026-11-10T08:54:30Z",
-      "preview": "chore(release): bump backend versions ( #7485 )",
-      "source": "pixi releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "pixi-build-ros-v0.7.7",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-ros-v0.7.7",
-      "published": "2026-11-10T08:54:30Z",
-      "preview": "chore(release): bump backend versions ( #7485 )",
-      "source": "pixi releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "pixi-build-rust-v0.5.8",
       "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-rust-v0.5.8",
       "published": "2026-11-10T08:54:30Z",
@@ -2373,14 +2381,6 @@
       "preview": "About jj is a Git-compatible version control system that is both simple and powerful. See the installation instructions to get started. Release highlights Templates now have a top-level revset(revset: Stringify) -> List<Commit> function for evaluating revsets during templating. In colocated workspaces, jj describe -r@ , jj restore --into=@ , etc. no longer reset the staging area, just as snapshotting doesn't. jj new @- still resets it. Breaking changes In non-colocated workspaces, jj git fetch and push no longer update remote-tracking Git refs. Use jj git export to export remote bookmarks to G",
       "source": "jj releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v0.84.1",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/v0.84.1",
-      "published": "2026-11-04T17:01:29Z",
-      "preview": "[0.84.1] - 2026-11-04 ✨ Highlights This patch release fixes a memory-usage regression introduced in v0.82.1, alongside some smaller fixes and work towards future features. Features Integrate conda-pypi wheels using released rattler by @nichmor in #7392 pixi-build-ros: Rtklib by @Timple in #7461 Fixes cli: Fix multiple reporters problems by @lucascolley in #7429 export: Honour --ignore-source-errors in conda explicit export by @lucascolley in #7425 run: Detect only the installed environment's host by @lucascolley in #7462 reporters: Hide the repodata bar on clear with downloads in flight by @lu",
-      "source": "pixi releases",
-      "category": "Multi-language"
     },
     {
       "title": "3.3.6",
