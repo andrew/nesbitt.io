@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T05:30:46Z",
-  "cutoff": "2026-11-03T05:30:40Z",
+  "generated": "2026-12-03T06:45:46Z",
+  "cutoff": "2026-11-03T06:45:40Z",
   "feed_count": 104,
   "item_count": 299,
   "categories": [
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v2026.12.2",
+      "title": "v2026.12.2: SARIF output for mise audit, shim handling for untrusted configs, and bootstrap pull improvements",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.2",
-      "published": "2026-12-03T04:39:47Z",
-      "preview": "(audit) add SARIF output for GitHub code scanning by @jdx in [#…",
+      "published": "2026-12-03T06:36:19Z",
+      "preview": "mise audit can now write SARIF for GitHub code scanning. Shims can skip untrusted project configs instead of failing, and mise bootstrap pull can change one setting at a time, update mise on a schedule and report what its last run did. Fixes in this release restore global environment files for environments a project .miserc.toml selects, support age 1.4's post-quantum keys, and make native-tls macOS builds (such as Homebrew's) reach TLS 1.3 servers. Added SARIF output for mise audit . The new --format table|json|sarif flag can write a SARIF report for upload to GitHub code scanning. --json / -",
       "source": "mise releases",
       "category": "Multi-language"
     },
