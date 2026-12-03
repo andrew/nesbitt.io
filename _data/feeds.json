@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T20:28:03Z",
-  "cutoff": "2026-11-03T20:27:56Z",
+  "generated": "2026-12-03T21:25:59Z",
+  "cutoff": "2026-11-03T21:25:54Z",
   "feed_count": 104,
   "item_count": 302,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v0.86.0",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/v0.86.0",
+      "published": "2026-12-03T21:03:20Z",
+      "preview": "[0.86.0] - 2026-12-03 🔒 Security This release includes a fix to address a vulnerability on Windows where Pixi would read system configuration owned by a non-administrator. All users working on Windows systems where standard users can write to the system configuration while being untrusted by other users are encouraged to upgrade immediately. ✨ Highlights pixi lock has gained a new --with-constraint option, allowing you to enforce certain constraints while making only minimal changes to the lock file. https://pixi.prefix.dev/dev/security/#3-respond-to-advisories-with-constraints-and-overrides d",
+      "source": "pixi releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "Focused issue timeline in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+      "published": "2026-12-03T20:26:56Z",
+      "preview": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
       "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
@@ -517,14 +533,6 @@
       "preview": "ty, Astral's Python type checker and language server, is now stable and ready for production use.",
       "source": "Astral Blog",
       "category": "Python"
-    },
-    {
-      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
-      "published": "2026-11-30T23:04:03Z",
-      "preview": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di… The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
     },
     {
       "title": "v0.407.0",
@@ -2045,14 +2053,6 @@
       "preview": "Tagging release 2.35.6",
       "source": "Nix releases",
       "category": "System"
-    },
-    {
-      "title": "pixi-build-rust-v0.5.8",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-rust-v0.5.8",
-      "published": "2026-11-10T08:54:30Z",
-      "preview": "chore(release): bump backend versions ( #7485 )",
-      "source": "pixi releases",
-      "category": "Multi-language"
     },
     {
       "title": "October 2026 Releases",
