@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03T21:25:59Z",
-  "cutoff": "2026-11-03T21:25:54Z",
+  "generated": "2026-12-03T23:25:53Z",
+  "cutoff": "2026-11-03T23:25:47Z",
   "feed_count": 104,
-  "item_count": 302,
+  "item_count": 301,
   "categories": [
     ".NET",
     "C/C++",
@@ -2429,14 +2429,6 @@
       "preview": "Go 1.27 introduces new encoding/json/v2 and encoding/json/jsontext packages.",
       "source": "Go Blog",
       "category": "Go"
-    },
-    {
-      "title": "v29.9.3",
-      "url": "https://github.com/moby/moby/releases/tag/docker-v29.9.3",
-      "published": "2026-11-03T22:37:18Z",
-      "preview": "29.9.3 For a full list of pull requests and changes in this release, refer to the relevant GitHub milestones: docker/cli, 29.9.3 milestone moby/moby, 29.9.3 milestone Security This release includes fixes for multiple security vulnerabilities affecting Docker Engine and related components. CVE-2026-116587 Fix possible excessive CPU usage when parsing crafted RSA keys GHSA-mgcc-cww5-fp2q CVE-2026-116591 Fix a possible panic when decompressing zstd data GHSA-fpmh-frq8-7rj8 CVE-2026-115538 Fix missing encryption and spoofing protections for Swarm overlay networks after firewalld flushes Docker's i",
-      "source": "Docker Engine releases",
-      "category": "Containers"
     }
   ]
 }
