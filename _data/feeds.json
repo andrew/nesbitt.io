@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03T17:27:59Z",
-  "cutoff": "2026-11-03T17:27:53Z",
+  "generated": "2026-12-03T19:25:11Z",
+  "cutoff": "2026-11-03T19:25:05Z",
   "feed_count": 104,
-  "item_count": 301,
+  "item_count": 302,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v0.48.0",
+      "url": "https://github.com/jj-vcs/jj/releases/tag/v0.48.0",
+      "published": "2026-12-03T19:22:33Z",
+      "preview": "About jj is a Git-compatible version control system that is both simple and powerful. See the installation instructions to get started. Release highlights jj bookmark set and jj bookmark move now always move bookmarks backwards or sideways. The --allow-backwards flag for jj bookmark set and jj bookmark move is now a no-op. The graph lines in jj log , jj evolog , jj op log , jj op show , and jj op diff can now be colored. Each line uses one of the labels graph line0 to graph line11 , and keeps its label when it moves to another column. The labels have no color by default. Set them in the [color",
+      "source": "jj releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "8.3.0.4",
+      "url": "https://github.com/NuGet/NuGet.Client/releases/tag/8.3.0.4",
+      "published": "2026-12-03T19:10:36Z",
+      "preview": "Tag 8.3.0.4",
+      "source": "NuGet Client releases",
+      "category": ".NET"
+    },
     {
       "title": "SHA-256 Git repositories are now in public preview",
       "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
@@ -2421,14 +2437,6 @@
       "preview": "29.9.3 For a full list of pull requests and changes in this release, refer to the relevant GitHub milestones: docker/cli, 29.9.3 milestone moby/moby, 29.9.3 milestone Security This release includes fixes for multiple security vulnerabilities affecting Docker Engine and related components. CVE-2026-116587 Fix possible excessive CPU usage when parsing crafted RSA keys GHSA-mgcc-cww5-fp2q CVE-2026-116591 Fix a possible panic when decompressing zstd data GHSA-fpmh-frq8-7rj8 CVE-2026-115538 Fix missing encryption and spoofing protections for Swarm overlay networks after firewalld flushes Docker's i",
       "source": "Docker Engine releases",
       "category": "Containers"
-    },
-    {
-      "title": "Delivering Skills in NuGet packages",
-      "url": "https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/",
-      "published": "2026-11-03T19:00:14Z",
-      "preview": "Agent skills can be delivered in NuGet packages as a way to deliver up-to-date library documentation to models. The post Delivering Skills in NuGet packages appeared first on .NET Blog .",
-      "source": "NuGet Blog",
-      "category": ".NET"
     }
   ]
 }
