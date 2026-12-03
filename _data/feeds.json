@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03T02:37:03Z",
-  "cutoff": "2026-11-03T02:36:58Z",
+  "generated": "2026-12-03T03:33:43Z",
+  "cutoff": "2026-11-03T03:33:35Z",
   "feed_count": 104,
-  "item_count": 292,
+  "item_count": 300,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v1.9.0",
+      "url": "https://github.com/vltpkg/vltpkg/releases/tag/v1.9.0",
+      "published": "2026-12-03T02:46:11Z",
+      "preview": "What's Changed registry-client: trust only the CAs in npm_config_cafile by @evert in #2156 cli-sdk: check the public npm mirror for vlt updates by @ruyadorno in #2186 cli-sdk: retry a failed update check after an hour by @ruyadorno in #2187 cli-sdk: skip the update notifier on vlt install -g vlt by @ruyadorno in #2188 cli-sdk: skip the update notifier inside package scripts by @ruyadorno in #2189 cli-sdk: skip the update notifier for a project-local vlt by @ruyadorno in #2191 cli-sdk: fall back to the default update check interval by @ruyadorno in #2193 docs: list the remaining update notifier",
+      "source": "vlt CLI releases",
+      "category": "JavaScript"
+    },
     {
       "title": "7.0.19",
       "url": "https://github.com/Homebrew/brew/releases/tag/7.0.19",
@@ -343,6 +351,14 @@
       "category": "Registries"
     },
     {
+      "title": "Registry MCP Support",
+      "url": "https://vlt.io/blog/registry-mcp-support",
+      "published": "2026-12-01T10:00:00Z",
+      "preview": "Your agents can now connect to the vlt.io registry. Add the vlt.io MCP server to Claude, ChatGPT, Codex, VS Code and more, sign in with OAuth, and manage packages and trusted publishers with the same access your role gives you.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
+    },
+    {
       "title": "2026-11-30 Release",
       "url": "https://github.com/microsoft/vcpkg-tool/releases/tag/2026-11-30",
       "published": "2026-12-01T07:37:18Z",
@@ -591,14 +607,6 @@
       "category": "Python"
     },
     {
-      "title": "v1.9.0",
-      "url": "https://github.com/vltpkg/vltpkg/releases/tag/v1.9.0",
-      "published": "2026-11-27T17:12:11Z",
-      "preview": "What's Changed registry-client: trust only the CAs in npm_config_cafile by @evert in #2156 cli-sdk: check the public npm mirror for vlt updates by @ruyadorno in #2186 cli-sdk: retry a failed update check after an hour by @ruyadorno in #2187 cli-sdk: skip the update notifier on vlt install -g vlt by @ruyadorno in #2188 cli-sdk: skip the update notifier inside package scripts by @ruyadorno in #2189 cli-sdk: skip the update notifier for a project-local vlt by @ruyadorno in #2191 cli-sdk: fall back to the default update check interval by @ruyadorno in #2193 docs: list the remaining update notifier",
-      "source": "vlt CLI releases",
-      "category": "JavaScript"
-    },
-    {
       "title": "9.9.3",
       "url": "https://github.com/gradle/gradle/releases/tag/v9.9.3",
       "published": "2026-11-27T15:07:42Z",
@@ -621,6 +629,14 @@
       "preview": "Tag build swift-DEVELOPMENT-SNAPSHOT-2026-11-26-a",
       "source": "Swift Package Manager releases",
       "category": "Registries"
+    },
+    {
+      "title": "vlt v1.9.0: vlt stage and vlt trust",
+      "url": "https://vlt.io/blog/vlt-1-9",
+      "published": "2026-11-27T12:00:00Z",
+      "preview": "vlt v1.9.0 adds vlt stage, which uploads a version for a maintainer to approve before it is published, and vlt trust, which manages the CI workflows that publish without a token.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
     },
     {
       "title": "Announcing Rust 1.100.1",
@@ -1183,6 +1199,14 @@
       "category": "Registries"
     },
     {
+      "title": "vlt v1.8.1: faster repeat installs and bug fixes",
+      "url": "https://vlt.io/blog/vlt-1-8-1",
+      "published": "2026-11-19T12:00:00Z",
+      "preview": "vlt v1.8.1 makes vlt install return sooner on a project that is already up to date, and fixes bugs in lockfile installs, vlt pack and semver range comparisons.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
+    },
+    {
       "title": "Bun v1.4.5",
       "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5",
       "published": "2026-11-19T08:48:44Z",
@@ -1253,6 +1277,14 @@
       "preview": "Today the RubyGems team released Gemstash 2.9.0, which fixes 8 security vulnerabilities affecting earlier versions. The most serious one is an unauthenticated remote code execution bug, rated Critical with a CVSS v4.0 score of 10.0. If you run Gemstash anywhere, please upgrade to 2.9.0 right away, or turn the service off until you can. What is Gemstash and how does it relate to the RubyGems CLI and RubyGems.org? Gemstash is a small Ruby server that sits between RubyGems and Bundler clients and an upstream gem source, which is RubyGems.org by default. It caches gems so installs are faster and k",
       "source": "RubyGems Blog",
       "category": "Ruby"
+    },
+    {
+      "title": "vlt is open to everyone: a free npm registry, no account, no token",
+      "url": "https://vlt.io/blog/free-public-npm-mirror",
+      "published": "2026-11-18T12:00:00Z",
+      "preview": "vlt now serves the public npm registry to anyone: no sign-up, no token, one flag. Point npm, pnpm, yarn, bun or deno at it, and vlt already uses it by default.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
     },
     {
       "title": "Stricter checks for uploaded distributions on PyPI",
@@ -1567,6 +1599,14 @@
       "category": "Containers"
     },
     {
+      "title": "vlt v1.8.0: installs with no setup and simpler registry resolution",
+      "url": "https://vlt.io/blog/vlt-1-8",
+      "published": "2026-11-13T12:00:00Z",
+      "preview": "vlt v1.8.0 installs packages with no setup, through a built-in public npm mirror, and resolves dependencies that have no registry prefix from your own configuration.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
+    },
+    {
       "title": "v1.8.0",
       "url": "https://github.com/vltpkg/vltpkg/releases/tag/v1.8.0",
       "published": "2026-11-13T00:40:56Z",
@@ -1637,6 +1677,14 @@
       "preview": "What's Changed Component updates ⬆️ fix(portal): Add the missing i18n entries for the operate action and the configuration resource by @bupd in #24104 fix(http): redact the pagination Link in rejection errors by @bupd in #24095 fix(api): bound audited and manifest request bodies by @bupd in #24102 fix(webhook): store the normalized target address (backport #24075 ) by @bupd in #24098 [release-2.15] fix(cnai-parser): enforce actual byte limit to prevent decompression ( #23497 ) by @Vad1mo in #24146 [release-2.15] fix(replication): make the image resource filter take effect again ( #24176 ) by @",
       "source": "Harbor releases",
       "category": "Containers"
+    },
+    {
+      "title": "Act Accordingly: Making Next.js Apps Readable to AI Agents",
+      "url": "https://vlt.io/blog/act-accordingly",
+      "published": "2026-11-12T10:00:00Z",
+      "preview": "Agents navigate the web by trial and error. @affordances/md gives every Next.js page a Markdown version, generated from what your app already renders.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
     },
     {
       "title": "Announcing Rust 1.100.0",
@@ -1837,6 +1885,14 @@
       "preview": "[0.84.2] - 2026-11-10 ✨ Highlights This patch release fixes a memory usage regression from version 0.82.1 and introduces support for building AMD GPU variants with pixi-build-mojo. It also introduces the pixi self-update --nightly command, which can be used to install pixi from a recent build of its development branch. Features pixi_api: Add global install and uninstall to GlobalContext by @haecker-felix in #7447 Derive PyPI purls for the conda-pypi channel by @nichtmacho in #7477 pixi-build-mojo: Add explicit CPU and AMD GPU variants by @Hofer-Julian in #7431 Add pixi self-update --nightly by",
       "source": "pixi releases",
       "category": "Multi-language"
+    },
+    {
+      "title": "vlt v1.7.0: vlt deploy, selective updates and pinned git dependencies",
+      "url": "https://vlt.io/blog/vlt-1-7",
+      "published": "2026-11-10T12:00:00Z",
+      "preview": "vlt v1.7.0 adds the vlt deploy command, vlt update <pkg> and git dependencies locked to a commit, along with new agent skills commands and a round of fixes.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
     },
     {
       "title": "v2.16.0-rc3",
@@ -2159,12 +2215,28 @@
       "category": "JavaScript"
     },
     {
+      "title": "vlt v1.6.2 to v1.6.4: faster cold installs and clearer workspace runs",
+      "url": "https://vlt.io/blog/vlt-1-6-4",
+      "published": "2026-11-05T12:00:00Z",
+      "preview": "vlt v1.6.2 to v1.6.4 bring faster cold installs, clearer workspace runs and a vlt build that saves allow-scripts.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
+    },
+    {
       "title": "GSoC 2026 Showcase",
       "url": "https://www.swift.org/blog/gsoc-2026-showcase/",
       "published": "2026-11-05T11:30:00Z",
       "preview": "The Swift project once again participated in Google Summer of Code in 2026, pairing newcomers to open source with mentors to build new features for Swift and its ecosystem. This year, we ran three projects, all of which were completed successfully: DocC language features in SourceKit-LSP Task and TaskGroup tracking for Swift Concurrency Qualified name lookup for swift-syntax Here’s a short summary of each project, with links to the full writeups. DocC Language Features in SourceKit-LSP Mentee: Padmashree S S Mentors: Matthew Bastien , Prajwal Nadig Project writeup: [GSoC 2026] DocC Language Fe",
       "source": "Swift Blog",
       "category": "Registries"
+    },
+    {
+      "title": "Activity Logs & Usage",
+      "url": "https://vlt.io/blog/activity-and-usage",
+      "published": "2026-11-05T10:00:00Z",
+      "preview": "See who did what in your vlt.io account, and what is driving your Storage & Delivery usage.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
     },
     {
       "title": "2.1.0-RC3",
@@ -2349,14 +2421,6 @@
       "preview": "What's Changed (output): trace the install pipeline with VLT_TRACE and VLT_PHASES by @evert in #2077 (tar): unpack tarballs on a pool of worker threads by @evert in #2078 Release v1.6.2 by @vltops in #2080 Full Changelog : v1.6.1...v1.6.2",
       "source": "vlt CLI releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "0.13.7",
-      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.7",
-      "published": "2026-11-03T02:45:04Z",
-      "preview": "Release Notes Released on 2026-11-03. Preview features Add --output-version to uv workspace metadata for requesting a specific schema version ( #22958 ) Report aliased OSV records as a single vulnerability in uv audit ( #22990 ) Bug fixes Treat workspace member paths added by uv init or uv add as literals instead of glob patterns ( #23008 ) Prevent uv's Windows trampolines from closing handles they did not inherit ( #22977 ) Allow uvx to run tools with CPython builds whose versions contain local identifiers ( #23013 ) Generate valid module names when uv init creates packaged projects whose nam",
-      "source": "uv releases",
-      "category": "Python"
     }
   ]
 }
