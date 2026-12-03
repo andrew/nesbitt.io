@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03T11:27:44Z",
-  "cutoff": "2026-11-03T11:27:39Z",
+  "generated": "2026-12-03T12:38:41Z",
+  "cutoff": "2026-11-03T12:38:34Z",
   "feed_count": 104,
-  "item_count": 302,
+  "item_count": 301,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "0.19.4-beta",
+      "url": "https://github.com/elm/compiler/releases/tag/0.19.4",
+      "published": "2026-12-03T12:32:21Z",
+      "preview": "Please give the binaries a try and let me know how it goes! It should work just like any other 0.19.x release, but faster and with better error messages. The main changes are: Improved type inference code, especially around record types. I figured out how to preserve field order information through inference in more cases, and the error messages for record field mismatches should be better overall. Compiling my 850k line test application has gone from 2.840 seconds with 0.19.1 to 1.890 seconds with 0.19.4! I am very glad the techniques I learned with the Acadia compiler are working, and I have",
+      "source": "Elm releases",
+      "category": "Registries"
+    },
+    {
+      "title": "45.13.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.13.1",
+      "published": "2026-12-03T11:46:04Z",
+      "preview": "45.13.1 (2026-12-03) Bug Fixes instrumentation: instrument more of changelog parsing ( #47434 ) ( e63d526 ), closes #47334 Miscellaneous Chores deps: update astral-sh/setup-uv action to v10.4.2 (main) ( #48590 ) ( 79fbf93 ) Code Refactoring instrumentation/types: clarify difference between depName and packageName ( #48588 ) ( e00e95c ) Tests changelog: cover release notes error handling ( #48587 ) ( 94f5d51 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "20261203t110600-all",
       "url": "https://github.com/dart-lang/pub-dev/releases/tag/20261203t110600-all",
@@ -365,14 +381,6 @@
       "preview": "Tag build swift-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
       "source": "Swift Package Manager releases",
       "category": "Registries"
-    },
-    {
-      "title": "45.8.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.8.0",
-      "published": "2026-12-01T13:30:37Z",
-      "preview": "45.8.0 (2026-12-01) Features deps: update renovate-base-image to v14.4.0 (main) ( #48534 ) ( 54c9bb1 ) deps: update renovate-base-image to v14.5.0 (main) ( #48536 ) ( 91dd4bc ) Bug Fixes platform/local: pass the child env to git ls-files ( #48537 ) ( e39e577 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "20261201t104800-all",
@@ -2421,22 +2429,6 @@
       "preview": "What's Changed docker: don't raise on versions with more than one underscore-separated group by @v-sachin-sandhu in #16660 Enable Sorbet checking for Go modules specs by @JamieMagee in #16732 Enable Sorbet checking for pub specs by @JamieMagee in #16733 Enable Sorbet checking for pre-commit specs by @JamieMagee in #16734 terraform: don't crash when the lockfile has no entry for the updated provider by @v-sachin-sandhu in #16667 julia: report the running Julia as the language version by @IanButterworth in #16600 go_modules: report an import that no module provides as an unresolvable file by @v-",
       "source": "Dependabot Core releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "20261103t122300-all",
-      "url": "https://github.com/dart-lang/pub-dev/releases/tag/20261103t122300-all",
-      "published": "2026-11-03T12:23:06Z",
-      "preview": "Deployment at 2026-11-03T12:23:05.585353Z.",
-      "source": "pub.dev releases",
-      "category": "Registries"
-    },
-    {
-      "title": "5.4.7.0",
-      "url": "https://github.com/rpm-software-management/dnf5/releases/tag/5.4.7.0",
-      "published": "2026-11-03T11:40:54Z",
-      "preview": "Update translations from weblate createrepo's argv[0] should be program name reposync: add --latest-limit=N option cmake: disable WITH_HTML option by default doc/conf.py.in: drop stale and wrong comment Separate dependencies needed for html builds from man page deps doc/conf.py.in: add cmake's file(GENERATE ...) doc: Clarify option placement rules for general vs command-specific options CI tests: Test config-manager vendor policy subcommands doc: Update use of compact format for supplier policies doc: Document config-manager vendor policy subcommands config-manager: Bump version to 0.2.0 confi",
-      "source": "DNF5 releases",
-      "category": "System"
     }
   ]
 }
