@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T04:32:17Z",
-  "cutoff": "2026-11-03T04:32:12Z",
+  "generated": "2026-12-03T05:30:46Z",
+  "cutoff": "2026-11-03T05:30:40Z",
   "feed_count": 104,
   "item_count": 299,
   "categories": [
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.2",
+      "published": "2026-12-03T04:39:47Z",
+      "preview": "(audit) add SARIF output for GitHub code scanning by @jdx in [#…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.2",
+      "published": "2026-12-03T04:39:07Z",
+      "preview": "Release mise-oci 2026.12.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.2",
+      "published": "2026-12-03T04:39:00Z",
+      "preview": "Release mise-system 2026.12.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.2",
+      "published": "2026-12-03T04:38:53Z",
+      "preview": "Release vfox 2026.12.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.2",
+      "published": "2026-12-03T04:38:46Z",
+      "preview": "Release mise-system-packages 2026.12.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.2",
+      "published": "2026-12-03T04:38:37Z",
+      "preview": "Release mise-ui 2026.12.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.2",
+      "published": "2026-12-03T04:38:32Z",
+      "preview": "Release mise-util 2026.12.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.2",
+      "published": "2026-12-03T04:38:24Z",
+      "preview": "Release mise-sigstore 2026.12.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.2",
+      "published": "2026-12-03T04:38:15Z",
+      "preview": "Release mise-settings 2026.12.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-tls-v2026.12.1",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-tls-v2026.12.1",
+      "published": "2026-12-03T04:37:45Z",
+      "preview": "Release mise-tls 2026.12.1",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "v1.9.0",
       "url": "https://github.com/vltpkg/vltpkg/releases/tag/v1.9.0",
@@ -87,14 +167,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "v2026.12.1: Smarter `--affected` selection in monorepos, and container daemons on Windows",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.1",
-      "published": "2026-12-02T11:31:42Z",
-      "preview": "mise run --affected now selects fewer projects in monorepos. It attributes lockfile, workspace manifest and included-config changes to the projects they affect, infers Go workspace edges, can ignore files, and lists each task's dependencies in its JSON output. Container daemons now run on Windows, and this release fixes several install, task cache and bootstrap problems. Added Monorepo --affected selection uv.lock and Cargo.lock changes select only the projects they affect. pnpm-lock.yaml already worked this way. A bumped package now selects only the workspace members that depend on it, direct",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "45.12.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.12.0",
       "published": "2026-12-02T10:48:24Z",
@@ -109,78 +181,6 @@
       "preview": "Tag build swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
       "source": "Swift Package Manager releases",
       "category": "Registries"
-    },
-    {
-      "title": "mise-oci-v2026.12.1",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.1",
-      "published": "2026-12-02T09:30:09Z",
-      "preview": "Release mise-oci 2026.12.1",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.1",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.1",
-      "published": "2026-12-02T09:29:59Z",
-      "preview": "Release mise-system 2026.12.1",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.1",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.1",
-      "published": "2026-12-02T09:29:48Z",
-      "preview": "Release vfox 2026.12.1",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.1",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.1",
-      "published": "2026-12-02T09:29:43Z",
-      "preview": "Release mise-system-packages 2026.12.1",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.1",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.1",
-      "published": "2026-12-02T09:29:35Z",
-      "preview": "Release mise-ui 2026.12.1",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.1",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.1",
-      "published": "2026-12-02T09:29:30Z",
-      "preview": "Release mise-util 2026.12.1",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.1",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.1",
-      "published": "2026-12-02T09:29:23Z",
-      "preview": "Release mise-sigstore 2026.12.1",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.1",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.1",
-      "published": "2026-12-02T09:29:18Z",
-      "preview": "Release mise-settings 2026.12.1",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-lsp-v2026.12.0",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-lsp-v2026.12.0",
-      "published": "2026-12-02T09:29:04Z",
-      "preview": "Release mise-lsp 2026.12.0",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "v0.52.0",
