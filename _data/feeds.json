@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T22:22:35Z",
-  "cutoff": "2026-11-04T22:22:29Z",
+  "generated": "2026-12-04T23:22:25Z",
+  "cutoff": "2026-11-04T23:22:19Z",
   "feed_count": 104,
   "item_count": 297,
   "categories": [
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.15.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.3",
+      "published": "2026-12-04T23:08:07Z",
+      "preview": "45.15.3 (2026-12-04) Documentation update references to ubuntu to v26 (main) ( #48636 ) ( 80129d2 ) Miscellaneous Chores deps: update dependency tsrs to v7 (main) ( #48634 ) ( 05cfb58 ) Build System deps: update dependency croner to v11 (main) ( #48629 ) ( a6852fb ) deps: update dependency cronstrue to v3.51.0 (main) ( #48578 ) ( 05fd27b ) deps: update dependency editorconfig to v4 (main) ( #48630 ) ( 4c62c6f ) deps: update dependency emoji-regex to v11 (main) ( #48631 ) ( 97f977e ) deps: update dependency p-queue to v10 (main) ( #48632 ) ( ca96bac )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "published": "2026-12-04T22:59:55Z",
+      "preview": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "published": "2026-12-04T22:38:42Z",
+      "preview": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "45.15.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.2",
@@ -263,14 +287,6 @@
       "category": ".NET"
     },
     {
-      "title": "SHA-256 Git repositories are now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-      "published": "2026-12-03T17:11:20Z",
-      "preview": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
       "title": "45.14.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.14.1",
       "published": "2026-12-03T15:53:58Z",
@@ -423,14 +439,6 @@
       "category": "System"
     },
     {
-      "title": "Per-model token breakdown in the AI usage REST API",
-      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-      "published": "2026-12-02T18:22:05Z",
-      "preview": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
       "title": "v1.17.3",
       "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
       "published": "2026-12-02T13:43:10Z",
@@ -443,14 +451,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.12.1",
       "published": "2026-12-02T11:48:21Z",
       "preview": "45.12.1 (2026-12-02) Build System deps: update dependency ignore to v7.0.17 (main) ( #48575 ) ( 78a9da0 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.12.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.12.0",
-      "published": "2026-12-02T10:48:24Z",
-      "preview": "45.12.0 (2026-12-02) Features manager/circleci: support Functions ( #48258 ) ( 89d88cb ) workers: skip lock file maintenance for package files without lock files ( #48563 ) ( eb7b3d1 ) Bug Fixes manager/mix: treat an empty mix.lock as missing ( #48562 ) ( b87b974 ) Miscellaneous Chores deps: update dependency @types/node to v24.19.3 (main) ( #48568 ) ( 09a4c6f ) Continuous Integration release: retry the mkdocs build and restore its asset cache first ( #48570 ) ( 07499c7 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
