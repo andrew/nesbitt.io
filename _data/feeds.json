@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T14:24:38Z",
-  "cutoff": "2026-11-04T14:24:33Z",
+  "generated": "2026-12-04T16:24:26Z",
+  "cutoff": "2026-11-04T16:24:20Z",
   "feed_count": 104,
-  "item_count": 300,
+  "item_count": 301,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "0.13.13",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+      "published": "2026-12-04T15:28:05Z",
+      "preview": "Release Notes Released on 2026-12-04. Enhancements Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv#23504 ) Accept wasm32-pyemscripten_2025_0 as an alias for the Pyodide 2025 target triple ( astral-sh/uv#23505 ) Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ( astral-sh/uv#23484 ) Preview features Allow proxy-for to select an upstream index by URL instead of requiring a named index ( astral-sh/uv#23449 ) Allow the default index to be a proxy while retaining upstream URLs in uv.lock ( astral-sh/uv#23490 ) Configure proxy indexes with en",
+      "source": "uv releases",
+      "category": "Python"
+    },
     {
       "title": "pnpm 12.27",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v12.27.0",
