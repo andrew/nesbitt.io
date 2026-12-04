@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T18:26:34Z",
-  "cutoff": "2026-11-04T18:26:29Z",
+  "generated": "2026-12-04T21:22:11Z",
+  "cutoff": "2026-11-04T21:22:05Z",
   "feed_count": 104,
-  "item_count": 300,
+  "item_count": 298,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "published": "2026-12-04T20:53:47Z",
+      "preview": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "Repository code coverage view is now in public preview",
       "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
@@ -411,14 +419,6 @@
       "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
       "published": "2026-12-02T18:22:05Z",
       "preview": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Billing usage report API limited to the past 24 months",
-      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
-      "published": "2026-12-02T16:31:54Z",
-      "preview": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -2403,22 +2403,6 @@
       "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.8",
       "published": "2026-11-04T21:45:55Z",
       "preview": "BUG FIXES: The -v short option now again works as an alias for the version command and --version option, fixing an unintended regression in v1.13.0. ( #4769 ) Fixed panic when provided invalid state encryption configuration. ( #4783 ) Full Changelog : v1.13.2...v1.13.8",
-      "source": "OpenTofu releases",
-      "category": "Infrastructure as Code"
-    },
-    {
-      "title": "v1.13.7",
-      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.7",
-      "published": "2026-11-04T21:06:18Z",
-      "preview": "1.13.7",
-      "source": "OpenTofu releases",
-      "category": "Infrastructure as Code"
-    },
-    {
-      "title": "v1.13.6",
-      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.6",
-      "published": "2026-11-04T20:26:24Z",
-      "preview": "1.13.6",
       "source": "OpenTofu releases",
       "category": "Infrastructure as Code"
     }
