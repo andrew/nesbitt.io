@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T13:23:45Z",
-  "cutoff": "2026-11-04T13:23:39Z",
+  "generated": "2026-12-04T14:24:38Z",
+  "cutoff": "2026-11-04T14:24:33Z",
   "feed_count": 104,
-  "item_count": 298,
+  "item_count": 300,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,6 +23,22 @@
   ],
   "items": [
     {
+      "title": "pnpm 12.27",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.27.0",
+      "published": "2026-12-04T14:07:33Z",
+      "preview": "This release adds the gh-release: protocol, which installs command-line tools from any GitHub repository's releases. It also installs more aqua: tool formats and gives Windows commands an .exe that Cargo and rustc can run. The release carries a security fix in the node-gyp bundled with pnpm. Minor Changes Added the gh-release: protocol. It installs a command-line tool from the assets of a GitHub repository's releases, for a tool the aqua registry has no entry for, such as pnpm add my-tool@gh-release:owner/repo . The new ghReleaseTools setting names the release asset and the commands of a gh-re",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "3.3.9",
+      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
+      "published": "2026-12-04T14:05:56Z",
+      "preview": "apt Debian release 3.3.9",
+      "source": "APT releases",
+      "category": "System"
+    },
+    {
       "title": "45.15.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.1",
       "published": "2026-12-04T12:56:22Z",
@@ -37,14 +53,6 @@
       "preview": "45.15.0 (2026-12-04) Features manager/julia: extract locked versions ( #47863 ) ( 69c7119 ), closes #47911 Code Refactoring lookup: log the unversioned skip reason with if/else ( #48617 ) ( e98a42b )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v12.27.0",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.27.0",
-      "published": "2026-12-04T12:29:39Z",
-      "preview": "=v12.27.0",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "v2026.12.3: Declared agent skills, uninstall hooks, and monorepo-wide mise audit",
@@ -172,6 +180,14 @@
       "published": "2026-12-04T00:30:02Z",
       "preview": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
       "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "pnpm 12.27.0",
+      "url": "https://pnpm.io/blog/releases/12.27.0",
+      "published": "2026-12-04T00:00:00Z",
+      "preview": "This release adds the gh-release: protocol, which installs command-line tools from any GitHub repository's releases. It also installs more aqua: tool formats and gives Windows commands an .exe that Cargo and rustc can run. The release carries a security fix in the node-gyp bundled with pnpm.",
+      "source": "pnpm Blog",
       "category": "JavaScript"
     },
     {
