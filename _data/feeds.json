@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03T23:25:53Z",
-  "cutoff": "2026-11-03T23:25:47Z",
+  "generated": "2026-12-04T01:11:59Z",
+  "cutoff": "2026-11-04T01:11:55Z",
   "feed_count": 104,
-  "item_count": 301,
+  "item_count": 300,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "Pull request Overview updates for comments and reviews",
+      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+      "published": "2026-12-04T00:30:02Z",
+      "preview": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "published": "2026-12-03T23:47:58Z",
+      "preview": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "v0.86.0",
       "url": "https://github.com/prefix-dev/pixi/releases/tag/v0.86.0",
@@ -453,22 +469,6 @@
       "preview": "45.11.0 (2026-12-01) Features manager: let lock file maintenance without lock files skip the minimum release age ( #48543 ) ( 7c18c53 ) Miscellaneous Chores deps: update astral-sh/setup-uv action to v10.4.1 (main) ( #48554 ) ( d6bb51c ) deps: update dependency astral-sh/uv to v0.13.11 (main) ( #48555 ) ( 4420e24 ) Code Refactoring manager: group lock file maintenance metadata into lockFileMaintenanceSupport ( #48544 ) ( b474d87 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "Upcoming GitHub platform limits protect the customer experience",
-      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
-      "published": "2026-12-01T21:10:28Z",
-      "preview": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf… The post Upcoming GitHub platform limits protect the customer experience appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "The GitHub command palette, rebuilt",
-      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
-      "published": "2026-12-01T20:08:10Z",
-      "preview": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to… The post The GitHub command palette, rebuilt appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
     },
     {
       "title": "45.10.0",
@@ -2421,14 +2421,6 @@
       "preview": "No user-facing changes. 🐍 PyPI release 📜 Full Changelog",
       "source": "pipx releases",
       "category": "Python"
-    },
-    {
-      "title": "A new Go API for JSON",
-      "url": "https://go.dev/blog/jsonv2",
-      "published": "2026-11-04T00:00:00Z",
-      "preview": "Go 1.27 introduces new encoding/json/v2 and encoding/json/jsontext packages.",
-      "source": "Go Blog",
-      "category": "Go"
     }
   ]
 }
