@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T06:33:28Z",
-  "cutoff": "2026-11-04T06:33:22Z",
+  "generated": "2026-12-04T10:23:30Z",
+  "cutoff": "2026-11-04T10:23:22Z",
   "feed_count": 104,
-  "item_count": 300,
+  "item_count": 299,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,94 @@
     "System"
   ],
   "items": [
+    {
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "published": "2026-12-04T09:57:29Z",
+      "preview": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.3",
+      "published": "2026-12-04T09:25:23Z",
+      "preview": "(audit) check every monorepo project with --monorepo and skip g…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-daemons-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.3",
+      "published": "2026-12-04T09:24:45Z",
+      "preview": "Release mise-daemons 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.3",
+      "published": "2026-12-04T09:24:36Z",
+      "preview": "Release mise-oci 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.3",
+      "published": "2026-12-04T09:24:28Z",
+      "preview": "Release mise-system 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.3",
+      "published": "2026-12-04T09:24:17Z",
+      "preview": "Release vfox 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.3",
+      "published": "2026-12-04T09:24:08Z",
+      "preview": "Release mise-system-packages 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.3",
+      "published": "2026-12-04T09:24:00Z",
+      "preview": "Release mise-ui 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.3",
+      "published": "2026-12-04T09:23:52Z",
+      "preview": "Release mise-util 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.3",
+      "published": "2026-12-04T09:23:43Z",
+      "preview": "Release mise-sigstore 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.3",
+      "published": "2026-12-04T09:23:36Z",
+      "preview": "Release mise-settings 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "v2.13.0-beta1",
       "url": "https://github.com/macports/macports-base/releases/tag/v2.13.0-beta1",
@@ -239,86 +327,6 @@
       "category": "Registries"
     },
     {
-      "title": "v2026.12.2: SARIF output for mise audit, shim handling for untrusted configs, and bootstrap pull improvements",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.2",
-      "published": "2026-12-03T06:36:19Z",
-      "preview": "mise audit can now write SARIF for GitHub code scanning. Shims can skip untrusted project configs instead of failing, and mise bootstrap pull can change one setting at a time, update mise on a schedule and report what its last run did. Fixes in this release restore global environment files for environments a project .miserc.toml selects, support age 1.4's post-quantum keys, and make native-tls macOS builds (such as Homebrew's) reach TLS 1.3 servers. Added SARIF output for mise audit . The new --format table|json|sarif flag can write a SARIF report for upload to GitHub code scanning. --json / -",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.2",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.2",
-      "published": "2026-12-03T04:39:07Z",
-      "preview": "Release mise-oci 2026.12.2",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.2",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.2",
-      "published": "2026-12-03T04:39:00Z",
-      "preview": "Release mise-system 2026.12.2",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.2",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.2",
-      "published": "2026-12-03T04:38:53Z",
-      "preview": "Release vfox 2026.12.2",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.2",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.2",
-      "published": "2026-12-03T04:38:46Z",
-      "preview": "Release mise-system-packages 2026.12.2",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.2",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.2",
-      "published": "2026-12-03T04:38:37Z",
-      "preview": "Release mise-ui 2026.12.2",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.2",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.2",
-      "published": "2026-12-03T04:38:32Z",
-      "preview": "Release mise-util 2026.12.2",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.2",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.2",
-      "published": "2026-12-03T04:38:24Z",
-      "preview": "Release mise-sigstore 2026.12.2",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.2",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.2",
-      "published": "2026-12-03T04:38:15Z",
-      "preview": "Release mise-settings 2026.12.2",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-tls-v2026.12.1",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-tls-v2026.12.1",
-      "published": "2026-12-03T04:37:45Z",
-      "preview": "Release mise-tls 2026.12.1",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "v1.9.0",
       "url": "https://github.com/vltpkg/vltpkg/releases/tag/v1.9.0",
       "published": "2026-12-03T02:46:11Z",
@@ -355,14 +363,6 @@
       "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
       "published": "2026-12-02T16:07:21Z",
       "preview": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… The post Usage reports now include a user ID column appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "pull_request_target enforcement begins December 2",
-      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
-      "published": "2026-12-02T13:44:10Z",
-      "preview": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al… The post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -2411,14 +2411,6 @@
       "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.6",
       "published": "2026-11-04T12:22:47Z",
       "preview": "apt Debian release 3.3.6",
-      "source": "APT releases",
-      "category": "System"
-    },
-    {
-      "title": "1.4.12",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/1.4.12",
-      "published": "2026-11-04T09:50:10Z",
-      "preview": "apt Debian release 1.4.12",
       "source": "APT releases",
       "category": "System"
     }
