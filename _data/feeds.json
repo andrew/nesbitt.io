@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05T00:41:15Z",
-  "cutoff": "2026-11-05T00:41:11Z",
+  "generated": "2026-12-05T01:22:49Z",
+  "cutoff": "2026-11-05T01:22:44Z",
   "feed_count": 104,
-  "item_count": 294,
+  "item_count": 293,
   "categories": [
     ".NET",
     "C/C++",
@@ -2365,14 +2365,6 @@
       "preview": "RubyGems 4.0.24 Enhancements: Installs bundler 4.0.24 as a default gem. Bug fixes: Skip executable removal gracefully when the bin directory is missing. Pull request #9963 by Evan Li and Hiroshi SHIBATA Fix file locks letting multiple processes in when lock files are removed. Pull request #9930 by Richard Janita and Hiroshi SHIBATA Turn off echo before printing the password prompt. Pull request #9969 by Mike Dalessio Documentation: [DOC] Fix link. Pull request #10014 by Burdette Lamar Bundler 4.0.24 Enhancements: Read the Ruby version from mise's inline table form. Pull request #9991 by Hirosh",
       "source": "RubyGems releases",
       "category": "Ruby"
-    },
-    {
-      "title": "v0.47.1",
-      "url": "https://github.com/jj-vcs/jj/releases/tag/v0.47.1",
-      "published": "2026-11-05T00:44:24Z",
-      "preview": "This release fixes a dependency error that broke Linux builds in the 0.47.0 release. About jj is a Git-compatible version control system that is both simple and powerful. See the installation instructions to get started. Deprecations The git.sign-on-push boolean option is deprecated in favor of the revsets.git-sign-on-push revset. The default value is none() . If git.sign-on-push was previously set to true , it will be migrated to revsets.git-sign-on-push = \"~signed() & mine()\" . New features New revsets.git-sign-on-push config option containing the revset of commits to be signed when jj git p",
-      "source": "jj releases",
-      "category": "Infrastructure"
     }
   ]
 }
