@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T17:29:13Z",
-  "total_posts": 242,
-  "total_words": 341665,
-  "reading_minutes": 1709,
-  "average_words": 1412,
+  "generated_at": "2026-12-05T10:16:21Z",
+  "total_posts": 244,
+  "total_words": 344226,
+  "reading_minutes": 1722,
+  "average_words": 1411,
   "longest_post": {
     "title": "Skills Registry Threat Models",
     "url": "/2026/06/03/skills-registry-threat-models.html",
@@ -20,16 +20,16 @@
     "date": "2017-02-24"
   },
   "last_post": {
-    "title": "This Week in Source Control: 2 December 2026",
-    "url": "/2026/12/02/this-week-in-source-control.html",
-    "date": "2026-12-02"
+    "title": "This Week in Package Management: 5 December 2026",
+    "url": "/2026/12/05/this-week-in-package-management.html",
+    "date": "2026-12-05"
   },
   "years_active": 9.8,
-  "posts_per_month": 2.0,
+  "posts_per_month": 2.1,
   "posts_by_year": [
     {
       "year": 2026,
-      "count": 202
+      "count": 204
     },
     {
       "year": 2025,
@@ -55,7 +55,7 @@
   "posts_by_month": [
     {
       "month": "2026-12",
-      "count": 1
+      "count": 3
     },
     {
       "month": "2026-11",
@@ -135,14 +135,14 @@
     "monday": 30,
     "tuesday": 37,
     "wednesday": 31,
-    "thursday": 41,
+    "thursday": 42,
     "friday": 39,
-    "saturday": 46
+    "saturday": 47
   },
   "tags": [
     {
       "name": "package-managers",
-      "count": 161
+      "count": 163
     },
     {
       "name": "security",
@@ -154,11 +154,11 @@
     },
     {
       "name": "weekly",
-      "count": 34
+      "count": 35
     },
     {
       "name": "reference",
-      "count": 33
+      "count": 34
     },
     {
       "name": "satire",
@@ -166,11 +166,11 @@
     },
     {
       "name": "deep-dive",
-      "count": 29
+      "count": 30
     },
     {
       "name": "twipm",
-      "count": 28
+      "count": 29
     },
     {
       "name": "git",
@@ -225,11 +225,11 @@
       "count": 7
     },
     {
-      "name": "go",
-      "count": 6
+      "name": "sbom",
+      "count": 7
     },
     {
-      "name": "sbom",
+      "name": "go",
       "count": 6
     },
     {
@@ -261,6 +261,10 @@
       "count": 4
     },
     {
+      "name": "versioning",
+      "count": 3
+    },
+    {
       "name": "rust",
       "count": 3
     },
@@ -286,10 +290,6 @@
     },
     {
       "name": "roundup",
-      "count": 2
-    },
-    {
-      "name": "versioning",
       "count": 2
     },
     {
@@ -616,6 +616,20 @@
       ]
     },
     {
+      "url": "/2026/05/01/patching-and-forking-in-package-managers.html",
+      "title": "Patching and forking in package managers",
+      "inbound_count": 7,
+      "inbound_from": [
+        "/2026/05/02/a-github-for-maintainers.html",
+        "/2026/05/08/weekend-at-bernies.html",
+        "/2026/05/15/language-registries-are-unstable-by-default.html",
+        "/2026/06/29/unbundling-the-standard-library.html",
+        "/2026/09/22/unfinished-work-in-package-security.html",
+        "/2026/11/06/weekend-at-bernies-ii.html",
+        "/2026/12/03/purl-and-vers-in-practice.html"
+      ]
+    },
+    {
       "url": "/2026/05/04/package-manager-cwes.html",
       "title": "Package Manager CWEs",
       "inbound_count": 7,
@@ -693,19 +707,6 @@
         "/2026/01/29/zig-and-the-mxn-supply-chain-problem.html",
         "/2026/01/30/will-ai-make-package-managers-redundant.html",
         "/2026/10/07/package-management-rfcs.html"
-      ]
-    },
-    {
-      "url": "/2026/05/01/patching-and-forking-in-package-managers.html",
-      "title": "Patching and forking in package managers",
-      "inbound_count": 6,
-      "inbound_from": [
-        "/2026/05/02/a-github-for-maintainers.html",
-        "/2026/05/08/weekend-at-bernies.html",
-        "/2026/05/15/language-registries-are-unstable-by-default.html",
-        "/2026/06/29/unbundling-the-standard-library.html",
-        "/2026/09/22/unfinished-work-in-package-security.html",
-        "/2026/11/06/weekend-at-bernies-ii.html"
       ]
     },
     {
@@ -826,6 +827,28 @@
       ]
     },
     {
+      "url": "/2026/02/14/package-management-namespaces.html",
+      "title": "Package Management Namespaces",
+      "inbound_count": 4,
+      "inbound_from": [
+        "/2026/02/23/where-do-specifications-fit-in-the-dependency-tree.html",
+        "/2026/03/03/package-management-is-naming-all-the-way-down.html",
+        "/2026/07/23/package-name-prefixes.html",
+        "/2026/12/03/purl-and-vers-in-practice.html"
+      ]
+    },
+    {
+      "url": "/2026/02/17/platform-strings.html",
+      "title": "Platform Strings",
+      "inbound_count": 4,
+      "inbound_from": [
+        "/2026/02/19/go-modules-for-package-management-tooling.html",
+        "/2026/03/03/package-management-is-naming-all-the-way-down.html",
+        "/2026/07/30/wheels-bottles-images.html",
+        "/2026/12/03/purl-and-vers-in-practice.html"
+      ]
+    },
+    {
       "url": "/2026/04/28/github-actions-is-the-weakest-link.html",
       "title": "GitHub Actions is the weakest link",
       "inbound_count": 4,
@@ -848,6 +871,17 @@
       ]
     },
     {
+      "url": "/2026/05/11/proxy.html",
+      "title": "proxy",
+      "inbound_count": 4,
+      "inbound_from": [
+        "/2026/05/15/language-registries-are-unstable-by-default.html",
+        "/2026/05/19/dumb-ways-for-an-open-source-project-to-die.html",
+        "/2026/09/08/whats-new-in-git-pkgs.html",
+        "/2026/12/03/purl-and-vers-in-practice.html"
+      ]
+    },
+    {
       "url": "/2026/05/24/signing-is-for-the-bad-days.html",
       "title": "Signing is for the bad days",
       "inbound_count": 4,
@@ -867,6 +901,17 @@
         "/2026/09/22/package-manager-threat-model-revisited.html",
         "/2026/09/22/unfinished-work-in-package-security.html",
         "/2026/11/06/weekend-at-bernies-ii.html"
+      ]
+    },
+    {
+      "url": "/2026/07/17/plumbing-homebrew-into-the-vulnerability-ecosystem.html",
+      "title": "Plumbing Homebrew into the vulnerability ecosystem",
+      "inbound_count": 4,
+      "inbound_from": [
+        "/2026/07/18/this-week-in-package-management.html",
+        "/2026/08/04/brew-install-actions-checkout.html",
+        "/2026/09/22/unfinished-work-in-package-security.html",
+        "/2026/12/03/purl-and-vers-in-practice.html"
       ]
     },
     {
@@ -921,26 +966,6 @@
       ]
     },
     {
-      "url": "/2026/02/14/package-management-namespaces.html",
-      "title": "Package Management Namespaces",
-      "inbound_count": 3,
-      "inbound_from": [
-        "/2026/02/23/where-do-specifications-fit-in-the-dependency-tree.html",
-        "/2026/03/03/package-management-is-naming-all-the-way-down.html",
-        "/2026/07/23/package-name-prefixes.html"
-      ]
-    },
-    {
-      "url": "/2026/02/17/platform-strings.html",
-      "title": "Platform Strings",
-      "inbound_count": 3,
-      "inbound_from": [
-        "/2026/02/19/go-modules-for-package-management-tooling.html",
-        "/2026/03/03/package-management-is-naming-all-the-way-down.html",
-        "/2026/07/30/wheels-bottles-images.html"
-      ]
-    },
-    {
       "url": "/2026/02/18/what-package-registries-could-borrow-from-oci.html",
       "title": "What Package Registries Could Borrow from OCI",
       "inbound_count": 3,
@@ -971,16 +996,6 @@
       ]
     },
     {
-      "url": "/2026/05/11/proxy.html",
-      "title": "proxy",
-      "inbound_count": 3,
-      "inbound_from": [
-        "/2026/05/15/language-registries-are-unstable-by-default.html",
-        "/2026/05/19/dumb-ways-for-an-open-source-project-to-die.html",
-        "/2026/09/08/whats-new-in-git-pkgs.html"
-      ]
-    },
-    {
       "url": "/2026/05/12/not-a-security-issue.html",
       "title": "Not a Security Issue",
       "inbound_count": 3,
@@ -988,16 +1003,6 @@
         "/2026/06/25/scrutineer.html",
         "/2026/09/22/unfinished-work-in-package-security.html",
         "/2026/11/06/weekend-at-bernies-ii.html"
-      ]
-    },
-    {
-      "url": "/2026/07/17/plumbing-homebrew-into-the-vulnerability-ecosystem.html",
-      "title": "Plumbing Homebrew into the vulnerability ecosystem",
-      "inbound_count": 3,
-      "inbound_from": [
-        "/2026/07/18/this-week-in-package-management.html",
-        "/2026/08/04/brew-install-actions-checkout.html",
-        "/2026/09/22/unfinished-work-in-package-security.html"
       ]
     },
     {
@@ -1465,6 +1470,14 @@
       ]
     },
     {
+      "url": "/2026/03/03/package-management-is-naming-all-the-way-down.html",
+      "title": "Package Management is Naming All the Way Down",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/03/purl-and-vers-in-practice.html"
+      ]
+    },
+    {
       "url": "/2026/03/12/reviewing-enisas-package-manager-advisory.html",
       "title": "Reviewing ENISA's Package Manager Advisory",
       "inbound_count": 1,
@@ -1673,6 +1686,22 @@
       ]
     },
     {
+      "url": "/2026/08/27/bazel-module-versions-arent-semver.html",
+      "title": "Bazel Module Versions Aren't SemVer",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/03/purl-and-vers-in-practice.html"
+      ]
+    },
+    {
+      "url": "/2026/09/01/git-submodules-as-a-package-manager.html",
+      "title": "Git Submodules as a Package Manager",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/03/purl-and-vers-in-practice.html"
+      ]
+    },
+    {
       "url": "/2026/09/12/this-week-in-package-management.html",
       "title": "This Week in Package Management: 12 September 2026",
       "inbound_count": 1,
@@ -1759,16 +1788,24 @@
       "inbound_from": [
         "/2026/12/02/this-week-in-source-control.html"
       ]
+    },
+    {
+      "url": "/2026/12/02/this-week-in-source-control.html",
+      "title": "This Week in Source Control: 2 December 2026",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/05/this-week-in-package-management.html"
+      ]
     }
   ],
   "external_links": {
-    "total": 6340,
-    "unique": 5109,
+    "total": 6520,
+    "unique": 5272,
     "domains": [
       {
         "host": "github.com",
-        "count": 2090,
-        "posts": 182
+        "count": 2224,
+        "posts": 184
       },
       {
         "host": "en.wikipedia.org",
@@ -1777,18 +1814,18 @@
       },
       {
         "host": "github.blog",
-        "count": 86,
-        "posts": 43
+        "count": 88,
+        "posts": 44
       },
       {
         "host": "arxiv.org",
-        "count": 74,
-        "posts": 41
+        "count": 77,
+        "posts": 42
       },
       {
         "host": "pnpm.io",
-        "count": 64,
-        "posts": 39
+        "count": 67,
+        "posts": 40
       },
       {
         "host": "nvd.nist.gov",
@@ -1851,14 +1888,14 @@
         "posts": 5
       },
       {
+        "host": "fzakaria.com",
+        "count": 23,
+        "posts": 13
+      },
+      {
         "host": "docs.github.com",
         "count": 22,
         "posts": 20
-      },
-      {
-        "host": "fzakaria.com",
-        "count": 21,
-        "posts": 12
       },
       {
         "host": "blog.packagist.com",
@@ -1872,8 +1909,8 @@
       },
       {
         "host": "opensourcesecurity.io",
-        "count": 19,
-        "posts": 20
+        "count": 20,
+        "posts": 21
       },
       {
         "host": "manifest.fm",
@@ -1926,6 +1963,11 @@
         "posts": 10
       },
       {
+        "host": "salsa.debian.org",
+        "count": 13,
+        "posts": 10
+      },
+      {
         "host": "talkpython.fm",
         "count": 13,
         "posts": 2
@@ -1942,11 +1984,6 @@
       },
       {
         "host": "doi.org",
-        "count": 12,
-        "posts": 9
-      },
-      {
-        "host": "salsa.debian.org",
         "count": 12,
         "posts": 9
       },
@@ -2018,7 +2055,7 @@
       {
         "host": "mastodon.social",
         "count": 10,
-        "posts": 60
+        "posts": 61
       },
       {
         "host": "openssfcdeu2026.sched.com",
@@ -2146,6 +2183,16 @@
         "posts": 6
       },
       {
+        "host": "vlt.io",
+        "count": 8,
+        "posts": 6
+      },
+      {
+        "host": "astral.sh",
+        "count": 7,
+        "posts": 9
+      },
+      {
         "host": "blog.gitea.com",
         "count": 7,
         "posts": 5
@@ -2191,11 +2238,6 @@
         "posts": 11
       },
       {
-        "host": "vlt.io",
-        "count": 7,
-        "posts": 5
-      },
-      {
         "host": "www.cisa.gov",
         "count": 7,
         "posts": 7
@@ -2219,11 +2261,6 @@
         "host": "www.usenix.org",
         "count": 7,
         "posts": 5
-      },
-      {
-        "host": "astral.sh",
-        "count": 6,
-        "posts": 8
       },
       {
         "host": "blog.cocoapods.org",
@@ -2261,6 +2298,11 @@
         "posts": 8
       },
       {
+        "host": "fosstodon.org",
+        "count": 6,
+        "posts": 4
+      },
+      {
         "host": "jfrog.com",
         "count": 6,
         "posts": 10
@@ -2274,6 +2316,11 @@
         "host": "metacpan.org",
         "count": 6,
         "posts": 5
+      },
+      {
+        "host": "nixos.org",
+        "count": 6,
+        "posts": 10
       },
       {
         "host": "research.swtch.com",
@@ -2336,9 +2383,19 @@
         "posts": 5
       },
       {
+        "host": "cran.r-project.org",
+        "count": 5,
+        "posts": 5
+      },
+      {
         "host": "digital-strategy.ec.europa.eu",
         "count": 5,
         "posts": 7
+      },
+      {
+        "host": "discourse.nixos.org",
+        "count": 5,
+        "posts": 6
       },
       {
         "host": "docs.deno.com",
@@ -2376,11 +2433,6 @@
         "posts": 4
       },
       {
-        "host": "nixos.org",
-        "count": 5,
-        "posts": 9
-      },
-      {
         "host": "opam.ocaml.org",
         "count": 5,
         "posts": 6
@@ -2394,6 +2446,11 @@
         "host": "perldoc.perl.org",
         "count": 5,
         "posts": 3
+      },
+      {
+        "host": "rustfoundation.org",
+        "count": 5,
+        "posts": 6
       },
       {
         "host": "tangled.org",
@@ -2446,11 +2503,6 @@
         "posts": 1
       },
       {
-        "host": "cran.r-project.org",
-        "count": 4,
-        "posts": 4
-      },
-      {
         "host": "curl.se",
         "count": 4,
         "posts": 2
@@ -2459,11 +2511,6 @@
         "host": "developer.apple.com",
         "count": 4,
         "posts": 4
-      },
-      {
-        "host": "discourse.nixos.org",
-        "count": 4,
-        "posts": 5
       },
       {
         "host": "docs.conan.io",
@@ -2526,6 +2573,11 @@
         "posts": 5
       },
       {
+        "host": "phpc.social",
+        "count": 4,
+        "posts": 2
+      },
+      {
         "host": "podcast.sustainoss.org",
         "count": 4,
         "posts": 4
@@ -2539,11 +2591,6 @@
         "host": "repos.openssf.org",
         "count": 4,
         "posts": 6
-      },
-      {
-        "host": "rustfoundation.org",
-        "count": 4,
-        "posts": 5
       },
       {
         "host": "simonwillison.net",
@@ -2664,11 +2711,6 @@
         "host": "fossil-scm.org",
         "count": 3,
         "posts": 1
-      },
-      {
-        "host": "fosstodon.org",
-        "count": 3,
-        "posts": 3
       },
       {
         "host": "gitroot.dev",
@@ -3028,7 +3070,7 @@
       {
         "host": "ecosyste.ms",
         "count": 2,
-        "posts": 37
+        "posts": 38
       },
       {
         "host": "embracethered.com",
@@ -3378,7 +3420,7 @@
       {
         "host": "tc54.org",
         "count": 2,
-        "posts": 1
+        "posts": 2
       },
       {
         "host": "tenderlovemaking.com",
@@ -3802,6 +3844,11 @@
       },
       {
         "host": "blog.p2pfoundation.net",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "blog.piwheels.org",
         "count": 1,
         "posts": 1
       },
@@ -4826,6 +4873,11 @@
         "posts": 1
       },
       {
+        "host": "gulpjs.com",
+        "count": 1,
+        "posts": 1
+      },
+      {
         "host": "hachyderm.io",
         "count": 1,
         "posts": 1
@@ -5226,6 +5278,11 @@
         "posts": 1
       },
       {
+        "host": "meiert.com",
+        "count": 1,
+        "posts": 1
+      },
+      {
         "host": "melpa.org",
         "count": 1,
         "posts": 1
@@ -5502,11 +5559,6 @@
       },
       {
         "host": "pfultz2.com",
-        "count": 1,
-        "posts": 1
-      },
-      {
-        "host": "phpc.social",
         "count": 1,
         "posts": 1
       },
@@ -5877,6 +5929,11 @@
       },
       {
         "host": "sedimental.org",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "seirs.dev",
         "count": 1,
         "posts": 1
       },
@@ -6732,6 +6789,11 @@
       },
       {
         "host": "www.maturin.rs",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "www.mikeperham.com",
         "count": 1,
         "posts": 1
       },
