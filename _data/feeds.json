@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T23:22:25Z",
-  "cutoff": "2026-11-04T23:22:19Z",
+  "generated": "2026-12-05T00:41:15Z",
+  "cutoff": "2026-11-05T00:41:11Z",
   "feed_count": 104,
-  "item_count": 297,
+  "item_count": 294,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-05T00:12:46Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
+    {
+      "title": "Billing contact email verification is now available",
+      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+      "published": "2026-12-04T23:13:59Z",
+      "preview": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "45.15.3",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.3",
@@ -263,14 +279,6 @@
       "category": "JavaScript"
     },
     {
-      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-      "published": "2026-12-03T20:05:47Z",
-      "preview": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
       "title": "v0.48.0",
       "url": "https://github.com/jj-vcs/jj/releases/tag/v0.48.0",
       "published": "2026-12-03T19:22:33Z",
@@ -493,14 +501,6 @@
       "preview": "This release installs command-line tools such as jq and the GitHub CLI from their publishers' releases. It also adds separate supportedArchitectures lists for lockfile coverage and local downloads, and adds sideEffectsCache.key for builds that target other runtimes. The release carries security fixes. Scripts now run with an absolute /bin/sh , and pnpm view strips control characters from registry metadata. Minor Changes pnpm can install command-line tools such as jq, ripgrep, and the GitHub CLI from the archives their publishers release. pnpm add gh@aqua:cli/cli adds \"gh\": \"aqua:cli/cli@^2.106",
       "source": "pnpm releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-02T00:23:19Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "pnpm 12.26.0",
@@ -2373,30 +2373,6 @@
       "preview": "This release fixes a dependency error that broke Linux builds in the 0.47.0 release. About jj is a Git-compatible version control system that is both simple and powerful. See the installation instructions to get started. Deprecations The git.sign-on-push boolean option is deprecated in favor of the revsets.git-sign-on-push revset. The default value is none() . If git.sign-on-push was previously set to true , it will be migrated to revsets.git-sign-on-push = \"~signed() & mine()\" . New features New revsets.git-sign-on-push config option containing the revset of commits to be signed when jj git p",
       "source": "jj releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "4.0.24 Released",
-      "url": "https://blog.rubygems.org/2026/11/05/4.0.24-released.html",
-      "published": "2026-11-05T00:00:00Z",
-      "preview": "RubyGems 4.0.24 includes enhancements, bug fixes and documentation and Bundler 4.0.24 includes enhancements and bug fixes. To update to the latest RubyGems you can run: gem update --system [--pre] To update to the latest Bundler you can run: gem install bundler [--pre] bundle update --bundler=4.0.24 RubyGems Release Notes Enhancements: Installs bundler 4.0.24 as a default gem. Bug fixes: Skip executable removal gracefully when the bin directory is missing. Pull request #9963 by Evan Li and Hiroshi SHIBATA Fix file locks letting multiple processes in when lock files are removed. Pull request #9",
-      "source": "RubyGems Blog",
-      "category": "Ruby"
-    },
-    {
-      "title": "pnpm 11.28.11",
-      "url": "https://pnpm.io/blog/releases/11.28.11",
-      "published": "2026-11-05T00:00:00Z",
-      "preview": "pnpm 11.28.11 fixes frozen installs with excludeLinksFromLockfile, pnpm link in workspaces, pnpm deploy with dangling symlinks, and verifyDepsBeforeRun starting needless installs.",
-      "source": "pnpm Blog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "pnpm 12.18.0",
-      "url": "https://pnpm.io/blog/releases/12.18.0",
-      "published": "2026-11-05T00:00:00Z",
-      "preview": "pnpm 12.18.0 packs, publishes, and installs packages with platform variants on pnpr registries. It also adds per-skill approval of agent skills and pnpm store add for offline installs from downloaded tarballs. Repeat installs and verifyDepsBeforeRun no longer read the package.json of unchanged...",
-      "source": "pnpm Blog",
-      "category": "JavaScript"
     }
   ]
 }
