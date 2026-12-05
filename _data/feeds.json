@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T22:22:24Z",
-  "cutoff": "2026-11-05T22:22:18Z",
+  "generated": "2026-12-05T23:22:22Z",
+  "cutoff": "2026-11-05T23:22:17Z",
   "feed_count": 104,
   "item_count": 281,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.15.6",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.6",
+      "published": "2026-12-05T22:49:20Z",
+      "preview": "45.15.6 (2026-12-05) Bug Fixes deps: update renovate-base-image to v14.6.6 (main) ( #48662 ) ( 3580dbd ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v14.70.2 (main) ( #48661 ) ( d380223 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.15.5",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.5",
@@ -405,14 +413,6 @@
       "preview": "Please give the binaries a try and let me know how it goes! It should work just like any other 0.19.x release, but faster and with better error messages. The main changes are: Improved type inference code, especially around record types. I figured out how to preserve field order information through inference in more cases, and the error messages for record field mismatches should be better overall. Compiling my 850k line test application has gone from 2.840 seconds with 0.19.1 to 1.890 seconds with 0.19.4! I am very glad the techniques I learned with the Acadia compiler are working, and I have",
       "source": "Elm releases",
       "category": "Registries"
-    },
-    {
-      "title": "45.13.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.13.1",
-      "published": "2026-12-03T11:46:04Z",
-      "preview": "45.13.1 (2026-12-03) Bug Fixes instrumentation: instrument more of changelog parsing ( #47434 ) ( e63d526 ), closes #47334 Miscellaneous Chores deps: update astral-sh/setup-uv action to v10.4.2 (main) ( #48590 ) ( 79fbf93 ) Code Refactoring instrumentation/types: clarify difference between depName and packageName ( #48588 ) ( e00e95c ) Tests changelog: cover release notes error handling ( #48587 ) ( 94f5d51 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "20261203t110600-all",
