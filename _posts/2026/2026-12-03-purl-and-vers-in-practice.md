@@ -9,6 +9,7 @@ tags:
   - versioning
   - reference
   - deep-dive
+at_uri: "at://did:plc:q3moczhdry2263q35ffqqzs5/site.standard.document/3n3w3cxeulc2w"
 ---
 
 Let me share my pain with you. I maintain libraries for Package URLs and VERS version ranges in Ruby ([purl](https://github.com/andrew/purl), [vers](https://github.com/andrew/vers)) and Go ([purl](https://github.com/git-pkgs/purl), [vers](https://github.com/git-pkgs/vers)), and [ecosyste.ms](https://ecosyste.ms) and [git-pkgs](https://github.com/git-pkgs) use them anywhere manifests, lockfiles, SBOMs, registry metadata and advisories have to be joined up. In theory the two specs make that kind of cross-ecosystem tooling easy. In practice there are more than forty package types, every one of them has its own rules for names, case, versions and ranges, and the specs cover some of those rules and leave the rest to me. Both specs are also still changing, so I'm chasing them as well as the ecosystems.
