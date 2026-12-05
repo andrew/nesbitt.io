@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T21:22:21Z",
-  "cutoff": "2026-11-05T21:22:15Z",
+  "generated": "2026-12-05T22:22:24Z",
+  "cutoff": "2026-11-05T22:22:18Z",
   "feed_count": 104,
   "item_count": 281,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.15.5",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.5",
+      "published": "2026-12-05T21:46:34Z",
+      "preview": "45.15.5 (2026-12-05) Bug Fixes deps: update renovate-base-image to v14.6.5 (main) ( #48660 ) ( 049be8f )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.15.4",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.4",
@@ -421,14 +429,6 @@
       "preview": "Changes In v10.3.3 this action defaulted to download from the Astral Mirror and use GitHub as a fallback for both the version manifest and the uv archives. This change introduced a bug where download-from-astral-mirror: false was adhered to for the uv archives but ignored for the version manifest. Thank you @Rudra-G-23 for contributing to this fix. 🐛 Bug fixes Respect the mirror setting when selecting the version manifest @eifinger and @Rudra-G-23 ( #1164 ) 🧰 Maintenance chore: update known checksums for 0.13.12 @ github-actions[bot] ( #1163 ) 📚 Documentation docs: update version references to",
       "source": "setup-uv releases",
       "category": "Python"
-    },
-    {
-      "title": "45.13.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.13.0",
-      "published": "2026-12-03T10:17:35Z",
-      "preview": "45.13.0 (2026-12-03) Features presets/monorepos: Add Okio to monorepos ( #48384 ) ( aa04f1f ) Miscellaneous Chores agents: install hook dependencies first and skip other repositories ( #48577 ) ( 05c5e01 ) deps: update dependency @types/node to v24.19.4 (main) ( #48576 ) ( a869e4f )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "NixOS 26.11 released",
