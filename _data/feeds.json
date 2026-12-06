@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T00:43:51Z",
-  "cutoff": "2026-11-06T00:43:46Z",
+  "generated": "2026-12-06T01:21:58Z",
+  "cutoff": "2026-11-06T01:21:53Z",
   "feed_count": 104,
   "item_count": 280,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.16.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.16.0",
+      "published": "2026-12-06T00:45:46Z",
+      "preview": "45.16.0 (2026-12-06) Features deps: update renovate-base-image to v14.7.0 (main) ( #48663 ) ( 906e2b8 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.15.6",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.6",
@@ -389,14 +397,6 @@
       "preview": "chore(release): bump version to v0.86.0 ( #7656 )",
       "source": "pixi releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "45.14.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.14.0",
-      "published": "2026-12-03T15:26:41Z",
-      "preview": "45.14.0 (2026-12-03) Features bun: add catalog extraction and update support ( #42909 ) ( 24135b2 ) changelog: Add support for azure changelogs ( #38028 ) ( d850e74 ) manager/github-actions: extract taiki-e/install-action tools ( #47276 ) ( e55fc37 ) Bug Fixes cache: continue without the lock when the package cache lock times out ( #48354 ) ( 63a53ea ) Miscellaneous Chores deps: update dependency oxlint-tsgolint to v7.0.2009 (main) ( #48594 ) ( a8a660e ) deps: update dependency vite to v8.4.0 (main) ( #48592 ) ( 8e4c698 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "5.4.9.0",
