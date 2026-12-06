@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T06:30:57Z",
-  "cutoff": "2026-11-06T06:30:50Z",
+  "generated": "2026-12-06T09:23:15Z",
+  "cutoff": "2026-11-06T09:23:10Z",
   "feed_count": 104,
   "item_count": 276,
   "categories": [
@@ -22,6 +22,94 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.4",
+      "published": "2026-12-06T09:20:42Z",
+      "preview": "(bootstrap) add opt-in --zap to brew-cask prune by @jdx in [ #16 …",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-daemons-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.4",
+      "published": "2026-12-06T09:20:14Z",
+      "preview": "Release mise-daemons 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.4",
+      "published": "2026-12-06T09:20:06Z",
+      "preview": "Release mise-oci 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.4",
+      "published": "2026-12-06T09:19:58Z",
+      "preview": "Release mise-system 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.4",
+      "published": "2026-12-06T09:19:49Z",
+      "preview": "Release vfox 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.4",
+      "published": "2026-12-06T09:19:40Z",
+      "preview": "Release mise-system-packages 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.4",
+      "published": "2026-12-06T09:19:28Z",
+      "preview": "Release mise-ui 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.4",
+      "published": "2026-12-06T09:19:21Z",
+      "preview": "Release mise-util 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.4",
+      "published": "2026-12-06T09:19:12Z",
+      "preview": "Release mise-sigstore 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.4",
+      "published": "2026-12-06T09:19:04Z",
+      "preview": "Release mise-settings 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-06T08:52:59Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
     {
       "title": "45.16.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.16.1",
@@ -68,14 +156,6 @@
       "published": "2026-12-05T09:53:41Z",
       "preview": "Tag build swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-03-a",
       "source": "Swift Package Manager releases",
-      "category": "Registries"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-05T06:57:49Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
       "category": "Registries"
     },
     {
@@ -175,14 +255,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "v2026.12.3: Declared agent skills, uninstall hooks, and monorepo-wide mise audit",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.3",
-      "published": "2026-12-04T11:40:45Z",
-      "preview": "You can now declare agent skills from GitHub repositories in mise.toml (experimental), pin them in mise.lock and upgrade them. This release also adds uninstall hooks, a per-tool cargo registry, mise audit --monorepo , and attestations_since for github: tools. The registry no longer lists third-party asdf plugins as fallback backends. Fixes cover depends_post cleanup after failed runs, zip installs that left directories owner-only, conda PostgreSQL 19 client commands, and slow command-not-found handling. Added Declared skills (experimental) [skills] in mise.toml declares an agent skill that liv",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "45.14.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.14.2",
       "published": "2026-12-04T11:39:18Z",
@@ -213,78 +285,6 @@
       "preview": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
-    },
-    {
-      "title": "mise-daemons-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.3",
-      "published": "2026-12-04T09:24:45Z",
-      "preview": "Release mise-daemons 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.3",
-      "published": "2026-12-04T09:24:36Z",
-      "preview": "Release mise-oci 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.3",
-      "published": "2026-12-04T09:24:28Z",
-      "preview": "Release mise-system 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.3",
-      "published": "2026-12-04T09:24:17Z",
-      "preview": "Release vfox 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.3",
-      "published": "2026-12-04T09:24:08Z",
-      "preview": "Release mise-system-packages 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.3",
-      "published": "2026-12-04T09:24:00Z",
-      "preview": "Release mise-ui 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.3",
-      "published": "2026-12-04T09:23:52Z",
-      "preview": "Release mise-util 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.3",
-      "published": "2026-12-04T09:23:43Z",
-      "preview": "Release mise-sigstore 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.3",
-      "published": "2026-12-04T09:23:36Z",
-      "preview": "Release mise-settings 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "GitHub Copilot server-to-server authentication is now generally available",
