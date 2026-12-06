@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-06T10:22:44Z",
-  "cutoff": "2026-11-06T10:22:39Z",
+  "generated": "2026-12-06T11:22:27Z",
+  "cutoff": "2026-11-06T11:22:21Z",
   "feed_count": 104,
-  "item_count": 276,
+  "item_count": 275,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,20 +23,20 @@
   ],
   "items": [
     {
+      "title": "v2026.12.4: Skills from URLs, local paths and releases; faster command wrappers; Homebrew caveats",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.4",
+      "published": "2026-12-06T11:05:15Z",
+      "preview": "Declared skills (experimental) can now be added from a GitHub URL, follow releases, come from local directories and link into several agent directories. Command wrappers start faster in an activated shell, and bootstrap gains Homebrew caveats, --zap for cask pruning, optional repositories and support for more cask types. A few precedence and failure-handling changes may need attention when you upgrade; see Changed . Highlights Skills (experimental): mise skills add , a version key that follows GitHub releases, path: sources, multiple sync directories, and stricter integrity checks for stored s",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
       "title": "swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
       "published": "2026-12-06T09:57:01Z",
       "preview": "Tag build swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
       "source": "Swift Package Manager releases",
       "category": "Registries"
-    },
-    {
-      "title": "v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.4",
-      "published": "2026-12-06T09:20:42Z",
-      "preview": "(bootstrap) add opt-in --zap to brew-cask prune by @jdx in [ #16 …",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "mise-daemons-v2026.12.4",
@@ -2221,14 +2221,6 @@
       "preview": "What's Changed Exciting New Features 🎉 Update artifact_accessory to add source column to identify accessory by @stonezdj in #23144 feat: replace redis with valkey as cache backend by @chlins in #23157 Full Multi-Architecture Enablement for Harbor (amd64 + arm64) by @ranimandepudi in #22311 Add ListReferrers API to registry client and update parseScopes by @stonezdj in #23170 Proxy the referrer API to upstream registry with paging and local merge by @stonezdj in #23237 feat(ui): support advanced proxy cache configurations in UI by @stonezdj in #23536 feat(backend): implement proxy cache reposit",
       "source": "Harbor releases",
       "category": "Containers"
-    },
-    {
-      "title": "3.3.7",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.7",
-      "published": "2026-11-06T10:58:06Z",
-      "preview": "apt Debian release 3.3.7",
-      "source": "APT releases",
-      "category": "System"
     }
   ]
 }
