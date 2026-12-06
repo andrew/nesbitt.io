@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-06T17:22:18Z",
-  "cutoff": "2026-11-06T17:22:13Z",
+  "generated": "2026-12-06T19:22:04Z",
+  "cutoff": "2026-11-06T19:21:57Z",
   "feed_count": 104,
-  "item_count": 270,
+  "item_count": 271,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "1.19.3",
+      "url": "https://github.com/pypa/pipx/releases/tag/1.19.3",
+      "published": "2026-12-06T18:44:06Z",
+      "preview": "Bug fixes Refuse to run an existing POSIX environment's interpreter during maintenance when another account can change it ( #2701 ) by @gaborbernat . ( #2540 ) Keep a package's recorded URL or local source during pipx install --upgrade NAME ( #2689 ) by @gaborbernat . ( #2541 ) Check the wheel record's digest before exposing console scripts from a package's entry-point metadata ( #2697 ) by @gaborbernat . ( #2544 ) Restore the previous environment when a forced install fails after changing it ( #2682 ) by @gaborbernat . ( #2547 ) Restore injected packages, pins, and exposed apps when an instal",
+      "source": "pipx releases",
+      "category": "Python"
+    },
     {
       "title": "45.16.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.16.2",
