@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-06T13:22:24Z",
-  "cutoff": "2026-11-06T13:22:18Z",
+  "generated": "2026-12-06T14:22:25Z",
+  "cutoff": "2026-11-06T14:22:20Z",
   "feed_count": 104,
-  "item_count": 274,
+  "item_count": 273,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.16.2",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.16.2",
+      "published": "2026-12-06T13:46:45Z",
+      "preview": "45.16.2 (2026-12-06) Bug Fixes deps: update renovate-base-image to v14.7.2 (main) ( #48668 ) ( 7d7a443 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "v2026.12.4: Skills from URLs, local paths and releases; faster command wrappers; Homebrew caveats",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.4",
@@ -259,14 +267,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.0",
       "published": "2026-12-04T12:37:23Z",
       "preview": "45.15.0 (2026-12-04) Features manager/julia: extract locked versions ( #47863 ) ( 69c7119 ), closes #47911 Code Refactoring lookup: log the unversioned skip reason with if/else ( #48617 ) ( e98a42b )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.14.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.14.2",
-      "published": "2026-12-04T11:39:18Z",
-      "preview": "45.14.2 (2026-12-04) Bug Fixes manager/custom: don't pin digests a custom manager can't write ( #48586 ) ( 8a0680d ) Miscellaneous Chores deps: update dependency tar to v8 [security] (main) ( #48556 ) ( e3d649d ) Build System deps: update dependency @renovatebot/osv-offline to v4.5.12 (main) ( #48616 ) ( fb666a3 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -2205,14 +2205,6 @@
       "preview": "Bug fixes pipx pin --skip accepts case and punctuation variants of injected package names, with or without their suffix ( #2425 ) by @kowellaloo9698-afk and @gaborbernat . pipx repair now refuses an environment whose pipx_metadata.json a killed install lost or a newer pipx wrote, as pipx reinstall and pipx reinstall-all do, instead of reporting it healthy ( #2423 ) by @AP24110011695 and @gaborbernat . New Contributors @AP24110011695 made their first contribution in #2423 @kowellaloo9698-afk made their first contribution in #2425 🐍 PyPI release 📜 Full Changelog",
       "source": "pipx releases",
       "category": "Python"
-    },
-    {
-      "title": "v2.7.0",
-      "url": "https://github.com/hexpm/hex/releases/tag/v2.7.0",
-      "published": "2026-11-06T13:54:57Z",
-      "preview": "Enhancements Support staged publishing on hex.pm. When the API key or workload identity that mix hex.publish uses requires approval, hex.pm stages the package and docs instead of publishing them. mix hex.publish prints the approval URL, the expiry time and the SHA-256 checksum of each staged file. With the new --wait option it opens the approval URL and waits for approval, and fails if the release is rejected or expires Create a new package owned by the organization you choose at the mix hex.publish owner prompt, also when its staged release is approved after the command has exited. Before, th",
-      "source": "Hex releases",
-      "category": "Elixir"
     }
   ]
 }
