@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T08:29:33Z",
-  "cutoff": "2026-11-07T08:28:51Z",
+  "generated": "2026-12-07T10:23:43Z",
+  "cutoff": "2026-11-07T10:23:38Z",
   "feed_count": 104,
   "item_count": 273,
   "categories": [
@@ -22,6 +22,94 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.18.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.18.0",
+      "published": "2026-12-07T10:07:21Z",
+      "preview": "45.18.0 (2026-12-07) Features static-data: add 8 new mise tools ( #48693 ) ( f2b4b87 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.5",
+      "published": "2026-12-07T09:28:30Z",
+      "preview": "(task) warn when a #USAGE line after the first block is ignored…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-daemons-v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.5",
+      "published": "2026-12-07T09:27:58Z",
+      "preview": "Release mise-daemons 2026.12.5",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.5",
+      "published": "2026-12-07T09:27:49Z",
+      "preview": "Release mise-oci 2026.12.5",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.5",
+      "published": "2026-12-07T09:27:40Z",
+      "preview": "Release mise-system 2026.12.5",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.5",
+      "published": "2026-12-07T09:27:30Z",
+      "preview": "Release vfox 2026.12.5",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.5",
+      "published": "2026-12-07T09:27:21Z",
+      "preview": "Release mise-system-packages 2026.12.5",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.5",
+      "published": "2026-12-07T09:27:10Z",
+      "preview": "Release mise-ui 2026.12.5",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.5",
+      "published": "2026-12-07T09:27:01Z",
+      "preview": "Release mise-util 2026.12.5",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.5",
+      "published": "2026-12-07T09:26:50Z",
+      "preview": "Release mise-sigstore 2026.12.5",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.5",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.5",
+      "published": "2026-12-07T09:26:41Z",
+      "preview": "Release mise-settings 2026.12.5",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "Helm v4.3.3",
       "url": "https://github.com/helm/helm/releases/tag/v4.3.3",
@@ -103,92 +191,12 @@
       "category": "Infrastructure"
     },
     {
-      "title": "v2026.12.4: Skills from URLs, local paths and releases; faster command wrappers; Homebrew caveats",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.4",
-      "published": "2026-12-06T11:05:15Z",
-      "preview": "Declared skills (experimental) can now be added from a GitHub URL, follow releases, come from local directories and link into several agent directories. Command wrappers start faster in an activated shell, and bootstrap gains Homebrew caveats, --zap for cask pruning, optional repositories and support for more cask types. A few precedence and failure-handling changes may need attention when you upgrade; see Changed . Highlights Skills (experimental): mise skills add , a version key that follows GitHub releases, path: sources, multiple sync directories, and stricter integrity checks for stored s",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
       "published": "2026-12-06T09:57:01Z",
       "preview": "Tag build swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
       "source": "Swift Package Manager releases",
       "category": "Registries"
-    },
-    {
-      "title": "mise-daemons-v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.4",
-      "published": "2026-12-06T09:20:14Z",
-      "preview": "Release mise-daemons 2026.12.4",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.4",
-      "published": "2026-12-06T09:20:06Z",
-      "preview": "Release mise-oci 2026.12.4",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.4",
-      "published": "2026-12-06T09:19:58Z",
-      "preview": "Release mise-system 2026.12.4",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.4",
-      "published": "2026-12-06T09:19:49Z",
-      "preview": "Release vfox 2026.12.4",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.4",
-      "published": "2026-12-06T09:19:40Z",
-      "preview": "Release mise-system-packages 2026.12.4",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.4",
-      "published": "2026-12-06T09:19:28Z",
-      "preview": "Release mise-ui 2026.12.4",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.4",
-      "published": "2026-12-06T09:19:21Z",
-      "preview": "Release mise-util 2026.12.4",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.4",
-      "published": "2026-12-06T09:19:12Z",
-      "preview": "Release mise-sigstore 2026.12.4",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.4",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.4",
-      "published": "2026-12-06T09:19:04Z",
-      "preview": "Release mise-settings 2026.12.4",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "45.16.1",
@@ -245,14 +253,6 @@
       "preview": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
-    },
-    {
-      "title": "45.15.3",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.3",
-      "published": "2026-12-04T23:08:07Z",
-      "preview": "45.15.3 (2026-12-04) Documentation update references to ubuntu to v26 (main) ( #48636 ) ( 80129d2 ) Miscellaneous Chores deps: update dependency tsrs to v7 (main) ( #48634 ) ( 05cfb58 ) Build System deps: update dependency croner to v11 (main) ( #48629 ) ( a6852fb ) deps: update dependency cronstrue to v3.51.0 (main) ( #48578 ) ( 05fd27b ) deps: update dependency editorconfig to v4 (main) ( #48630 ) ( 4c62c6f ) deps: update dependency emoji-regex to v11 (main) ( #48631 ) ( 97f977e ) deps: update dependency p-queue to v10 (main) ( #48632 ) ( ca96bac )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "New GitHub Apps and OAuth apps require expiring user tokens",
