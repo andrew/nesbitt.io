@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T01:23:55Z",
-  "cutoff": "2026-11-07T01:23:50Z",
+  "generated": "2026-12-07T02:28:14Z",
+  "cutoff": "2026-11-07T02:28:08Z",
   "feed_count": 104,
   "item_count": 275,
   "categories": [
@@ -23,12 +23,20 @@
   ],
   "items": [
     {
-      "title": "v1.13.2",
+      "title": "1.13.2",
       "url": "https://github.com/sbt/sbt/releases/tag/v1.13.2",
-      "published": "2026-12-07T00:51:05Z",
-      "preview": "1.13.2",
+      "published": "2026-12-07T02:26:04Z",
+      "preview": "update Send an sbt User-Agent on requests to Maven Central / Sonatype by @Gedochao in #10153 Make the HTTP User-Agent configurable in Apache Ivy by @Gedochao in sbt/ivy#59 User agent support on Coursier by @eed3si9n in coursier/sbt-coursier#668 deps: lm-coursier-shaded 2.1.16 by @eed3si9n in #10174 Update Coursier to 2.1.27 by @github-actions[bot] in coursier/sbt-coursier#679 Add Resolver helpers for Google's Maven Central mirrors by @mkurz in sbt/librarymanagement#654 bug fixes bport: Fix client not reconnecting after reboot by @mkurz in #10003 bport: Don't extract native libraries to a direc",
       "source": "sbt releases",
       "category": "Maven"
+    },
+    {
+      "title": "45.17.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.17.1",
+      "published": "2026-12-07T01:52:10Z",
+      "preview": "45.17.1 (2026-12-07) Bug Fixes deps: update renovate-base-image to v14.8.2 (main) ( #48690 ) ( 129de35 ) Documentation update references to astral-sh/setup-uv to v10.4.2 (main) ( #48689 ) ( c10ac82 ) update references to python to 011aa1e (main) ( #48688 ) ( 59054d8 ) update references to renovate/renovate (main) ( #48691 ) ( 520d436 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
     },
     {
       "title": "45.17.0",
@@ -261,14 +269,6 @@
       "preview": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
-    },
-    {
-      "title": "45.15.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.2",
-      "published": "2026-12-04T22:10:37Z",
-      "preview": "45.15.2 (2026-12-04) Bug Fixes platform: keep the configuration, controls and debug comment when truncating PR bodies ( #47462 ) ( bae081d ) Miscellaneous Chores deps: update dependency astral-sh/uv to v0.13.13 (main) ( #48623 ) ( bf707f1 ) deps: update dependency knip to v6.49.0 (main) ( #48628 ) ( ce9782d ) deps: update dependency uv to v0.13.13 (main) ( #48624 ) ( 2749785 ) Code Refactoring workers: render PR bodies from named sections ( #47652 ) ( cd20e85 ) Tests platform: show PR body truncation dropping the controls ( #47653 ) ( 329f460 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "GitHub Copilot in VS Code, November 2026 releases",
