@@ -7,6 +7,7 @@ tags:
   - package-managers
   - dependencies
   - security
+at_uri: "at://did:plc:q3moczhdry2263q35ffqqzs5/site.standard.document/3n43y5gjszu2x"
 ---
 
 I got nerd sniped by Mike McQuaid last week and I've been thinking about it all weekend, mostly while walking the dogs. He [posted](https://mastodon.social/@mikemcquaid/117723252140972424):
