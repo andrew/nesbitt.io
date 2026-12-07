@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07T11:23:14Z",
-  "cutoff": "2026-11-07T11:23:08Z",
+  "generated": "2026-12-07T12:29:46Z",
+  "cutoff": "2026-11-07T12:29:39Z",
   "feed_count": 104,
-  "item_count": 274,
+  "item_count": 276,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,38 @@
     "System"
   ],
   "items": [
+    {
+      "title": "image-proxy-0.0.3",
+      "url": "https://github.com/dart-lang/pub-dev/releases/tag/image-proxy-0.0.3",
+      "published": "2026-12-07T12:02:51Z",
+      "preview": "image proxy 0.0.3",
+      "source": "pub.dev releases",
+      "category": "Registries"
+    },
+    {
+      "title": "v2.8.0",
+      "url": "https://github.com/hexpm/hex/releases/tag/v2.8.0",
+      "published": "2026-12-07T11:37:45Z",
+      "preview": "Backwards incompatible changes Require a mirror of Hex.pm to serve the keys/intermediate and keys/signing files and to pass on the x-hex-freshness response header. Hex needs them to verify the Hex.pm registry with the new registry signing scheme, so existing mirrors may not work until they are updated Enhancements Exit mix hex.info PACKAGE [VERSION] with status 2 when the package or release doesn't exist, so scripts can tell it apart from other errors, which still exit with status 1 Add --root-key PATH to mix hex.repo add and mix hex.repo set . The registry of a repository with root keys is ve",
+      "source": "Hex releases",
+      "category": "Elixir"
+    },
+    {
+      "title": "45.19.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.19.0",
+      "published": "2026-12-07T11:35:04Z",
+      "preview": "45.19.0 (2026-12-07) Features datasource/gitlab-tags: include commit digest in tag releases ( #48645 ) ( fb19987 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "v2026.12.5: Warn about ignored #USAGE lines in file tasks",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.5",
+      "published": "2026-12-07T11:23:31Z",
+      "preview": "mise now warns when a file task has #USAGE lines that it ignores, and the registry adds tgrep . Fixed File tasks now warn when a #USAGE line is ignored. mise reads only the first block of #USAGE lines. The block ends at the first line that isn't a #USAGE line, a #MISE line or an empty comment ( # ). Before this release, any #USAGE line after that point was dropped without a message, so subcommands or flags could go missing with no explanation. mise now prints a warning once per run that names the first ignored line. The warning appears wherever the spec is read, including mise run , mise tasks",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "image-proxy-0.0.3-dev",
       "url": "https://github.com/dart-lang/pub-dev/releases/tag/image-proxy-0.0.3-dev",
@@ -53,14 +85,6 @@
       "preview": "45.18.0 (2026-12-07) Features static-data: add 8 new mise tools ( #48693 ) ( f2b4b87 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.5",
-      "published": "2026-12-07T09:28:30Z",
-      "preview": "(task) warn when a #USAGE line after the first block is ignored…",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "mise-daemons-v2026.12.5",
@@ -235,14 +259,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.16.0",
       "published": "2026-12-06T00:45:46Z",
       "preview": "45.16.0 (2026-12-06) Features deps: update renovate-base-image to v14.7.0 (main) ( #48663 ) ( 906e2b8 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.15.6",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.15.6",
-      "published": "2026-12-05T22:49:20Z",
-      "preview": "45.15.6 (2026-12-05) Bug Fixes deps: update renovate-base-image to v14.6.6 (main) ( #48662 ) ( 3580dbd ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v14.70.2 (main) ( #48661 ) ( d380223 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
