@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07T14:24:54Z",
-  "cutoff": "2026-11-07T14:24:48Z",
+  "generated": "2026-12-07T16:24:33Z",
+  "cutoff": "2026-11-07T16:24:23Z",
   "feed_count": 104,
-  "item_count": 278,
+  "item_count": 280,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,46 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.20.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.20.1",
+      "published": "2026-12-07T16:15:49Z",
+      "preview": "45.20.1 (2026-12-07) Build System deps: update dependency cronstrue to v3.53.0 (main) ( #48711 ) ( e074b44 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "45.20.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.20.0",
+      "published": "2026-12-07T15:55:58Z",
+      "preview": "45.20.0 (2026-12-07) Features datasource/git-tags: read known git hosting platforms through their tags datasources ( #46809 ) ( 7b4ba59 ), closes #46808 Bug Fixes automerge: retry branch automerge when the push loses a race ( #48652 ) ( 35fc1b6 ) datasource/packagist: fetch packages.json again when a listed file is gone ( #48702 ) ( c7d2eee ) gerrit: Renovate's own vote counts as a reviewer of its changes ( #48651 ) ( f2a3e7e ) manager/mise: lock the tools of locally included files ( #48566 ) ( 81250f2 ) vulnerabilities: match a lock file only dep to the fix for its own version ( #48653 ) ( f3",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "v0.408.0",
+      "url": "https://github.com/dependabot/dependabot-core/releases/tag/v0.408.0",
+      "published": "2026-12-07T15:54:06Z",
+      "preview": "What's Changed JavaScript and TypeScript npm_and_yarn: Honor npm project Node.js runtime requirements with nvm by @MattIPv4 in #16913 Fix Yarn version detection with Node warnings by @v-thavaahariharangit in #17075 Fix npm version parsing when warnings are present by @v-thavaahariharangit in #17080 Parse npm and Bun manifests before file discovery by @JamieMagee in #17064 Use typed npm lock records for dependency graphs by @JamieMagee in #17094 Python Graph every version that poetry.lock pins for a package by @RomanIakovlev in #16912 python: verify Poetry resolves requested security fixes by @",
+      "source": "Dependabot Core releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "v2.9.9: 2.9.9 (#37307)",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+      "published": "2026-12-07T15:28:39Z",
+      "preview": "Bumped versions for 2.9.9 Co-authored-by: bartlomieju bartlomieju@users.noreply.github.com",
+      "source": "Deno releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-07T15:26:48Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
     {
       "title": "45.19.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.19.2",
@@ -207,14 +247,6 @@
       "category": "Containers"
     },
     {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-07T02:54:26Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
-    },
-    {
       "title": "1.13.2",
       "url": "https://github.com/sbt/sbt/releases/tag/v1.13.2",
       "published": "2026-12-07T02:26:04Z",
@@ -247,14 +279,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "45.16.3",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.16.3",
-      "published": "2026-12-06T20:53:44Z",
-      "preview": "45.16.3 (2026-12-06) Build System deps: update dependency editorconfig to v4.0.2 (main) ( #48685 ) ( 10274ef ) deps: update dependency glob to v14.0.7 (main) ( #48686 ) ( 94a56c0 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
       "title": "Reproducible Builds in November 2026",
       "url": "https://reproducible-builds.org/reports/2026-11/",
       "published": "2026-12-06T19:23:47Z",
@@ -269,14 +293,6 @@
       "preview": "Bug fixes Refuse to run an existing POSIX environment's interpreter during maintenance when another account can change it ( #2701 ) by @gaborbernat . ( #2540 ) Keep a package's recorded URL or local source during pipx install --upgrade NAME ( #2689 ) by @gaborbernat . ( #2541 ) Check the wheel record's digest before exposing console scripts from a package's entry-point metadata ( #2697 ) by @gaborbernat . ( #2544 ) Restore the previous environment when a forced install fails after changing it ( #2682 ) by @gaborbernat . ( #2547 ) Restore injected packages, pins, and exposed apps when an instal",
       "source": "pipx releases",
       "category": "Python"
-    },
-    {
-      "title": "45.16.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.16.2",
-      "published": "2026-12-06T13:46:45Z",
-      "preview": "45.16.2 (2026-12-06) Bug Fixes deps: update renovate-base-image to v14.7.2 (main) ( #48668 ) ( 7d7a443 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
