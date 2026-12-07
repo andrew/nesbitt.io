@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07T20:22:58Z",
-  "cutoff": "2026-11-07T20:22:52Z",
+  "generated": "2026-12-07T21:23:48Z",
+  "cutoff": "2026-11-07T21:22:39Z",
   "feed_count": 104,
-  "item_count": 281,
+  "item_count": 278,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,12 +23,20 @@
   ],
   "items": [
     {
-      "title": "v12.28.0",
+      "title": "pnpm 12.28",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
-      "published": "2026-12-07T20:04:35Z",
-      "preview": "=v12.28.0",
+      "published": "2026-12-07T21:14:40Z",
+      "preview": "This release installs aqua: and gh-release: tools globally, shows progress while pnpm resolves peer dependencies, and warns about settings that pnpm 13 will not read. It carries a security fix for a stack overflow that crafted JSON could trigger. Minor Changes pnpm add -g installs aqua: and gh-release: tools, such as pnpm add -g just@aqua:casey/just . Their commands are linked into the global bin directory as executables, and pnpm update -g , pnpm remove -g , pnpm list -g , and pnpm outdated -g handle them. pnpm now warns about settings in pnpm-workspace.yaml that pnpm 13 will not read, and na",
       "source": "pnpm releases",
       "category": "JavaScript"
+    },
+    {
+      "title": "2.8.0",
+      "url": "https://github.com/chocolatey/choco/releases/tag/2.8.0",
+      "published": "2026-12-07T20:53:36Z",
+      "preview": "As part of this release we had 7 issues closed. Dependency Change Update the bundled version of 7-zip to 26.06. See #3975 by AdmiringWorm , resolved in !3977 by AdmiringWorm . Deprecated Feature List - Obsolete the --page and --page-size Options. See #3973 by gep13 . Enhancement Add extension points to support Package Instances in the Chocolatey Licensed Extension. See #3962 by gep13 , resolved in !3970 by gep13 . Contributors 2 contributors made this release possible.",
+      "source": "Chocolatey releases",
+      "category": "System"
     },
     {
       "title": "cabal-head",
@@ -389,14 +397,6 @@
       "preview": "This release adds the gh-release: protocol, which installs command-line tools from any GitHub repository's releases. It also installs more aqua: tool formats and gives Windows commands an .exe that Cargo and rustc can run. The release carries a security fix in the node-gyp bundled with pnpm. Minor Changes Added the gh-release: protocol. It installs a command-line tool from the assets of a GitHub repository's releases, for a tool the aqua registry has no entry for, such as pnpm add my-tool@gh-release:owner/repo . The new ghReleaseTools setting names the release asset and the commands of a gh-re",
       "source": "pnpm releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "3.3.9",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
-      "published": "2026-12-04T14:05:56Z",
-      "preview": "apt Debian release 3.3.9",
-      "source": "APT releases",
-      "category": "System"
     },
     {
       "title": "v0.86.0",
@@ -1719,14 +1719,6 @@
       "category": "JavaScript"
     },
     {
-      "title": "3.3.8",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.8",
-      "published": "2026-11-16T21:18:54Z",
-      "preview": "apt Debian release 3.3.8",
-      "source": "APT releases",
-      "category": "System"
-    },
-    {
       "title": "v29.10.0",
       "url": "https://github.com/moby/moby/releases/tag/docker-v29.10.0",
       "published": "2026-11-16T12:14:27Z",
@@ -2229,22 +2221,6 @@
       "preview": "What's Changed docker: don't raise on versions with more than one underscore-separated group by @v-sachin-sandhu in #16660 Enable Sorbet checking for Go modules specs by @JamieMagee in #16732 Enable Sorbet checking for pub specs by @JamieMagee in #16733 Enable Sorbet checking for pre-commit specs by @JamieMagee in #16734 terraform: don't crash when the lockfile has no entry for the updated provider by @v-sachin-sandhu in #16667 julia: report the running Julia as the language version by @IanButterworth in #16600 go_modules: report an import that no module provides as an unresolvable file by @v-",
       "source": "Dependabot Core releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "3.3.3ubuntu0.2",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.3ubuntu0.2",
-      "published": "2026-11-09T13:27:26Z",
-      "preview": "apt Debian release 3.3.3ubuntu0.2",
-      "source": "APT releases",
-      "category": "System"
-    },
-    {
-      "title": "3.2.2",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.2.2",
-      "published": "2026-11-09T12:25:22Z",
-      "preview": "apt Debian release 3.2.2",
-      "source": "APT releases",
-      "category": "System"
     },
     {
       "title": "7.0.13",
