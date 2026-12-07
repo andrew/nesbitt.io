@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07T16:24:33Z",
-  "cutoff": "2026-11-07T16:24:23Z",
+  "generated": "2026-12-07T17:22:52Z",
+  "cutoff": "2026-11-07T17:22:47Z",
   "feed_count": 104,
-  "item_count": 280,
+  "item_count": 281,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,38 @@
     "System"
   ],
   "items": [
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-07T17:20:39Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
+    {
+      "title": "get-pnpm@0.1.1",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/get-pnpm%400.1.1",
+      "published": "2026-12-07T17:20:32Z",
+      "preview": "=0.1.1",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "v12.28.0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
+      "published": "2026-12-07T17:20:18Z",
+      "preview": "=v12.28.0",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "7.0.20",
+      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.20",
+      "published": "2026-12-07T16:45:58Z",
+      "preview": "What's Changed Match release runs created in the dispatch second by @p-linnane in #24881 Resolve formula aliases in brew test by @MikeMcQuaid in #24882 Fix shellcheck issues by @ZhongRuoyu in #24885 pr-upload: log the bottle manifest digest by @ZhongRuoyu in #24884 brew.sh: use HOMEBREW_TEMP for Bash temp files by @milkywaygod2 in #24880 bundle/brew: keep kegs without an install receipt by @hyuraku in #24888 formula: fetch HEAD before resolving latest_head_pkg_version by @zviratko in #24883 Fix vendor-gems permissions on GitHub Actions by @MikeMcQuaid in #24887 Check Linux support in the reque",
+      "source": "Homebrew releases",
+      "category": "System"
+    },
     {
       "title": "45.20.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.20.1",
@@ -53,14 +85,6 @@
       "preview": "Bumped versions for 2.9.9 Co-authored-by: bartlomieju bartlomieju@users.noreply.github.com",
       "source": "Deno releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-07T15:26:48Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "45.19.2",
@@ -1207,14 +1231,6 @@
       "category": "Maven"
     },
     {
-      "title": "get-pnpm@0.1.0",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/get-pnpm%400.1.0",
-      "published": "2026-11-22T11:02:51Z",
-      "preview": "=get-pnpm@0.1.0",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
       "title": "pnpm 11.29.0",
       "url": "https://pnpm.io/blog/releases/11.29.0",
       "published": "2026-11-22T00:00:00Z",
@@ -1621,14 +1637,6 @@
       "preview": "Stage and validate packages privately on NuGet.org, then approve their release when you are ready. The post Introducing staged publishing on NuGet.org appeared first on .NET Blog .",
       "source": "NuGet Blog",
       "category": ".NET"
-    },
-    {
-      "title": "pnpm 12.22.0",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.22.0",
-      "published": "2026-11-17T20:20:31Z",
-      "preview": "pnpm 12.22.0 adds a globalPackagesConfig section to the global config.yaml for settings that apply only to global packages, adds pnpm why --ranges , and lists workspace projects in dependency order in pnpm list --recursive . It also includes a security fix. After the default or a scoped registry changed, pnpm install could skip the minimumReleaseAge and trustPolicy checks against the new registry. Minor Changes Settings under globalPackagesConfig in the global config.yaml now apply only to commands that act on global packages, such as pnpm add -g and pnpm update -g . For example, globalPackage",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "v1.4.0",
