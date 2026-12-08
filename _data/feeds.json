@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T19:22:03Z",
-  "cutoff": "2026-11-08T19:21:57Z",
+  "generated": "2026-12-08T20:23:18Z",
+  "cutoff": "2026-11-08T20:23:12Z",
   "feed_count": 104,
   "item_count": 291,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.23.2",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.23.2",
+      "published": "2026-12-08T19:45:36Z",
+      "preview": "45.23.2 (2026-12-08) Bug Fixes deps: update renovate-base-image to v14.8.14 (main) ( #48744 ) ( ba53020 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "New Lightfield detector, fewer Google false positives",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+      "published": "2026-12-08T19:32:08Z",
+      "preview": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "45.23.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.23.1",
@@ -189,14 +205,6 @@
       "preview": "On December 2, the NSA published an advisory that made the move to post-quantum cryptography (PQC) much more urgent. CISA and several large technology companies backed it. Other language ecosystems, such as Rust and Python , have begun to publish where they stand. PHP runs a large part of the web, so it is only fair that we are asked the same question. The PHP Foundation knows how much this matters and treats it as a priority. This post is a short status update. Where things stand today On every currently supported PHP version, outgoing TLS connections through streams and the cURL extension ne",
       "source": "PHP Foundation Blog",
       "category": "PHP"
-    },
-    {
-      "title": "45.20.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.20.2",
-      "published": "2026-12-07T23:45:14Z",
-      "preview": "45.20.2 (2026-12-07) Bug Fixes deps: update renovate-base-image to v14.8.6 (main) ( #48719 ) ( 945dfab ) Miscellaneous Chores deps: update dependency nock to v15.0.7 (main) ( #48712 ) ( 09ad3b7 ) Tests deps: update dependency nock to v15 ( #48639 ) ( 8f871aa )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "pnpm 12.28",
@@ -555,14 +563,6 @@
       "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
       "published": "2026-12-03T23:47:58Z",
       "preview": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Focused issue timeline in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
-      "published": "2026-12-03T20:26:56Z",
-      "preview": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
