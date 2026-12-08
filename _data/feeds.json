@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T20:23:18Z",
-  "cutoff": "2026-11-08T20:23:12Z",
+  "generated": "2026-12-08T22:22:39Z",
+  "cutoff": "2026-11-08T22:22:33Z",
   "feed_count": 104,
   "item_count": 291,
   "categories": [
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "Dependabot alerts now pause on inactive repositories",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+      "published": "2026-12-08T21:56:45Z",
+      "preview": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Manage custom pattern dry runs via REST API",
+      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+      "published": "2026-12-08T21:56:25Z",
+      "preview": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+      "published": "2026-12-08T21:48:06Z",
+      "preview": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "45.23.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.23.2",
@@ -535,35 +559,11 @@
       "category": "JavaScript"
     },
     {
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-      "published": "2026-12-04T01:29:34Z",
-      "preview": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Pull request Overview updates for comments and reviews",
-      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-      "published": "2026-12-04T00:30:02Z",
-      "preview": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
       "title": "pnpm 12.27.0",
       "url": "https://pnpm.io/blog/releases/12.27.0",
       "published": "2026-12-04T00:00:00Z",
       "preview": "This release adds the gh-release: protocol, which installs command-line tools from any GitHub repository's releases. It also installs more aqua: tool formats and gives Windows commands an .exe that Cargo and rustc can run. The release carries a security fix in the node-gyp bundled with pnpm.",
       "source": "pnpm Blog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-      "published": "2026-12-03T23:47:58Z",
-      "preview": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
       "category": "JavaScript"
     },
     {
