@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T14:24:02Z",
-  "cutoff": "2026-11-08T14:23:56Z",
+  "generated": "2026-12-08T15:23:37Z",
+  "cutoff": "2026-11-08T15:23:32Z",
   "feed_count": 104,
   "item_count": 284,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.21.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.21.0",
+      "published": "2026-12-08T15:21:07Z",
+      "preview": "45.21.0 (2026-12-08) Features manager/gitlabci-include: support digest pinning and updating ( #48646 ) ( 4f0774c ) manager/mise: use monorepo root lock files ( #48626 ) ( a65255b ) Bug Fixes npm: avoid committing Yarn config with custom cache folder ( #48674 ) ( 8106f98 ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v14.70.3 (main) ( #48738 ) ( 3da662f ) Build System deps: update dependency cronstrue to v3.54.0 (main) ( #48739 ) ( e0fb1ad )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "swift-DEVELOPMENT-SNAPSHOT-2026-12-07-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-DEVELOPMENT-SNAPSHOT-2026-12-07-a",
@@ -197,14 +205,6 @@
       "preview": "[maven-release-plugin] copy for tag maven-3.10.3",
       "source": "Maven releases",
       "category": "Maven"
-    },
-    {
-      "title": "45.19.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.19.1",
-      "published": "2026-12-07T13:09:48Z",
-      "preview": "45.19.1 (2026-12-07) Bug Fixes deps: update renovate-base-image to v14.8.5 (main) ( #48701 ) ( 062a42e ) versioning/pep440: keep the == operator for replacements ( #48499 ) ( 61fd67d ) workers/repository: end baseBranchPatterns description with a blank line ( #48303 ) ( c591014 ), closes #48302 Continuous Integration check-commit-messages: use the merge commit's parent as the base for dry-run-major ( #48498 ) ( 777f7b2 ), closes #46240",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "image-proxy-0.0.3",
