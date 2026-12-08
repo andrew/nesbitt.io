@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08T16:25:32Z",
-  "cutoff": "2026-11-08T16:25:09Z",
+  "generated": "2026-12-08T17:22:50Z",
+  "cutoff": "2026-11-08T17:22:44Z",
   "feed_count": 104,
-  "item_count": 286,
+  "item_count": 290,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,38 @@
     "System"
   ],
   "items": [
+    {
+      "title": "Windows Package Manager 1.30.320",
+      "url": "https://github.com/microsoft/winget-cli/releases/tag/v1.30.320",
+      "published": "2026-12-08T16:47:55Z",
+      "preview": "This is a release candidate of Windows Package Manager v1.30. If you find any bugs or problems, please help us out by filing an issue . New in v1.30 New Features Interactive package selection (experimental) Set experimentalFeatures.interactivePackageSelection to true in settings to enable numbered choices when multiple packages match a single-package install , show , or download command in an interactive terminal. Enter a package number to continue or 0 to cancel. This feature is disabled by default. Redirected and noninteractive callers retain the existing ambiguity error. Use --id <ID> --exa",
+      "source": "winget releases",
+      "category": "System"
+    },
+    {
+      "title": "[release-branch.go1.27] go1.27.5",
+      "url": "https://github.com/golang/go/releases/tag/go1.27.5",
+      "published": "2026-12-08T16:43:44Z",
+      "preview": "Change-Id: Ieabcbbfe761c68968dbd5470fdc45dc8f5b109be Reviewed-on: https://go-review.googlesource.com/c/go/+/870431 Reviewed-by: Michael Pratt mpratt@google.com Auto-Submit: Gopher Robot gobot@golang.org TryBot-Bypass: Gopher Robot gobot@golang.org Reviewed-by: David Chase drchase@google.com",
+      "source": "Go releases",
+      "category": "Go"
+    },
+    {
+      "title": "[release-branch.go1.26] go1.26.12",
+      "url": "https://github.com/golang/go/releases/tag/go1.26.12",
+      "published": "2026-12-08T16:43:40Z",
+      "preview": "Change-Id: I7d668b51635056a8fe43b068aa42900bbe464b1f Reviewed-on: https://go-review.googlesource.com/c/go/+/870430 TryBot-Bypass: Gopher Robot gobot@golang.org Reviewed-by: Michael Pratt mpratt@google.com Reviewed-by: David Chase drchase@google.com Auto-Submit: Gopher Robot gobot@golang.org",
+      "source": "Go releases",
+      "category": "Go"
+    },
+    {
+      "title": "2.5.3",
+      "url": "https://github.com/python-poetry/poetry/releases/tag/2.5.3",
+      "published": "2026-12-08T16:25:49Z",
+      "preview": "Fixed Fix an issue where poetry lock wrote overlapping markers for two locked versions of the same package so that both versions were installed into the same environment ( #11301 ). Fix an issue where poetry lock took very long or failed when an extra required a stricter version of a dependency than another requirement ( #11301 ).",
+      "source": "Poetry releases",
+      "category": "Python"
+    },
     {
       "title": "What's new in Private Packagist, December 2026",
       "url": "https://blog.packagist.com/whats-new-in-private-packagist-december-2026-update/",
