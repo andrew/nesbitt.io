@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T09:51:15Z",
-  "total_posts": 244,
-  "total_words": 344226,
-  "reading_minutes": 1722,
-  "average_words": 1411,
+  "generated_at": "2026-12-08T16:29:33Z",
+  "total_posts": 245,
+  "total_words": 345204,
+  "reading_minutes": 1727,
+  "average_words": 1409,
   "longest_post": {
     "title": "Skills Registry Threat Models",
     "url": "/2026/06/03/skills-registry-threat-models.html",
@@ -20,16 +20,16 @@
     "date": "2017-02-24"
   },
   "last_post": {
-    "title": "This Week in Package Management: 5 December 2026",
-    "url": "/2026/12/05/this-week-in-package-management.html",
-    "date": "2026-12-05"
+    "title": "In Defence of Lockfiles",
+    "url": "/2026/12/07/in-defence-of-lockfiles.html",
+    "date": "2026-12-07"
   },
   "years_active": 9.8,
   "posts_per_month": 2.1,
   "posts_by_year": [
     {
       "year": 2026,
-      "count": 204
+      "count": 205
     },
     {
       "year": 2025,
@@ -55,7 +55,7 @@
   "posts_by_month": [
     {
       "month": "2026-12",
-      "count": 3
+      "count": 4
     },
     {
       "month": "2026-11",
@@ -132,7 +132,7 @@
   ],
   "posts_by_day_of_week": {
     "sunday": 18,
-    "monday": 30,
+    "monday": 31,
     "tuesday": 37,
     "wednesday": 31,
     "thursday": 42,
@@ -142,11 +142,11 @@
   "tags": [
     {
       "name": "package-managers",
-      "count": 163
+      "count": 164
     },
     {
       "name": "security",
-      "count": 60
+      "count": 61
     },
     {
       "name": "open-source",
@@ -181,12 +181,12 @@
       "count": 23
     },
     {
-      "name": "ai",
+      "name": "dependencies",
       "count": 21
     },
     {
-      "name": "dependencies",
-      "count": 20
+      "name": "ai",
+      "count": 21
     },
     {
       "name": "tools",
@@ -529,6 +529,22 @@
       ]
     },
     {
+      "url": "/2026/03/04/package-managers-need-to-cool-down.html",
+      "title": "Package Managers Need to Cool Down",
+      "inbound_count": 9,
+      "inbound_from": [
+        "/2026/04/09/package-security-defenses-for-ai-agents.html",
+        "/2026/04/10/package-registries-and-pagination.html",
+        "/2026/05/11/proxy.html",
+        "/2026/05/15/language-registries-are-unstable-by-default.html",
+        "/2026/05/27/chaoss-metrics-in-2026.html",
+        "/2026/05/29/composer-dependency-policies.html",
+        "/2026/09/22/unfinished-work-in-package-security.html",
+        "/2026/09/24/package-manager-sandboxing.html",
+        "/2026/12/07/in-defence-of-lockfiles.html"
+      ]
+    },
+    {
       "url": "/2025/11/13/package-management-papers.html",
       "title": "Package Management Papers",
       "inbound_count": 8,
@@ -559,18 +575,18 @@
       ]
     },
     {
-      "url": "/2026/03/04/package-managers-need-to-cool-down.html",
-      "title": "Package Managers Need to Cool Down",
+      "url": "/2026/01/17/lockfile-format-design-and-tradeoffs.html",
+      "title": "Lockfile Format Design and Tradeoffs",
       "inbound_count": 8,
       "inbound_from": [
-        "/2026/04/09/package-security-defenses-for-ai-agents.html",
-        "/2026/04/10/package-registries-and-pagination.html",
-        "/2026/05/11/proxy.html",
-        "/2026/05/15/language-registries-are-unstable-by-default.html",
-        "/2026/05/27/chaoss-metrics-in-2026.html",
-        "/2026/05/29/composer-dependency-policies.html",
-        "/2026/09/22/unfinished-work-in-package-security.html",
-        "/2026/09/24/package-manager-sandboxing.html"
+        "/2026/01/19/a-jepsen-test-for-package-managers.html",
+        "/2026/01/19/importmap-lock.html",
+        "/2026/01/22/a-protocol-for-package-management.html",
+        "/2026/01/28/the-dependency-layer-in-digital-sovereignty.html",
+        "/2026/02/10/lockfiles-killed-vendoring.html",
+        "/2026/03/12/reviewing-enisas-package-manager-advisory.html",
+        "/2026/04/27/the-stages-of-package-installation.html",
+        "/2026/12/07/in-defence-of-lockfiles.html"
       ]
     },
     {
@@ -599,20 +615,6 @@
         "/2026/02/14/package-management-namespaces.html",
         "/2026/07/09/unboxed-zig.html",
         "/2026/08/18/two-factor-authentication-across-package-registries.html"
-      ]
-    },
-    {
-      "url": "/2026/01/17/lockfile-format-design-and-tradeoffs.html",
-      "title": "Lockfile Format Design and Tradeoffs",
-      "inbound_count": 7,
-      "inbound_from": [
-        "/2026/01/19/a-jepsen-test-for-package-managers.html",
-        "/2026/01/19/importmap-lock.html",
-        "/2026/01/22/a-protocol-for-package-management.html",
-        "/2026/01/28/the-dependency-layer-in-digital-sovereignty.html",
-        "/2026/02/10/lockfiles-killed-vendoring.html",
-        "/2026/03/12/reviewing-enisas-package-manager-advisory.html",
-        "/2026/04/27/the-stages-of-package-installation.html"
       ]
     },
     {
@@ -734,6 +736,18 @@
       ]
     },
     {
+      "url": "/2025/12/23/could-lockfiles-just-be-sboms.html",
+      "title": "Could lockfiles just be SBOMs?",
+      "inbound_count": 5,
+      "inbound_from": [
+        "/2026/01/17/lockfile-format-design-and-tradeoffs.html",
+        "/2026/01/19/importmap-lock.html",
+        "/2026/03/12/reviewing-enisas-package-manager-advisory.html",
+        "/2026/04/27/the-stages-of-package-installation.html",
+        "/2026/12/07/in-defence-of-lockfiles.html"
+      ]
+    },
+    {
       "url": "/2025/12/28/the-compact-index.html",
       "title": "The Compact Index: How Bundler Scales Dependency Resolution",
       "inbound_count": 5,
@@ -813,17 +827,6 @@
         "/2026/01/30/will-ai-make-package-managers-redundant.html",
         "/2026/05/21/rfc-artificial-contributors-to-open-source.html",
         "/2026/05/28/protestware-for-coding-agents.html"
-      ]
-    },
-    {
-      "url": "/2025/12/23/could-lockfiles-just-be-sboms.html",
-      "title": "Could lockfiles just be SBOMs?",
-      "inbound_count": 4,
-      "inbound_from": [
-        "/2026/01/17/lockfile-format-design-and-tradeoffs.html",
-        "/2026/01/19/importmap-lock.html",
-        "/2026/03/12/reviewing-enisas-package-manager-advisory.html",
-        "/2026/04/27/the-stages-of-package-installation.html"
       ]
     },
     {
@@ -946,6 +949,16 @@
       ]
     },
     {
+      "url": "/2025/12/18/docker-is-the-lockfile-for-system-packages.html",
+      "title": "Docker is the Lockfile for System Packages",
+      "inbound_count": 3,
+      "inbound_from": [
+        "/2026/01/27/the-c-shaped-hole-in-package-management.html",
+        "/2026/02/18/what-package-registries-could-borrow-from-oci.html",
+        "/2026/12/07/in-defence-of-lockfiles.html"
+      ]
+    },
+    {
       "url": "/2026/01/01/git-pkgs-explore-your-dependency-history.html",
       "title": "git-pkgs: explore your dependency history",
       "inbound_count": 3,
@@ -1024,15 +1037,6 @@
       ]
     },
     {
-      "url": "/2025/12/18/docker-is-the-lockfile-for-system-packages.html",
-      "title": "Docker is the Lockfile for System Packages",
-      "inbound_count": 2,
-      "inbound_from": [
-        "/2026/01/27/the-c-shaped-hole-in-package-management.html",
-        "/2026/02/18/what-package-registries-could-borrow-from-oci.html"
-      ]
-    },
-    {
       "url": "/2025/12/20/fosdem-2026-package-managers-devroom-schedule.html",
       "title": "Package Managers Devroom at FOSDEM 2026: Schedule Announced",
       "inbound_count": 2,
@@ -1057,6 +1061,15 @@
       "inbound_from": [
         "/2026/01/23/package-management-is-a-wicked-problem.html",
         "/2026/11/09/introducing-ninety.html"
+      ]
+    },
+    {
+      "url": "/2025/12/30/community-tools-bring-lockfile-support-to-github-actions.html",
+      "title": "Community Tools Bring Lockfile Support to GitHub Actions",
+      "inbound_count": 2,
+      "inbound_from": [
+        "/2026/08/04/brew-install-actions-checkout.html",
+        "/2026/12/07/in-defence-of-lockfiles.html"
       ]
     },
     {
@@ -1120,6 +1133,15 @@
       "inbound_from": [
         "/2026/06/26/incident-report-cve-2026-lgtm.html",
         "/2026/10/23/one-small-bug.html"
+      ]
+    },
+    {
+      "url": "/2026/02/06/dependency-resolution-methods.html",
+      "title": "Dependency Resolution Methods",
+      "inbound_count": 2,
+      "inbound_from": [
+        "/2026/04/27/the-stages-of-package-installation.html",
+        "/2026/12/07/in-defence-of-lockfiles.html"
       ]
     },
     {
@@ -1326,11 +1348,11 @@
       ]
     },
     {
-      "url": "/2025/12/30/community-tools-bring-lockfile-support-to-github-actions.html",
-      "title": "Community Tools Bring Lockfile Support to GitHub Actions",
+      "url": "/2025/12/19/why-javascript-needed-docker.html",
+      "title": "Why JavaScript Needed Docker",
       "inbound_count": 1,
       "inbound_from": [
-        "/2026/08/04/brew-install-actions-checkout.html"
+        "/2026/12/07/in-defence-of-lockfiles.html"
       ]
     },
     {
@@ -1374,6 +1396,14 @@
       ]
     },
     {
+      "url": "/2026/01/19/importmap-lock.html",
+      "title": "importmap.lock: a lockfile for the web",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/07/in-defence-of-lockfiles.html"
+      ]
+    },
+    {
       "url": "/2026/01/28/the-dependency-layer-in-digital-sovereignty.html",
       "title": "The Dependency Layer in Digital Sovereignty",
       "inbound_count": 1,
@@ -1406,11 +1436,11 @@
       ]
     },
     {
-      "url": "/2026/02/06/dependency-resolution-methods.html",
-      "title": "Dependency Resolution Methods",
+      "url": "/2026/02/10/lockfiles-killed-vendoring.html",
+      "title": "Lockfiles Killed Vendoring",
       "inbound_count": 1,
       "inbound_from": [
-        "/2026/04/27/the-stages-of-package-installation.html"
+        "/2026/12/07/in-defence-of-lockfiles.html"
       ]
     },
     {
@@ -1799,13 +1829,13 @@
     }
   ],
   "external_links": {
-    "total": 6520,
-    "unique": 5272,
+    "total": 6522,
+    "unique": 5273,
     "domains": [
       {
         "host": "github.com",
         "count": 2224,
-        "posts": 184
+        "posts": 185
       },
       {
         "host": "en.wikipedia.org",
@@ -2013,6 +2043,11 @@
         "posts": 13
       },
       {
+        "host": "mastodon.social",
+        "count": 11,
+        "posts": 62
+      },
+      {
         "host": "medium.com",
         "count": 11,
         "posts": 12
@@ -2051,11 +2086,6 @@
         "host": "guix.gnu.org",
         "count": 10,
         "posts": 12
-      },
-      {
-        "host": "mastodon.social",
-        "count": 10,
-        "posts": 61
       },
       {
         "host": "openssfcdeu2026.sched.com",
