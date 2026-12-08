@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08T17:22:50Z",
-  "cutoff": "2026-11-08T17:22:44Z",
+  "generated": "2026-12-08T18:26:15Z",
+  "cutoff": "2026-11-08T18:26:09Z",
   "feed_count": 104,
-  "item_count": 290,
+  "item_count": 291,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.23.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.23.0",
+      "published": "2026-12-08T17:55:00Z",
+      "preview": "45.23.0 (2026-12-08) Features presets/monorepo: group Module Federation monorepo packages ( #48733 ) ( 2fc5196 ) Miscellaneous Chores renovate: enable minimumReleaseAgePackageManagerSync and pnpm security update excludes ( #48644 ) ( 7db5696 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "Windows Package Manager 1.30.320",
       "url": "https://github.com/microsoft/winget-cli/releases/tag/v1.30.320",
@@ -167,6 +175,14 @@
       "category": "Infrastructure"
     },
     {
+      "title": "PHP and Post-Quantum Cryptography: Where We Stand",
+      "url": "https://thephp.foundation/blog/2026/12/08/php-and-post-quantum-cryptography-where-we-stand/",
+      "published": "2026-12-08T00:00:00Z",
+      "preview": "On December 2, the NSA published an advisory that made the move to post-quantum cryptography (PQC) much more urgent. CISA and several large technology companies backed it. Other language ecosystems, such as Rust and Python , have begun to publish where they stand. PHP runs a large part of the web, so it is only fair that we are asked the same question. The PHP Foundation knows how much this matters and treats it as a priority. This post is a short status update. Where things stand today On every currently supported PHP version, outgoing TLS connections through streams and the cURL extension ne",
+      "source": "PHP Foundation Blog",
+      "category": "PHP"
+    },
+    {
       "title": "45.20.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.20.2",
       "published": "2026-12-07T23:45:14Z",
@@ -211,14 +227,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.20.1",
       "published": "2026-12-07T16:15:49Z",
       "preview": "45.20.1 (2026-12-07) Build System deps: update dependency cronstrue to v3.53.0 (main) ( #48711 ) ( e074b44 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.20.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.20.0",
-      "published": "2026-12-07T15:55:58Z",
-      "preview": "45.20.0 (2026-12-07) Features datasource/git-tags: read known git hosting platforms through their tags datasources ( #46809 ) ( 7b4ba59 ), closes #46808 Bug Fixes automerge: retry branch automerge when the push loses a race ( #48652 ) ( 35fc1b6 ) datasource/packagist: fetch packages.json again when a listed file is gone ( #48702 ) ( c7d2eee ) gerrit: Renovate's own vote counts as a reviewer of its changes ( #48651 ) ( f2a3e7e ) manager/mise: lock the tools of locally included files ( #48566 ) ( 81250f2 ) vulnerabilities: match a lock file only dep to the fix for its own version ( #48653 ) ( f3",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
