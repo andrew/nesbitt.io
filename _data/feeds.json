@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T00:41:13Z",
-  "cutoff": "2026-11-08T00:41:08Z",
+  "generated": "2026-12-08T01:24:03Z",
+  "cutoff": "2026-11-08T01:23:57Z",
   "feed_count": 104,
   "item_count": 283,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.20.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.20.3",
+      "published": "2026-12-08T00:50:52Z",
+      "preview": "45.20.3 (2026-12-08) Bug Fixes deps: update renovate-base-image to v14.8.7 (main) ( #48720 ) ( dbda99b ) Miscellaneous Chores deps: update jdx/mise-action action to v5.6.0 (main) ( #48721 ) ( 9d95d69 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.20.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.20.2",
@@ -293,14 +301,6 @@
       "preview": "update Send an sbt User-Agent on requests to Maven Central / Sonatype by @Gedochao in #10153 Make the HTTP User-Agent configurable in Apache Ivy by @Gedochao in sbt/ivy#59 User agent support on Coursier by @eed3si9n in coursier/sbt-coursier#668 deps: lm-coursier-shaded 2.1.16 by @eed3si9n in #10174 Update Coursier to 2.1.27 by @github-actions[bot] in coursier/sbt-coursier#679 Add Resolver helpers for Google's Maven Central mirrors by @mkurz in sbt/librarymanagement#654 bug fixes bport: Fix client not reconnecting after reboot by @mkurz in #10003 bport: Don't extract native libraries to a direc",
       "source": "sbt releases",
       "category": "Maven"
-    },
-    {
-      "title": "45.17.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.17.1",
-      "published": "2026-12-07T01:52:10Z",
-      "preview": "45.17.1 (2026-12-07) Bug Fixes deps: update renovate-base-image to v14.8.2 (main) ( #48690 ) ( 129de35 ) Documentation update references to astral-sh/setup-uv to v10.4.2 (main) ( #48689 ) ( c10ac82 ) update references to python to 011aa1e (main) ( #48688 ) ( 59054d8 ) update references to renovate/renovate (main) ( #48691 ) ( 520d436 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "Security incident follow-up",
