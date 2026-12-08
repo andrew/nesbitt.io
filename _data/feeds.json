@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08T15:23:37Z",
-  "cutoff": "2026-11-08T15:23:32Z",
+  "generated": "2026-12-08T16:25:32Z",
+  "cutoff": "2026-11-08T16:25:09Z",
   "feed_count": 104,
-  "item_count": 284,
+  "item_count": 286,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "What's new in Private Packagist, December 2026",
+      "url": "https://blog.packagist.com/whats-new-in-private-packagist-december-2026-update/",
+      "published": "2026-12-08T15:57:12Z",
+      "preview": "Over the past three months we put a large share of our engineering time into security. Alongside support for Composer 2.11&apos;s cooldown dependency policy , we made improvements to auditing and access reporting to help you meet your compliance obligations, and made changes to synchronizations of your teams",
+      "source": "Packagist Blog",
+      "category": "PHP"
+    },
+    {
+      "title": "45.22.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.22.0",
+      "published": "2026-12-08T15:46:10Z",
+      "preview": "45.22.0 (2026-12-08) Features vulnerabilities: support gradle-version for OSV vulnerability alerts ( #48621 ) ( 1a6b55b ) Bug Fixes automerge: skip PR automerge in the same run the PR is created ( #47581 ) ( a3ecd1c ), closes #40625",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.21.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.21.0",
@@ -183,14 +199,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "45.19.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.19.2",
-      "published": "2026-12-07T14:19:31Z",
-      "preview": "45.19.2 (2026-12-07) Bug Fixes manager/npm: keep transitive npm in lock file on tool updates ( #48217 ) ( f57d188 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
       "title": "v1.17.3",
       "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
       "published": "2026-12-07T14:06:57Z",
@@ -333,6 +341,14 @@
       "preview": "update Send an sbt User-Agent on requests to Maven Central / Sonatype by @Gedochao in #10153 Make the HTTP User-Agent configurable in Apache Ivy by @Gedochao in sbt/ivy#59 User agent support on Coursier by @eed3si9n in coursier/sbt-coursier#668 deps: lm-coursier-shaded 2.1.16 by @eed3si9n in #10174 Update Coursier to 2.1.27 by @github-actions[bot] in coursier/sbt-coursier#679 Add Resolver helpers for Google's Maven Central mirrors by @mkurz in sbt/librarymanagement#654 bug fixes bport: Fix client not reconnecting after reboot by @mkurz in #10003 bport: Don't extract native libraries to a direc",
       "source": "sbt releases",
       "category": "Maven"
+    },
+    {
+      "title": "Security Release: Helm v4.3.3 and v3.22.2",
+      "url": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2",
+      "published": "2026-12-07T00:00:00Z",
+      "preview": "On 2026-12-06 the Helm project published seven security advisories affecting the Helm CLI and SDK ().",
+      "source": "Helm Blog",
+      "category": "Containers"
     },
     {
       "title": "Security incident follow-up",
