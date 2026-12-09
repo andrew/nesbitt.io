@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T21:24:48Z",
-  "cutoff": "2026-11-09T21:24:04Z",
+  "generated": "2026-12-09T22:23:34Z",
+  "cutoff": "2026-11-09T22:23:27Z",
   "feed_count": 104,
   "item_count": 297,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.25.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.25.3",
+      "published": "2026-12-09T21:57:02Z",
+      "preview": "45.25.3 (2026-12-09) Miscellaneous Chores deps: update dependency tar to v8.1.0 (main) ( #48783 ) ( 4e0fccd ) platform/github: log when tryEnqueuePr fails ( #48777 ) ( 56b1603 ), closes #48640 #48640 Build System deps: update opentelemetry-js monorepo (main) ( #48782 ) ( 81838f6 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a",
@@ -309,14 +317,6 @@
       "preview": "Changes With --output json , pipx upgrade , pipx upgrade-all , pipx reinstall-all , pipx repair and pipx manifest sync report unwrapped error messages that end with the failed installer's output, which now goes to stderr so stdout holds only the JSON document. On the terminal, the errors of pipx upgrade --install , pipx reinstall and pipx manifest sync read like those of pipx install ( #2719 ) by @gaborbernat and @vinilpolepalli . With --output json , error messages from pipx install , pipx inject , pipx interpreter upgrade and uncaught errors are no longer wrapped or indented, and a failed pi",
       "source": "pipx releases",
       "category": "Python"
-    },
-    {
-      "title": "45.24.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.24.1",
-      "published": "2026-12-09T03:46:11Z",
-      "preview": "45.24.1 (2026-12-09) Bug Fixes deps: update renovate-base-image to v14.9.1 (main) ( #48749 ) ( 95b7219 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "Windows Package Manager 1.30.320",
