@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T12:34:58Z",
-  "cutoff": "2026-11-09T12:34:52Z",
+  "generated": "2026-12-09T13:27:17Z",
+  "cutoff": "2026-11-09T13:27:11Z",
   "feed_count": 104,
   "item_count": 297,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "pixi-build-ros-v0.8.1",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-ros-v0.8.1",
+      "published": "2026-12-09T13:14:42Z",
+      "preview": "chore(release): bump pixi-build-ros ( #7678 )",
+      "source": "pixi releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "45.24.7",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.24.7",
+      "published": "2026-12-09T12:42:39Z",
+      "preview": "45.24.7 (2026-12-09) Miscellaneous Chores deps: update github/codeql-action action to v4.39.6 (main) ( #48765 ) ( bdd1fc7 ) Build System deps: update dependency node to v26.15.0 (main) ( #48770 ) ( bf20ca3 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "v2026.12.6: MSI unpacking, aqua rename_exe, skill patches, MISE_TILDE_HOME, and smarter task freshness",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.6",
@@ -363,14 +379,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.23.1",
       "published": "2026-12-08T18:45:06Z",
       "preview": "45.23.1 (2026-12-08) Bug Fixes deps: update renovate-base-image to v14.8.13 (main) ( #48743 ) ( 11abf92 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.23.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.23.0",
-      "published": "2026-12-08T17:55:00Z",
-      "preview": "45.23.0 (2026-12-08) Features presets/monorepo: group Module Federation monorepo packages ( #48733 ) ( 2fc5196 ) Miscellaneous Chores renovate: enable minimumReleaseAgePackageManagerSync and pnpm security update excludes ( #48644 ) ( 7db5696 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -2309,14 +2317,6 @@
       "preview": ".NET 11 is here with C# 15, faster developer tools, runtime and library improvements, and new capabilities for web, mobile, desktop, and AI apps. The post Announcing .NET 11 appeared first on .NET Blog .",
       "source": "NuGet Blog",
       "category": ".NET"
-    },
-    {
-      "title": "v0.84.2",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/v0.84.2",
-      "published": "2026-11-10T13:58:20Z",
-      "preview": "[0.84.2] - 2026-11-10 ✨ Highlights This patch release fixes a memory usage regression from version 0.82.1 and introduces support for building AMD GPU variants with pixi-build-mojo. It also introduces the pixi self-update --nightly command, which can be used to install pixi from a recent build of its development branch. Features pixi_api: Add global install and uninstall to GlobalContext by @haecker-felix in #7447 Derive PyPI purls for the conda-pypi channel by @nichtmacho in #7477 pixi-build-mojo: Add explicit CPU and AMD GPU variants by @Hofer-Julian in #7431 Add pixi self-update --nightly by",
-      "source": "pixi releases",
-      "category": "Multi-language"
     },
     {
       "title": "vlt v1.7.0: vlt deploy, selective updates and pinned git dependencies",
