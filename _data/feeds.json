@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T04:29:36Z",
-  "cutoff": "2026-11-09T04:29:29Z",
+  "generated": "2026-12-09T05:27:52Z",
+  "cutoff": "2026-11-09T05:27:46Z",
   "feed_count": 104,
-  "item_count": 294,
+  "item_count": 297,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v4.1.2: Merge pull request #10199 from ruby/release/4.1.2",
+      "url": "https://github.com/ruby/rubygems/releases/tag/v4.1.2",
+      "published": "2026-12-09T05:18:22Z",
+      "preview": "Prepare RubyGems 4.1.2 and Bundler 4.1.2",
+      "source": "RubyGems releases",
+      "category": "Ruby"
+    },
+    {
+      "title": "1.19.4",
+      "url": "https://github.com/pypa/pipx/releases/tag/1.19.4",
+      "published": "2026-12-09T05:14:54Z",
+      "preview": "Changes With --output json , pipx upgrade , pipx upgrade-all , pipx reinstall-all , pipx repair and pipx manifest sync report unwrapped error messages that end with the failed installer's output, which now goes to stderr so stdout holds only the JSON document. On the terminal, the errors of pipx upgrade --install , pipx reinstall and pipx manifest sync read like those of pipx install ( #2719 ) by @gaborbernat and @vinilpolepalli . With --output json , error messages from pipx install , pipx inject , pipx interpreter upgrade and uncaught errors are no longer wrapped or indented, and a failed pi",
+      "source": "pipx releases",
+      "category": "Python"
+    },
     {
       "title": "45.24.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.24.1",
@@ -260,6 +276,14 @@
       "published": "2026-12-08T13:08:36Z",
       "preview": "fix(ci): always rebuild lzld before the macOS aarch64 release link (#…",
       "source": "Deno releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "vlt v1.10.0: vlt audit and vlt diff lockfile",
+      "url": "https://vlt.io/blog/vlt-1-10",
+      "published": "2026-12-08T12:00:00Z",
+      "preview": "vlt v1.10.0 adds vlt audit, which checks installed dependencies for malware and vulnerabilities and can gate CI, and vlt diff lockfile, which shows a lockfile change as changes to the dependency graph.",
+      "source": "vlt Blog",
       "category": "JavaScript"
     },
     {
