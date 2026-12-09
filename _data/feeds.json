@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T22:23:34Z",
-  "cutoff": "2026-11-09T22:23:27Z",
+  "generated": "2026-12-09T23:23:25Z",
+  "cutoff": "2026-11-09T23:23:19Z",
   "feed_count": 104,
   "item_count": 297,
   "categories": [
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "pnpr@0.1.0-alpha.23",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.23",
+      "published": "2026-12-09T22:37:31Z",
+      "preview": "=pnpr@0.1.0-alpha.23",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "v12.29.0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
+      "published": "2026-12-09T22:37:19Z",
+      "preview": "=v12.29.0",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Severity filters for GitHub Copilot code review",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "published": "2026-12-09T22:36:10Z",
+      "preview": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "45.25.3",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.25.3",
@@ -739,14 +763,6 @@
       "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
       "published": "2026-12-04T22:38:42Z",
       "preview": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "GitHub Copilot in VS Code, November 2026 releases",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-      "published": "2026-12-04T20:53:47Z",
-      "preview": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -1517,22 +1533,6 @@
       "preview": "RubyGems 4.1 introduces content-addressable gems : precompiled gems built for a single Ruby ABI, which makes them smaller and lets maintainers support new Rubies without a new release. Where we are today A gem with a native extension that ships precompiled, such as nokogiri-1.18.9-x86_64-linux.gem , skips compilation entirely, which speeds up bundle install . But precompiled gems are larger than they need to be. A compiled extension only loads on the Ruby ABI it was built against, meaning the major and minor version of Ruby, such as 3.4 . Since a .gem file is identified only by its name, versi",
       "source": "RubyGems Blog",
       "category": "Ruby"
-    },
-    {
-      "title": "pnpm 11.29",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v11.29.0",
-      "published": "2026-11-22T13:58:26Z",
-      "preview": "pnpm 11.29.0 stops reading otp from config files, rejects local filesystem dependencies declared by registry packages, adds the --minimum-release-age option, and recreates an incompatible node_modules without a TTY. This release carries several security fixes. Minor Changes otp is no longer read from any config file. Pass --otp on the command line, or set PNPM_CONFIG_OTP . A pnpm-workspace.yaml or a global config.yaml that carries otp is ignored, with a warning naming those two channels. pnpm config set otp fails with ERR_PNPM_CONFIG_SET_NOT_A_FILE_SETTING instead of writing an entry no loader",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "pnpr 0.1.0-alpha.22",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.22",
-      "published": "2026-11-22T13:32:02Z",
-      "preview": "pnpr 0.1.0-alpha.22 removes platform variants, enforces package grants on owner changes, upload sessions, and cached lockfile verdicts, and returns freed memory to the operating system. Minor Changes Removed platform variants. A package version has one archive again. pnpm no longer reads publishConfig.variants or the variant field of package.json . pnpm pack --variant and the --upload-variant , --variant-integrity and --no-variants options of pnpm publish are gone. pnpr no longer accepts variant archives with a version or serves them at <name>@<version>/variants/<tag> . To ship builds for seve",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "pnpm 12.23",
