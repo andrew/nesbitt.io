@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T11:26:22Z",
-  "cutoff": "2026-11-09T11:26:17Z",
+  "generated": "2026-12-09T12:34:58Z",
+  "cutoff": "2026-11-09T12:34:52Z",
   "feed_count": 104,
-  "item_count": 298,
+  "item_count": 297,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.6: MSI unpacking, aqua rename_exe, skill patches, MISE_TILDE_HOME, and smarter task freshness",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.6",
+      "published": "2026-12-09T11:49:48Z",
+      "preview": "mise can now install tools from Windows Installer ( .msi ) packages, rename aqua executables, patch skills fetched from GitHub, and change the directory ~ stands for. Task freshness checks now handle dependencies across separate mise run invocations, uv workspaces, and unchanged dependency outputs. This release also fixes several lockfile, prune, install, and Windows problems. Highlights New install options: .msi unpacking for http/github/aqua tools, rename_exe for aqua tools, trusted_root for packslip releases signed through a private Sigstore instance, and four new registry shorthands. Task ",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "2.8.0",
+      "url": "https://github.com/chocolatey/choco/releases/tag/2.8.0",
+      "published": "2026-12-09T11:43:06Z",
+      "preview": "As part of this release we had 7 issues closed. Dependency Change [Security] Update bundled 7zip executables to 26.06. See #3975 by AdmiringWorm , resolved in !3977 by AdmiringWorm . Deprecated Feature Obsolete the --page and --page-size options in the choco list command. See #3973 by gep13 . Enhancement Add extension points to support Package Instances in the Chocolatey Licensed Extension. See #3962 by gep13 , resolved in !3970 by gep13 . Contributors 2 contributors made this release possible.",
+      "source": "Chocolatey releases",
+      "category": "System"
+    },
     {
       "title": "45.24.6",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.24.6",
@@ -45,14 +61,6 @@
       "preview": "2.9.9 / 2026.12.07 feat(config): add deploy.buildTimeout and deploy.runtime.memoryLimit to the schema ( #36938 ) fix(cli): list the lts channel in the deno upgrade usage ( #37051 ) fix(cli): require read permission to resolve source maps from disk ( #37274 ) fix(core): don't re-expose stripped internal ops during fast-op upgrade ( #37270 ) fix(core): errno_location for android bionic ( #36890 ) fix(coverage): match --include and --exclude against decoded paths ( #37128 ) fix(ext/napi): check napi_create_typedarray length overflow ( #36991 ) fix(ext/node): check path permissions in fd-based fst",
       "source": "Deno releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "v2026.12.6",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.6",
-      "published": "2026-12-09T09:29:23Z",
-      "preview": "(aqua) support rename_exe to expose an executable under another…",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "mise-daemons-v2026.12.6",
@@ -125,14 +133,6 @@
       "preview": "Release mise-settings 2026.12.6",
       "source": "mise releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "2.8.0",
-      "url": "https://github.com/chocolatey/choco/releases/tag/2.8.0",
-      "published": "2026-12-09T09:26:13Z",
-      "preview": "As part of this release we had 7 issues closed. Dependency Change [Security] Update bundled 7zip executables to 26.06. See #3975 by AdmiringWorm , resolved in !3977 by AdmiringWorm . Deprecated Feature Obsolete the --page and --page-size options in the choco list command. See #3973 by gep13 . Enhancement Add extension points to support Package Instances in the Chocolatey Licensed Extension. See #3962 by gep13 , resolved in !3970 by gep13 . Contributors 2 contributors made this release possible.",
-      "source": "Chocolatey releases",
-      "category": "System"
     },
     {
       "title": "1.4.9",
@@ -2395,14 +2395,6 @@
       "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.3ubuntu0.2",
       "published": "2026-11-09T13:27:26Z",
       "preview": "apt Debian release 3.3.3ubuntu0.2",
-      "source": "APT releases",
-      "category": "System"
-    },
-    {
-      "title": "3.2.2",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.2.2",
-      "published": "2026-11-09T12:25:22Z",
-      "preview": "apt Debian release 3.2.2",
       "source": "APT releases",
       "category": "System"
     }
