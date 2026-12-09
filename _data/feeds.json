@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T13:27:17Z",
-  "cutoff": "2026-11-09T13:27:11Z",
+  "generated": "2026-12-09T14:27:08Z",
+  "cutoff": "2026-11-09T14:27:02Z",
   "feed_count": 104,
-  "item_count": 297,
+  "item_count": 296,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-09T13:37:14Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
+    {
+      "title": "2.8.0",
+      "url": "https://github.com/chocolatey/choco/releases/tag/2.8.0",
+      "published": "2026-12-09T13:34:37Z",
+      "preview": "As part of this release we had 7 issues closed. Read our blog post about this release. Dependency Change [Security] Update bundled 7zip executables to 26.06. See #3975 by AdmiringWorm , resolved in !3977 by AdmiringWorm . Deprecated Feature Obsolete the --page and --page-size options in the choco list command. See #3973 by gep13 . Enhancement Add extension points to support Package Instances in the Chocolatey Licensed Extension. See #3962 by gep13 , resolved in !3970 by gep13 . Contributors 2 contributors made this release possible.",
+      "source": "Chocolatey releases",
+      "category": "System"
+    },
+    {
+      "title": "1.4.9",
+      "url": "https://github.com/chocolatey/choco/releases/tag/1.4.9",
+      "published": "2026-12-09T13:34:19Z",
+      "preview": "As part of this release we had 1 issue closed. Read our blog post about this release. Dependency Change [Security] Update bundled 7zip executables to 26.06 See #3976 by AdmiringWorm . Contributors 1 contributors made this release possible.",
+      "source": "Chocolatey releases",
+      "category": "System"
+    },
     {
       "title": "pixi-build-ros-v0.8.1",
       "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-ros-v0.8.1",
@@ -47,14 +71,6 @@
       "category": "Multi-language"
     },
     {
-      "title": "2.8.0",
-      "url": "https://github.com/chocolatey/choco/releases/tag/2.8.0",
-      "published": "2026-12-09T11:43:06Z",
-      "preview": "As part of this release we had 7 issues closed. Dependency Change [Security] Update bundled 7zip executables to 26.06. See #3975 by AdmiringWorm , resolved in !3977 by AdmiringWorm . Deprecated Feature Obsolete the --page and --page-size options in the choco list command. See #3973 by gep13 . Enhancement Add extension points to support Package Instances in the Chocolatey Licensed Extension. See #3962 by gep13 , resolved in !3970 by gep13 . Contributors 2 contributors made this release possible.",
-      "source": "Chocolatey releases",
-      "category": "System"
-    },
-    {
       "title": "45.24.6",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.24.6",
       "published": "2026-12-09T10:43:18Z",
@@ -77,6 +93,54 @@
       "preview": "2.9.9 / 2026.12.07 feat(config): add deploy.buildTimeout and deploy.runtime.memoryLimit to the schema ( #36938 ) fix(cli): list the lts channel in the deno upgrade usage ( #37051 ) fix(cli): require read permission to resolve source maps from disk ( #37274 ) fix(core): don't re-expose stripped internal ops during fast-op upgrade ( #37270 ) fix(core): errno_location for android bionic ( #36890 ) fix(coverage): match --include and --exclude against decoded paths ( #37128 ) fix(ext/napi): check napi_create_typedarray length overflow ( #36991 ) fix(ext/node): check path permissions in fd-based fst",
       "source": "Deno releases",
       "category": "JavaScript"
+    },
+    {
+      "title": "SDK-3.15.0-235.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-235.0.dev",
+      "published": "2026-12-09T09:46:58Z",
+      "preview": "SDK 3.15.0-235.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
+    },
+    {
+      "title": "SDK-3.15.0-234.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-234.0.dev",
+      "published": "2026-12-09T09:46:54Z",
+      "preview": "SDK 3.15.0-234.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
+    },
+    {
+      "title": "SDK-3.15.0-233.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-233.0.dev",
+      "published": "2026-12-09T09:46:50Z",
+      "preview": "SDK 3.15.0-233.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
+    },
+    {
+      "title": "SDK-3.15.0-232.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-232.0.dev",
+      "published": "2026-12-09T09:46:47Z",
+      "preview": "SDK 3.15.0-232.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
+    },
+    {
+      "title": "SDK-3.15.0-231.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-231.0.dev",
+      "published": "2026-12-09T09:46:43Z",
+      "preview": "SDK 3.15.0-231.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
+    },
+    {
+      "title": "SDK-3.15.0-230.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-230.0.dev",
+      "published": "2026-12-09T09:46:40Z",
+      "preview": "SDK 3.15.0-230.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
     },
     {
       "title": "mise-daemons-v2026.12.6",
@@ -151,14 +215,6 @@
       "category": "Multi-language"
     },
     {
-      "title": "1.4.9",
-      "url": "https://github.com/chocolatey/choco/releases/tag/1.4.9",
-      "published": "2026-12-09T09:16:25Z",
-      "preview": "As part of this release we had 1 issue closed. Dependency Change [Security] Update bundled 7zip executables to 26.06 See #3976 by AdmiringWorm . Contributors 1 contributors made this release possible.",
-      "source": "Chocolatey releases",
-      "category": "System"
-    },
-    {
       "title": "45.24.5",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.24.5",
       "published": "2026-12-09T08:55:18Z",
@@ -181,14 +237,6 @@
       "preview": "45.24.3 (2026-12-09) Bug Fixes deps: update renovate-base-image to v14.9.3 (main) ( #48753 ) ( 054132c )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-09T06:20:27Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "45.24.2",
@@ -437,6 +485,38 @@
       "preview": "vlt v1.10.0 adds vlt audit, which checks installed dependencies for malware and vulnerabilities and can gate CI, and vlt diff lockfile, which shows a lockfile change as changes to the dependency graph.",
       "source": "vlt Blog",
       "category": "JavaScript"
+    },
+    {
+      "title": "SDK-3.15.0-229.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-229.0.dev",
+      "published": "2026-12-08T09:54:29Z",
+      "preview": "SDK 3.15.0-229.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
+    },
+    {
+      "title": "SDK-3.15.0-228.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-228.0.dev",
+      "published": "2026-12-08T09:54:26Z",
+      "preview": "SDK 3.15.0-228.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
+    },
+    {
+      "title": "SDK-3.15.0-227.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-227.0.dev",
+      "published": "2026-12-08T09:54:24Z",
+      "preview": "SDK 3.15.0-227.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
+    },
+    {
+      "title": "SDK-3.15.0-226.0.dev",
+      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-226.0.dev",
+      "published": "2026-12-08T09:54:21Z",
+      "preview": "SDK 3.15.0-226.0.dev",
+      "source": "Pub releases",
+      "category": "Registries"
     },
     {
       "title": "swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-05-a",
@@ -1719,46 +1799,6 @@
       "category": "JavaScript"
     },
     {
-      "title": "SDK-3.15.0-164.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-164.0.dev",
-      "published": "2026-11-19T05:59:06Z",
-      "preview": "SDK 3.15.0-164.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
-    },
-    {
-      "title": "SDK-3.15.0-163.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-163.0.dev",
-      "published": "2026-11-19T05:59:04Z",
-      "preview": "SDK 3.15.0-163.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
-    },
-    {
-      "title": "SDK-3.15.0-162.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-162.0.dev",
-      "published": "2026-11-19T05:59:01Z",
-      "preview": "SDK 3.15.0-162.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
-    },
-    {
-      "title": "SDK-3.15.0-161.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-161.0.dev",
-      "published": "2026-11-19T05:58:58Z",
-      "preview": "SDK 3.15.0-161.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
-    },
-    {
-      "title": "SDK-3.15.0-160.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-160.0.dev",
-      "published": "2026-11-19T05:58:55Z",
-      "preview": "SDK 3.15.0-160.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
-    },
-    {
       "title": "7.0.15",
       "url": "https://github.com/Homebrew/brew/releases/tag/7.0.15",
       "published": "2026-11-19T01:53:22Z",
@@ -1789,46 +1829,6 @@
       "preview": "Over the past few months, PyPI has added some additional checks that can reject uploaded source distributions (\"sdists\") and built distributions (\"bdists\" or \"wheels\"). These checks are part of a larger initiative to make the Python packaging ecosystem more resistant to parser differentials, and will be followed by additional checks that aim to make PyPI's handling of distributions less permissive and more strictly conformant to their respective specifications. For downstream users (package consumers), there are no breaking implications to these changes. Package maintainers who see failures sh",
       "source": "PyPI Blog",
       "category": "Python"
-    },
-    {
-      "title": "SDK-3.15.0-159.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-159.0.dev",
-      "published": "2026-11-18T05:58:48Z",
-      "preview": "SDK 3.15.0-159.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
-    },
-    {
-      "title": "SDK-3.15.0-158.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-158.0.dev",
-      "published": "2026-11-18T05:58:45Z",
-      "preview": "SDK 3.15.0-158.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
-    },
-    {
-      "title": "SDK-3.15.0-157.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-157.0.dev",
-      "published": "2026-11-18T05:58:41Z",
-      "preview": "SDK 3.15.0-157.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
-    },
-    {
-      "title": "SDK-3.15.0-156.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-156.0.dev",
-      "published": "2026-11-18T05:58:39Z",
-      "preview": "SDK 3.15.0-156.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
-    },
-    {
-      "title": "SDK-3.15.0-155.0.dev",
-      "url": "https://github.com/dart-lang/pub/releases/tag/SDK-3.15.0-155.0.dev",
-      "published": "2026-11-18T05:58:36Z",
-      "preview": "SDK 3.15.0-155.0.dev",
-      "source": "Pub releases",
-      "category": "Registries"
     },
     {
       "title": "Introducing staged publishing on NuGet.org",
@@ -2389,14 +2389,6 @@
       "preview": "What's Changed docker: don't raise on versions with more than one underscore-separated group by @v-sachin-sandhu in #16660 Enable Sorbet checking for Go modules specs by @JamieMagee in #16732 Enable Sorbet checking for pub specs by @JamieMagee in #16733 Enable Sorbet checking for pre-commit specs by @JamieMagee in #16734 terraform: don't crash when the lockfile has no entry for the updated provider by @v-sachin-sandhu in #16667 julia: report the running Julia as the language version by @IanButterworth in #16600 go_modules: report an import that no module provides as an unresolvable file by @v-",
       "source": "Dependabot Core releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "3.3.3ubuntu0.2",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.3ubuntu0.2",
-      "published": "2026-11-09T13:27:26Z",
-      "preview": "apt Debian release 3.3.3ubuntu0.2",
-      "source": "APT releases",
-      "category": "System"
     }
   ]
 }
