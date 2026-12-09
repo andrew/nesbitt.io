@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T15:26:40Z",
-  "cutoff": "2026-11-09T15:26:33Z",
+  "generated": "2026-12-09T16:28:30Z",
+  "cutoff": "2026-11-09T16:28:23Z",
   "feed_count": 104,
-  "item_count": 296,
+  "item_count": 298,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "2.11.4",
+      "url": "https://github.com/composer/composer/releases/tag/2.11.4",
+      "published": "2026-12-09T16:17:00Z",
+      "preview": "Security: Fixed project code being loaded when running Composer in an untrusted project directory with --no-plugins and --no-scripts , as the project autoloader was loaded to register composer.json scripts as commands (GHSA-9hpw-685q-356f) Security: Fixed Perforce sources containing files below a symlink being able to write outside of the package directory, such sources are now refused ( #13366 ) Security: Fixed archives that unwrap to a symlinked directory being able to move files into the package directory, local paths from remote composer repositories being locked, and bin files of symlinke",
+      "source": "Composer releases",
+      "category": "PHP"
+    },
+    {
+      "title": "2.2.34",
+      "url": "https://github.com/composer/composer/releases/tag/2.2.34",
+      "published": "2026-12-09T16:16:36Z",
+      "preview": "Security: Fixed Perforce sources containing files below a symlink being able to write outside of the package directory, such sources are now refused ( #13367 ) Security: Fixed bin files of symlinked (path repository) packages being made executable, archives unpacking to a symlinked directory being accepted, and packages from remote composer repositories using local paths being lockable ( #13346 ) Security: Fixed git, hg, svn, fossil and perforce source references and branch names starting with a dash being passed to VCS commands, where they could be parsed as options ( #13318 ) Security: Fixed",
+      "source": "Composer releases",
+      "category": "PHP"
+    },
     {
       "title": "45.25.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.25.0",
