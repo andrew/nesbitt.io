@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T01:21:53Z",
-  "cutoff": "2026-11-09T01:21:48Z",
+  "generated": "2026-12-09T02:26:59Z",
+  "cutoff": "2026-11-09T02:26:52Z",
   "feed_count": 104,
   "item_count": 294,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "Windows Package Manager 1.30.320",
+      "url": "https://github.com/microsoft/winget-cli/releases/tag/v1.30.320",
+      "published": "2026-12-09T01:25:54Z",
+      "preview": "This is the initial release of Windows Package Manager v1.30. If you find any bugs or problems, please help us out by filing an issue . New in v1.30 New Features Interactive package selection (experimental) Set experimentalFeatures.interactivePackageSelection to true in settings to enable numbered choices when multiple packages match a single-package install , show , or download command in an interactive terminal. Enter a package number to continue or 0 to cancel. This feature is disabled by default. Redirected and noninteractive callers retain the existing ambiguity error. Use --id <ID> --exa",
+      "source": "winget releases",
+      "category": "System"
+    },
     {
       "title": "8.2.0.28",
       "url": "https://github.com/NuGet/NuGet.Client/releases/tag/8.2.0.28",
@@ -165,14 +173,6 @@
       "preview": "45.23.0 (2026-12-08) Features presets/monorepo: group Module Federation monorepo packages ( #48733 ) ( 2fc5196 ) Miscellaneous Chores renovate: enable minimumReleaseAgePackageManagerSync and pnpm security update excludes ( #48644 ) ( 7db5696 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "Windows Package Manager 1.30.320",
-      "url": "https://github.com/microsoft/winget-cli/releases/tag/v1.30.320",
-      "published": "2026-12-08T16:47:55Z",
-      "preview": "This is a release candidate of Windows Package Manager v1.30. If you find any bugs or problems, please help us out by filing an issue . New in v1.30 New Features Interactive package selection (experimental) Set experimentalFeatures.interactivePackageSelection to true in settings to enable numbered choices when multiple packages match a single-package install , show , or download command in an interactive terminal. Enter a package number to continue or 0 to cancel. This feature is disabled by default. Redirected and noninteractive callers retain the existing ambiguity error. Use --id <ID> --exa",
-      "source": "winget releases",
-      "category": "System"
     },
     {
       "title": "[release-branch.go1.27] go1.27.5",
