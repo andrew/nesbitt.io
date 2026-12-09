@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T23:22:21Z",
-  "cutoff": "2026-11-08T23:22:16Z",
+  "generated": "2026-12-09T00:41:56Z",
+  "cutoff": "2026-11-09T00:41:50Z",
   "feed_count": 104,
   "item_count": 291,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v1.10.0",
+      "url": "https://github.com/vltpkg/vltpkg/releases/tag/v1.10.0",
+      "published": "2026-12-08T23:43:25Z",
+      "preview": "What's Changed graph: keep unused registry aliases out of the lockfile by @aurelioolive in #2219 keychain: keep a keychain file that failed to load by @drawliin in #2210 package-info: only trust truthy integrity values by @ruyadorno in #2299 graph: extract file: tarballs when installing from the lockfile by @drawliin in #2212 infra: build vlt as Debian and Fedora packages by @evert in #2327 cli-sdk: leave updating a packaged vlt to apt or dnf by @evert in #2328 graph: load a linked sibling workspace as the workspace by @drawliin in #2224 release: publish the Debian and Fedora packages to pkg.v",
+      "source": "vlt CLI releases",
+      "category": "JavaScript"
+    },
     {
       "title": "Dependabot self-hosted runners will require Docker 23+",
       "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
@@ -2341,14 +2349,6 @@
       "preview": "What's Changed Prefetch bottle attestations in bulk by @p-linnane in #24436 Correct documentation and JSON help by @hezhizhen in #24437 Fix shared documentation lint edge cases by @MikeMcQuaid in #24443 Explain denied Landlock root directory listings by @MikeMcQuaid in #24448 Require zap stanzas in all official casks by @bevanjkay in #24435 Verify backfilled :all bottle subjects by @hezhizhen in #24447 Harden MCP server schemas and argument handling by @p-linnane in #24453 livecheck: make throttle rate and days mutually exclusive by @cho-m in #24451 Add explicit package source loading APIs by ",
       "source": "Homebrew releases",
       "category": "System"
-    },
-    {
-      "title": "Bringing v1 recipes to conda-build",
-      "url": "https://conda.org/blog/2026-11-09-conda-build-v1",
-      "published": "2026-11-09T00:00:00Z",
-      "preview": "conda-build can now build v1 recipes, bringing a standardized, schema-validated recipe format to a familiar UX.",
-      "source": "Conda Blog",
-      "category": "Multi-language"
     }
   ]
 }
