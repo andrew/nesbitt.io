@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T09:29:11Z",
-  "cutoff": "2026-11-09T09:29:04Z",
+  "generated": "2026-12-09T10:27:02Z",
+  "cutoff": "2026-11-09T10:26:56Z",
   "feed_count": 104,
   "item_count": 297,
   "categories": [
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.6",
+      "published": "2026-12-09T09:29:23Z",
+      "preview": "(aqua) support rename_exe to expose an executable under another…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-daemons-v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.6",
+      "published": "2026-12-09T09:28:36Z",
+      "preview": "Release mise-daemons 2026.12.6",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.6",
+      "published": "2026-12-09T09:28:25Z",
+      "preview": "Release mise-oci 2026.12.6",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.6",
+      "published": "2026-12-09T09:28:13Z",
+      "preview": "Release mise-system 2026.12.6",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.6",
+      "published": "2026-12-09T09:28:00Z",
+      "preview": "Release vfox 2026.12.6",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.6",
+      "published": "2026-12-09T09:27:50Z",
+      "preview": "Release mise-system-packages 2026.12.6",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.6",
+      "published": "2026-12-09T09:27:37Z",
+      "preview": "Release mise-ui 2026.12.6",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.6",
+      "published": "2026-12-09T09:27:26Z",
+      "preview": "Release mise-util 2026.12.6",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.6",
+      "published": "2026-12-09T09:27:14Z",
+      "preview": "Release mise-sigstore 2026.12.6",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.6",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.6",
+      "published": "2026-12-09T09:27:03Z",
+      "preview": "Release mise-settings 2026.12.6",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "2.8.0",
       "url": "https://github.com/chocolatey/choco/releases/tag/2.8.0",
@@ -423,92 +503,12 @@
       "category": "Elixir"
     },
     {
-      "title": "v2026.12.5: Warn about ignored #USAGE lines in file tasks",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.5",
-      "published": "2026-12-07T11:23:31Z",
-      "preview": "mise now warns when a file task has #USAGE lines that it ignores, and the registry adds tgrep . Fixed File tasks now warn when a #USAGE line is ignored. mise reads only the first block of #USAGE lines. The block ends at the first line that isn't a #USAGE line, a #MISE line or an empty comment ( # ). Before this release, any #USAGE line after that point was dropped without a message, so subcommands or flags could go missing with no explanation. mise now prints a warning once per run that names the first ignored line. The warning appears wherever the spec is read, including mise run , mise tasks",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "image-proxy-0.0.3-dev",
       "url": "https://github.com/dart-lang/pub-dev/releases/tag/image-proxy-0.0.3-dev",
       "published": "2026-12-07T11:11:39Z",
       "preview": "image proxy 0.0.3-dev",
       "source": "pub.dev releases",
       "category": "Registries"
-    },
-    {
-      "title": "mise-daemons-v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.5",
-      "published": "2026-12-07T09:27:58Z",
-      "preview": "Release mise-daemons 2026.12.5",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.5",
-      "published": "2026-12-07T09:27:49Z",
-      "preview": "Release mise-oci 2026.12.5",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.5",
-      "published": "2026-12-07T09:27:40Z",
-      "preview": "Release mise-system 2026.12.5",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.5",
-      "published": "2026-12-07T09:27:30Z",
-      "preview": "Release vfox 2026.12.5",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.5",
-      "published": "2026-12-07T09:27:21Z",
-      "preview": "Release mise-system-packages 2026.12.5",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.5",
-      "published": "2026-12-07T09:27:10Z",
-      "preview": "Release mise-ui 2026.12.5",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.5",
-      "published": "2026-12-07T09:27:01Z",
-      "preview": "Release mise-util 2026.12.5",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.5",
-      "published": "2026-12-07T09:26:50Z",
-      "preview": "Release mise-sigstore 2026.12.5",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.5",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.5",
-      "published": "2026-12-07T09:26:41Z",
-      "preview": "Release mise-settings 2026.12.5",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "Helm v4.3.3",
