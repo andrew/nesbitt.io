@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T14:27:10Z",
-  "cutoff": "2026-11-10T14:27:04Z",
+  "generated": "2026-12-10T15:25:05Z",
+  "cutoff": "2026-11-10T15:24:49Z",
   "feed_count": 104,
-  "item_count": 295,
+  "item_count": 297,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,46 @@
     "System"
   ],
   "items": [
+    {
+      "title": "0.13.14",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.14",
+      "published": "2026-12-10T15:16:26Z",
+      "preview": "Release Notes Released on 2026-12-10. Enhancements Suggest uv init when a project command cannot find pyproject.toml ( astral-sh/uv#23580 ) Suggest the appropriate uv tool install command when an upgrade cannot repair a tool ( astral-sh/uv#23594 ) Preview features Generate and upload PyPI Publish attestations during trusted publishing with the pypi-attestations preview feature ( astral-sh/uv#23422 , astral-sh/uv#23423 , astral-sh/uv#23424 , astral-sh/uv#23425 , astral-sh/uv#23427 , astral-sh/uv#23431 ) Configure when uv publish generates attestations ( astral-sh/uv#23428 ) Preserve machine-rea",
+      "source": "uv releases",
+      "category": "Python"
+    },
+    {
+      "title": "3.10.3",
+      "url": "https://github.com/apache/maven/releases/tag/maven-3.10.3",
+      "published": "2026-12-10T15:09:31Z",
+      "preview": "🚨 Removed [maven-3.10.x] Remove Maven 2 leftovers from maven-compat that nothing uses ( #14237 ) @slachiewicz 🚀 New features and improvements Export org.eclipse.sisu package to plugins ( #14190 ) @slawekjaranowski [maven-3.10.x] Explain an unusable master password and warn about passwords left encrypted ( #14095 ) @slachiewicz 🐛 Bug Fixes [maven-3.10.x] Warn when a mojo sets a non-POM file on a pom project's main artifact ( #14092 ) @slachiewicz fix: resolve the conflict how models are being built ( #14124 ) @cstamas [Backport maven-3.10.x] #13986 : Disable RAT SCM ignore file parsing to avoid",
+      "source": "Maven releases",
+      "category": "Maven"
+    },
+    {
+      "title": "swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
+      "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
+      "published": "2026-12-10T14:50:46Z",
+      "preview": "Tag build swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
+      "source": "Swift Package Manager releases",
+      "category": "Registries"
+    },
+    {
+      "title": "45.28.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.28.0",
+      "published": "2026-12-10T14:32:42Z",
+      "preview": "45.28.0 (2026-12-10) Features datasource/unpkg: add new unpkg datasource ( #45159 ) ( fa48bb9 ) elm: add elm package manager support ( #40798 ) ( 4020acf ) Miscellaneous Chores deps: update dependency tsrs to v7.1.0-beta.tsrs9 (main) ( #48810 ) ( 0517346 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "9.9.4",
+      "url": "https://github.com/gradle/gradle/releases/tag/v9.9.4",
+      "published": "2026-12-10T14:32:00Z",
+      "preview": "The Gradle team is excited to announce Gradle 9.9.4. Here are the highlights of this release: Performance improvements for Kotlin DSL compilation Test filtering for non-method JUnit Platform tests Wrapper settings preserved on upgrade Predefined groups in the Problems API Read the Release Notes We would like to thank the following community members for their contributions to this release of Gradle: Aurimas , devareddy05 , DragonFSKY , fru1tworld , Ivan Khanas , Jeremy Schoemaker , John Burns , Labh R Jethe , Marcin Mycek , monkey , Nelson Osacky , Roberto Perez Alcolea , Róbert Papp , SeungTae",
+      "source": "Gradle releases",
+      "category": "Maven"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
@@ -95,10 +135,10 @@
       "category": "Containers"
     },
     {
-      "title": "v9.9.4",
-      "url": "https://github.com/gradle/gradle/releases/tag/v9.9.4",
-      "published": "2026-12-10T07:53:11Z",
-      "preview": "Prepare 9.9.4 ( #40244 )",
+      "title": "v8.14.9",
+      "url": "https://github.com/gradle/gradle/releases/tag/v8.14.9",
+      "published": "2026-12-10T09:04:56Z",
+      "preview": "Prepare 8.14.9 ( #40245 )",
       "source": "Gradle releases",
       "category": "Maven"
     },
@@ -397,14 +437,6 @@
       "preview": "Release mise-settings 2026.12.6",
       "source": "mise releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "45.24.5",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.24.5",
-      "published": "2026-12-09T08:55:18Z",
-      "preview": "45.24.5 (2026-12-09) Bug Fixes deps: update renovate-base-image to v14.9.5 (main) ( #48757 ) ( e0e1366 ) Build System deps: update dependency @renovatebot/pgp to v2.0.7 (main) ( #48756 ) ( 1bac154 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "v4.1.2",
@@ -717,14 +749,6 @@
       "preview": "1.17.3 (December 2, 2026) NOTES: This patch release contains dependency bumps ( #39564 ) and upgrades the version of Go used to build the Terraform binary to Go 1.26.11 ( #39540 ).",
       "source": "Terraform releases",
       "category": "Infrastructure as Code"
-    },
-    {
-      "title": "maven-3.10.3",
-      "url": "https://github.com/apache/maven/releases/tag/maven-3.10.3",
-      "published": "2026-12-07T14:06:55Z",
-      "preview": "[maven-release-plugin] copy for tag maven-3.10.3",
-      "source": "Maven releases",
-      "category": "Maven"
     },
     {
       "title": "image-proxy-0.0.3",
@@ -1066,7 +1090,7 @@
       "title": "0.13.12",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
       "published": "2026-12-01T22:25:48Z",
-      "preview": "Release Notes Released on 2026-12-01. Python Update the latest managed CPython 3.11 through 3.16 builds to include OpenSSL 3.5.10 ( astral-sh/uv#23494 ) Preview features Warn when version-scoped overrides or exclusions target dynamic local packages, and reject them with reject-dynamic-version-exact enabled ( astral-sh/uv#23380 ) Documentation Quote version specifiers in shell commands so shells pass them to uv instead of treating > as redirection ( astral-sh/uv#23479 ) Install uv 0.13.12 Install prebuilt binaries via shell script curl --proto '=https' --tlsv1.2 -LsSf https://releases.astral.sh",
+      "preview": "Release Notes Released on 2026-12-01. Python Update the latest managed CPython 3.11 through 3.16 builds to include OpenSSL 3.5.10 ( astral-sh/uv#23494 ) Preview features Warn when version-scoped overrides or exclusions target dynamic local packages, and reject them with reject-dynamic-version-exact enabled ( astral-sh/uv#23380 ) Documentation Quote version specifiers in shell commands so shells pass them to uv instead of treating > as redirection ( astral-sh/uv#23479 ) Install uv 0.13.12 Install prebuilt binaries via shell script curl --proto ' =https ' --tlsv1.2 -LsSf https://releases.astral.",
       "source": "uv releases",
       "category": "Python"
     },
@@ -1157,14 +1181,6 @@
       "preview": "SECURITY ADVISORIES: Upgrade Go toolchain to 1.26.11 to address GO-2026-6859, an HTTP/1 server crash due to a MaxBytesReader header race. ( #4831 ) ssh connection for provisioners now uses bastion_host_key correctly instead of using the host_key as it did before. ( #4886 ) ❗ This change can be considered also a breaking change for those that use host_key and bastion configurations. Before this change host_key was used instead of bastion_host_key . If you are in a situation like that, you need to add the bastion_host_key configuration pointing to the same value as host_key . BUG FIXES: Download",
       "source": "OpenTofu releases",
       "category": "Infrastructure as Code"
-    },
-    {
-      "title": "swift-DEVELOPMENT-SNAPSHOT-2026-11-29-a",
-      "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-DEVELOPMENT-SNAPSHOT-2026-11-29-a",
-      "published": "2026-11-30T14:00:48Z",
-      "preview": "Tag build swift-DEVELOPMENT-SNAPSHOT-2026-11-29-a",
-      "source": "Swift Package Manager releases",
-      "category": "Registries"
     },
     {
       "title": "v2.29.8",
