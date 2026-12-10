@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:25:04Z",
-  "cutoff": "2026-11-10T21:24:59Z",
+  "generated": "2026-12-10T22:25:23Z",
+  "cutoff": "2026-11-10T22:25:17Z",
   "feed_count": 104,
   "item_count": 293,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v29.10.2",
+      "url": "https://github.com/moby/moby/releases/tag/docker-v29.10.2",
+      "published": "2026-12-10T21:46:02Z",
+      "preview": "29.10.2 For a full list of pull requests and changes in this release, refer to the relevant GitHub milestones: docker/cli, 29.10.2 milestone moby/moby, 29.10.2 milestone Security Enable hybrid post-quantum TLS key exchange by default for connections made by the Docker CLI. docker/cli#7581 Update moby/sys/symlink to v0.3.1 to fix Windows junction handling in scoped path resolution ( GHSA-336h-j2jj-g2qg , CVE-2026-115540). moby/moby#54427 , docker/cli#7602 Update Go runtime to 1.27.5 . moby/moby#54394 , docker/cli#7583 Update golang.org/x/crypto v0.59.0 dependency, which includes fixes for CVE-2",
+      "source": "Docker Engine releases",
+      "category": "Containers"
+    },
     {
       "title": "45.28.3",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.28.3",
@@ -221,6 +229,14 @@
       "preview": "45.26.0 (2026-12-10) Features presets/monorepo: add drizzle-orm monorepo ( #48791 ) ( e435b7c ) presets/monorepo: add varlock monorepo ( #48792 ) ( 27dc44d ) presets/replacements: @frsource/cypress-plugin-visual-regression-diff to @pixsame/cypress-plugin-visual-regression-diff ( #48789 ) ( c9e2f01 ) Bug Fixes platform/github: support SHA-256 repositories in platform-native commits ( #48780 ) ( 5021b49 ) Code Refactoring move commit SHA predicates to schema-utils ( #48794 ) ( 4480153 ) Build System deps: update dependency editorconfig to v4.0.3 (main) ( #48800 ) ( 381d12a ) deps: update depende",
       "source": "Renovate releases",
       "category": "Infrastructure"
+    },
+    {
+      "title": "v9.10.0-M1",
+      "url": "https://github.com/gradle/gradle/releases/tag/v9.10.0-M1",
+      "published": "2026-12-10T11:43:59Z",
+      "preview": "Make dependency report tests Isolated Projects compatible ( #40192 )",
+      "source": "Gradle releases",
+      "category": "Maven"
     },
     {
       "title": "Packagist.org now imports security advisories directly from GitHub repositories",
@@ -2349,22 +2365,6 @@
       "preview": "The Rust Project participated in Google Summer of Code (GSoC) for the third time this year. This time we had 13 projects, and our dear contributors have been working very hard on them for several months. As usual, the projects had various durations, so while some of them have ended in August, the last one has only finished in November, so we have been waiting until we have all the results before publishing this blog post. We are very happy to announce that all 13 projects were successful and passed their final evaluation! We consider it to be a testament to the diligence of our contributors, a",
       "source": "Rust Blog",
       "category": "Rust"
-    },
-    {
-      "title": "v1.2.1",
-      "url": "https://github.com/PowerShell/PSResourceGet/releases/tag/v1.2.1",
-      "published": "2026-11-10T22:20:38Z",
-      "preview": "Release of Microsoft.PowerShell.PSResourceGet v1.2.1",
-      "source": "PSResourceGet releases",
-      "category": ".NET"
-    },
-    {
-      "title": "v1.7.0",
-      "url": "https://github.com/vltpkg/vltpkg/releases/tag/v1.7.0",
-      "published": "2026-11-10T22:10:29Z",
-      "preview": "What's Changed graph: apply modifiers to peer dependency edges by @ruyadorno in #2093 chore: upgrade to eslint 10 by @ruyadorno in #2094 graph: apply every modifier that shares a path by @ruyadorno in #2097 graph: mark overridden edges when loading the hidden lockfile by @ruyadorno in #2095 chore: use dependency policies github action by @darcyclarke in #1637 cli-sdk: add vlt skills init to scaffold agent skills by @ruyadorno in #2049 docs: mention vlt skills init in the vlt-cli skill by @ruyadorno in #2100 cli-sdk: add vlt deploy by @evert in #2085 cli-sdk: skip private and already-published ",
-      "source": "vlt CLI releases",
-      "category": "JavaScript"
     }
   ]
 }
