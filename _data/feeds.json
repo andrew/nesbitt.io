@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T18:30:11Z",
-  "cutoff": "2026-11-10T18:30:03Z",
+  "generated": "2026-12-10T19:24:55Z",
+  "cutoff": "2026-11-10T19:24:49Z",
   "feed_count": 104,
   "item_count": 294,
   "categories": [
@@ -22,6 +22,38 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v10.34.10",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v10.34.10",
+      "published": "2026-12-10T19:06:15Z",
+      "preview": "=v10.34.10",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "v11.29.1",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v11.29.1",
+      "published": "2026-12-10T19:01:42Z",
+      "preview": "=v11.29.1",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "45.28.2",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.28.2",
+      "published": "2026-12-10T18:47:03Z",
+      "preview": "45.28.2 (2026-12-10) Build System deps: update dependency cronstrue to v3.55.0 (main) ( #48831 ) ( abeaf58 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "Issue artifacts are now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+      "published": "2026-12-10T18:37:50Z",
+      "preview": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "45.28.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.28.1",
@@ -327,14 +359,6 @@
       "category": "Multi-language"
     },
     {
-      "title": "45.24.7",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.24.7",
-      "published": "2026-12-09T12:42:39Z",
-      "preview": "45.24.7 (2026-12-09) Miscellaneous Chores deps: update github/codeql-action action to v4.39.6 (main) ( #48765 ) ( bdd1fc7 ) Build System deps: update dependency node to v26.15.0 (main) ( #48770 ) ( bf20ca3 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
       "title": "v2026.12.6: MSI unpacking, aqua rename_exe, skill patches, MISE_TILDE_HOME, and smarter task freshness",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.6",
       "published": "2026-12-09T11:49:48Z",
@@ -627,14 +651,6 @@
       "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
       "published": "2026-12-08T21:48:06Z",
       "preview": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "New Lightfield detector, fewer Google false positives",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
-      "published": "2026-12-08T19:32:08Z",
-      "preview": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -1383,14 +1399,6 @@
       "category": "Rust"
     },
     {
-      "title": "pnpm 12.24",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.24.0",
-      "published": "2026-11-26T14:31:19Z",
-      "preview": "This release adds pnpm audit deprecations and pnpm audit engines , moves install warnings into a checks footer above Done in , and lets global installs link approved agent skills. It carries a security fix: pnpm now reads every package tarball the way npm does, or refuses it. pnpm approve <pkg> also no longer grants every permission to a package that has no pending request. Minor Changes Added pnpm audit deprecations , which lists the installed packages that their registry marks as deprecated, with the projects or packages that bring each one in. It exits with code 1 if any package is deprecat",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
       "title": "pnpm 12.24.0",
       "url": "https://pnpm.io/blog/releases/12.24.0",
       "published": "2026-11-26T00:00:00Z",
@@ -1613,14 +1621,6 @@
       "preview": "RubyGems 4.1 introduces content-addressable gems : precompiled gems built for a single Ruby ABI, which makes them smaller and lets maintainers support new Rubies without a new release. Where we are today A gem with a native extension that ships precompiled, such as nokogiri-1.18.9-x86_64-linux.gem , skips compilation entirely, which speeds up bundle install . But precompiled gems are larger than they need to be. A compiled extension only loads on the Ruby ABI it was built against, meaning the major and minor version of Ruby, such as 3.4 . Since a .gem file is identified only by its name, versi",
       "source": "RubyGems Blog",
       "category": "Ruby"
-    },
-    {
-      "title": "pnpm 12.23",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.23.0",
-      "published": "2026-11-22T13:22:32Z",
-      "preview": "This release adds pnpm edit , pnpm catalog migrate , and pnpm link --hard , and moves deprecation warnings into the install summary. Platform variants are removed, so packages that publish them need to move to optionalDependencies . It also carries security fixes: pnpm no longer reads otp from config files, and it sends registry credentials only over HTTPS. Minor Changes Packing and publishing Removed platform variants. A package version has one archive again. pnpm no longer reads publishConfig.variants or the variant field of package.json . pnpm pack --variant and the --upload-variant , --var",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "3.10.2",
