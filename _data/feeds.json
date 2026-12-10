@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T10:26:37Z",
-  "cutoff": "2026-11-10T10:26:32Z",
+  "generated": "2026-12-10T11:26:17Z",
+  "cutoff": "2026-11-10T11:26:10Z",
   "feed_count": 104,
-  "item_count": 293,
+  "item_count": 295,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,10 +23,26 @@
   ],
   "items": [
     {
+      "title": "Packagist.org now imports security advisories directly from GitHub repositories",
+      "url": "https://blog.packagist.com/packagist-org-now-imports-security-advisories-directly-from-github-repositories/",
+      "published": "2026-12-10T11:21:11Z",
+      "preview": "Starting today, Packagist.org imports security advisories directly from the GitHub repositories of the packages it hosts. As soon as a maintainer publishes a repository security advisory on GitHub, it appears on Packagist.org, in the security advisories API, and in composer audit. Until now, these advisories only reached Packagist.",
+      "source": "Packagist Blog",
+      "category": "PHP"
+    },
+    {
+      "title": "client/v0.6.4",
+      "url": "https://github.com/moby/moby/releases/tag/client%2Fv0.6.4",
+      "published": "2026-12-10T10:59:10Z",
+      "preview": "0.6.4 Changelog Fix error reporting for failed HTTP connection upgrades, preserving the daemon's error message and error classification. #54325 Fix spurious connection errors when canceling streaming API requests with Go 1.27.2 and later. #54320 Deprecate unused utility functions in the pkg/progress package. #54199 Update the minimum Go version to Go 1.25. #54198 Update the API module dependency to v1.57.1 . Various test improvements and internal cleanups. #54198",
+      "source": "Docker Engine releases",
+      "category": "Containers"
+    },
+    {
       "title": "api/v1.57.1",
       "url": "https://github.com/moby/moby/releases/tag/api%2Fv1.57.1",
-      "published": "2026-12-10T10:18:32Z",
-      "preview": "Document that available logging drivers may differ between daemons. Add missing rollback states to Service.UpdateStatus and update the documentation for historical API versions. Document the PreviousSpec field of Service. Fix ContainerTopResponse examples in the API documentation.",
+      "published": "2026-12-10T10:36:01Z",
+      "preview": "1.57.1 Changelog Document that available logging drivers may differ between daemons. #54285 , #54397 Add missing rollback states to Service.UpdateStatus and update the documentation for historical API versions. #54380 , #54381 Document the PreviousSpec field of Service . #54324 Fix ContainerTopResponse examples in the API documentation. #54340",
       "source": "Docker Engine releases",
       "category": "Containers"
     },
