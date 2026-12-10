@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T13:27:12Z",
-  "cutoff": "2026-11-10T13:27:07Z",
+  "generated": "2026-12-10T14:27:10Z",
+  "cutoff": "2026-11-10T14:27:04Z",
   "feed_count": 104,
-  "item_count": 294,
+  "item_count": 295,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-10T13:47:03Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
     {
       "title": "45.27.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.27.0",
@@ -85,6 +93,14 @@
       "preview": "1.57.1 Changelog Document that available logging drivers may differ between daemons. #54285 , #54397 Add missing rollback states to Service.UpdateStatus and update the documentation for historical API versions. #54380 , #54381 Document the PreviousSpec field of Service . #54324 Fix ContainerTopResponse examples in the API documentation. #54340",
       "source": "Docker Engine releases",
       "category": "Containers"
+    },
+    {
+      "title": "v9.9.4",
+      "url": "https://github.com/gradle/gradle/releases/tag/v9.9.4",
+      "published": "2026-12-10T07:53:11Z",
+      "preview": "Prepare 9.9.4 ( #40244 )",
+      "source": "Gradle releases",
+      "category": "Maven"
     },
     {
       "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
@@ -197,14 +213,6 @@
       "preview": "45.25.0 (2026-12-09) Features manager/npm: prune stale minimumReleaseAgeExclude entries by default ( #48761 ) ( b3e1c48 ), closes pnpm/pnpm#18816",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-09T13:37:14Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "2.8.0",
@@ -1058,7 +1066,7 @@
       "title": "0.13.12",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
       "published": "2026-12-01T22:25:48Z",
-      "preview": "Release Notes Released on 2026-12-01. Python Update the latest managed CPython 3.11 through 3.16 builds to include OpenSSL 3.5.10 ( astral-sh/uv#23494 ) Preview features Warn when version-scoped overrides or exclusions target dynamic local packages, and reject them with reject-dynamic-version-exact enabled ( astral-sh/uv#23380 ) Documentation Quote version specifiers in shell commands so shells pass them to uv instead of treating > as redirection ( astral-sh/uv#23479 ) Install uv 0.13.12 Install prebuilt binaries via shell script curl --proto ' =https ' --tlsv1.2 -LsSf https://releases.astral.",
+      "preview": "Release Notes Released on 2026-12-01. Python Update the latest managed CPython 3.11 through 3.16 builds to include OpenSSL 3.5.10 ( astral-sh/uv#23494 ) Preview features Warn when version-scoped overrides or exclusions target dynamic local packages, and reject them with reject-dynamic-version-exact enabled ( astral-sh/uv#23380 ) Documentation Quote version specifiers in shell commands so shells pass them to uv instead of treating > as redirection ( astral-sh/uv#23479 ) Install uv 0.13.12 Install prebuilt binaries via shell script curl --proto '=https' --tlsv1.2 -LsSf https://releases.astral.sh",
       "source": "uv releases",
       "category": "Python"
     },
