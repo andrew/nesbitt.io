@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T00:49:41Z",
-  "cutoff": "2026-11-10T00:49:35Z",
+  "generated": "2026-12-10T01:30:45Z",
+  "cutoff": "2026-11-10T01:30:39Z",
   "feed_count": 104,
-  "item_count": 294,
+  "item_count": 295,
   "categories": [
     ".NET",
     "C/C++",
@@ -429,6 +429,14 @@
       "preview": "RubyGems and Bundler 4.1.2 include enhancements and bug fixes. To update to the latest RubyGems you can run: gem update --system [--pre] To update to the latest Bundler you can run: gem install bundler [--pre] bundle update --bundler=4.1.2 Release Notes RubyGems Performance: Skip dependency resolution for verified dependency-free Bundler startup. Pull request #10183 by Andrew Nesbitt and Hiroshi SHIBATA Reuse compact index metadata when installing multiple gems. Pull request #10180 by Andrew Nesbitt Enhancements: Verify cached gems against the compact index checksum. Pull request #10197 by Hir",
       "source": "RubyGems Blog",
       "category": "Ruby"
+    },
+    {
+      "title": "pnpm 12.29.0",
+      "url": "https://pnpm.io/blog/releases/12.29.0",
+      "published": "2026-12-09T00:00:00Z",
+      "preview": "This release lets pnpm install --filter install only selected dependencies, builds the executables of crate: development dependencies, and adds rustup as a tool dependency. Crates that pnpm builds now honor minimumReleaseAge.",
+      "source": "pnpm Blog",
+      "category": "JavaScript"
     },
     {
       "title": "v1.10.0",
