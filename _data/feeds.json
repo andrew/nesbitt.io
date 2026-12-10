@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T20:24:47Z",
-  "cutoff": "2026-11-10T20:24:41Z",
+  "generated": "2026-12-10T21:25:04Z",
+  "cutoff": "2026-11-10T21:24:59Z",
   "feed_count": 104,
   "item_count": 293,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.28.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.28.3",
+      "published": "2026-12-10T20:49:54Z",
+      "preview": "45.28.3 (2026-12-10) Miscellaneous Chores deps: update dependency knip to v6.51.0 (main) ( #48833 ) ( d06ed67 ) Build System deps: update dependency cronstrue to v3.56.0 (main) ( #48832 ) ( 1bb81f2 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "1.20.0",
       "url": "https://github.com/pypa/pipx/releases/tag/1.20.0",
@@ -349,14 +357,6 @@
       "preview": "Security: Fixed Perforce sources containing files below a symlink being able to write outside of the package directory, such sources are now refused ( #13367 ) Security: Fixed bin files of symlinked (path repository) packages being made executable, archives unpacking to a symlinked directory being accepted, and packages from remote composer repositories using local paths being lockable ( #13346 ) Security: Fixed git, hg, svn, fossil and perforce source references and branch names starting with a dash being passed to VCS commands, where they could be parsed as options ( #13318 ) Security: Fixed",
       "source": "Composer releases",
       "category": "PHP"
-    },
-    {
-      "title": "45.25.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.25.0",
-      "published": "2026-12-09T15:07:04Z",
-      "preview": "45.25.0 (2026-12-09) Features manager/npm: prune stale minimumReleaseAgeExclude entries by default ( #48761 ) ( b3e1c48 ), closes pnpm/pnpm#18816",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "2.8.0",
