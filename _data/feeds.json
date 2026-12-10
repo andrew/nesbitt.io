@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T15:25:05Z",
-  "cutoff": "2026-11-10T15:24:49Z",
+  "generated": "2026-12-10T16:26:13Z",
+  "cutoff": "2026-11-10T16:26:06Z",
   "feed_count": 104,
-  "item_count": 297,
+  "item_count": 296,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "8.14.9",
+      "url": "https://github.com/gradle/gradle/releases/tag/v8.14.9",
+      "published": "2026-12-10T15:55:56Z",
+      "preview": "The Gradle team is excited to announce Gradle 8.14.9. Here are the highlights of this release: Java 24 support GraalVM Native Image toolchain selection Enhancements to test reporting Build Authoring improvements Read the Release Notes We would like to thank the following community members for their contributions to this release of Gradle: Aurimas , Ben Bader , Björn Kautler , chandre92 , Daniel Hammer , Danish Nawab , Florian Dreier , Ivy Chen , Jendrik Johannes , jimmy1995-gu , Madalin Valceleanu , Na Minhyeok . Upgrade instructions Switch your build to use Gradle 8.14.9 by updating your wrap",
+      "source": "Gradle releases",
+      "category": "Maven"
+    },
     {
       "title": "0.13.14",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.14",
@@ -133,14 +141,6 @@
       "preview": "1.57.1 Changelog Document that available logging drivers may differ between daemons. #54285 , #54397 Add missing rollback states to Service.UpdateStatus and update the documentation for historical API versions. #54380 , #54381 Document the PreviousSpec field of Service . #54324 Fix ContainerTopResponse examples in the API documentation. #54340",
       "source": "Docker Engine releases",
       "category": "Containers"
-    },
-    {
-      "title": "v8.14.9",
-      "url": "https://github.com/gradle/gradle/releases/tag/v8.14.9",
-      "published": "2026-12-10T09:04:56Z",
-      "preview": "Prepare 8.14.9 ( #40245 )",
-      "source": "Gradle releases",
-      "category": "Maven"
     },
     {
       "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
@@ -2389,14 +2389,6 @@
       "preview": "Change-Id: I3107dafa25ba509879475843bd2ce7286dc16ab9 Reviewed-on: https://go-review.googlesource.com/c/go/+/861708 Auto-Submit: Gopher Robot gobot@golang.org Reviewed-by: Cherry Mui cherryyz@google.com Reviewed-by: Dmitri Shuralyov dmitshur@google.com TryBot-Bypass: Gopher Robot gobot@golang.org",
       "source": "Go releases",
       "category": "Go"
-    },
-    {
-      "title": "Announcing .NET 11",
-      "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
-      "published": "2026-11-10T16:11:00Z",
-      "preview": ".NET 11 is here with C# 15, faster developer tools, runtime and library improvements, and new capabilities for web, mobile, desktop, and AI apps. The post Announcing .NET 11 appeared first on .NET Blog .",
-      "source": "NuGet Blog",
-      "category": ".NET"
     }
   ]
 }
