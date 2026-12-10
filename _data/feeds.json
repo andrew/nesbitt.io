@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T07:29:05Z",
-  "cutoff": "2026-11-10T07:29:00Z",
+  "generated": "2026-12-10T09:28:33Z",
+  "cutoff": "2026-11-10T09:28:25Z",
   "feed_count": 104,
-  "item_count": 296,
+  "item_count": 293,
   "categories": [
     ".NET",
     "C/C++",
@@ -2365,30 +2365,6 @@
       "preview": "What's Changed Exciting New Features 🎉 Update artifact_accessory to add source column to identify accessory by @stonezdj in #23144 feat: replace redis with valkey as cache backend by @chlins in #23157 Full Multi-Architecture Enablement for Harbor (amd64 + arm64) by @ranimandepudi in #22311 Add ListReferrers API to registry client and update parseScopes by @stonezdj in #23170 Proxy the referrer API to upstream registry with paging and local merge by @stonezdj in #23237 feat(ui): support advanced proxy cache configurations in UI by @stonezdj in #23536 feat(backend): implement proxy cache reposit",
       "source": "Harbor releases",
       "category": "Containers"
-    },
-    {
-      "title": "2.11.2",
-      "url": "https://github.com/composer/composer/releases/tag/2.11.2",
-      "published": "2026-11-10T09:24:59Z",
-      "preview": "Security: Fixed arbitrary command execution via the prevent_url_access_callable transport option being loaded from composer.lock / vendor/composer/installed.json ( GHSA-jhfp-4ppm-crmm ) Security: Fixed malicious zip archives being able to write files outside of the package directory via symlinked entries when extraction falls back from unzip to ZipArchive ( GHSA-w6hj-6587-3jh5 ) Security: Fixed inline repository HTTP credentials being sent to dist mirrors on other hosts supplied by a crafted composer.lock / vendor/composer/installed.json ( GHSA-x82q-x274-r6pq ) Security: Updated the bundled sy",
-      "source": "Composer releases",
-      "category": "PHP"
-    },
-    {
-      "title": "2.2.32",
-      "url": "https://github.com/composer/composer/releases/tag/2.2.32",
-      "published": "2026-11-10T09:24:37Z",
-      "preview": "Security: Fixed malicious zip archives being able to write files outside of the package directory via symlinked entries when extraction falls back from unzip to ZipArchive ( GHSA-w6hj-6587-3jh5 ) Security: Fixed inline repository HTTP credentials being sent to dist mirrors on other hosts supplied by a crafted composer.lock / vendor/composer/installed.json ( GHSA-x82q-x274-r6pq ) Security: Fixed Authorization and Cookie headers set in request options, e.g. via a repository's http.header option, being resent when following a redirect to another origin ( #13254 ) Security: Fixed non-auth config s",
-      "source": "Composer releases",
-      "category": "PHP"
-    },
-    {
-      "title": "2.35.6",
-      "url": "https://github.com/NixOS/nix/releases/tag/2.35.6",
-      "published": "2026-11-10T08:57:22Z",
-      "preview": "Tagging release 2.35.6",
-      "source": "Nix releases",
-      "category": "System"
     }
   ]
 }
