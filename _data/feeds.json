@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T17:26:11Z",
-  "cutoff": "2026-11-10T17:26:05Z",
+  "generated": "2026-12-10T18:30:11Z",
+  "cutoff": "2026-11-10T18:30:03Z",
   "feed_count": 104,
-  "item_count": 293,
+  "item_count": 294,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,46 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.28.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.28.1",
+      "published": "2026-12-10T17:58:40Z",
+      "preview": "45.28.1 (2026-12-10) Miscellaneous Chores deps: update dependency astral-sh/uv to v0.13.14 (main) ( #48824 ) ( 83ace93 ) deps: update dependency tar to v8.1.1 (main) ( #48828 ) ( c8d0ce2 ) deps: update dependency uv to v0.13.14 (main) ( #48825 ) ( d6a1d5b ) Build System deps: update opentelemetry-js-contrib monorepo (main) ( #48829 ) ( 68fffd0 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "8.3.0.11",
+      "url": "https://github.com/NuGet/NuGet.Client/releases/tag/8.3.0.11",
+      "published": "2026-12-10T17:58:00Z",
+      "preview": "Tag 8.3.0.11",
+      "source": "NuGet Client releases",
+      "category": ".NET"
+    },
+    {
+      "title": "View and remove organization access to your npm packages",
+      "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+      "published": "2026-12-10T17:57:14Z",
+      "preview": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante… The post View and remove organization access to your npm packages appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "published": "2026-12-10T17:56:49Z",
+      "preview": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Image generation in GitHub Copilot is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "published": "2026-12-10T17:42:01Z",
+      "preview": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
@@ -141,6 +181,14 @@
       "preview": "1.57.1 Changelog Document that available logging drivers may differ between daemons. #54285 , #54397 Add missing rollback states to Service.UpdateStatus and update the documentation for historical API versions. #54380 , #54381 Document the PreviousSpec field of Service . #54324 Fix ContainerTopResponse examples in the API documentation. #54340",
       "source": "Docker Engine releases",
       "category": "Containers"
+    },
+    {
+      "title": "Introducing Projects",
+      "url": "https://vlt.io/blog/projects",
+      "published": "2026-12-10T10:00:00Z",
+      "preview": "Link a GitHub repository to your vlt.io account and see how its dependencies change with every push: a history of its lockfile, a diff between any two commits, the full graph at any revision, and trusted publishing for every package in it.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
     },
     {
       "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
@@ -293,14 +341,6 @@
       "preview": "mise can now install tools from Windows Installer ( .msi ) packages, rename aqua executables, patch skills fetched from GitHub, and change the directory ~ stands for. Task freshness checks now handle dependencies across separate mise run invocations, uv workspaces, and unchanged dependency outputs. This release also fixes several lockfile, prune, install, and Windows problems. Highlights New install options: .msi unpacking for http/github/aqua tools, rename_exe for aqua tools, trusted_root for packslip releases signed through a private Sigstore instance, and four new registry shorthands. Task ",
       "source": "mise releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "45.24.6",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.24.6",
-      "published": "2026-12-09T10:43:18Z",
-      "preview": "45.24.6 (2026-12-09) Build System deps: update node.js to v26.15.0 (main) ( #48760 ) ( a9eb95d )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "20261209t104000-all",
@@ -703,14 +743,6 @@
       "category": "PHP"
     },
     {
-      "title": "GitHub Copilot in Visual Studio — November update",
-      "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
-      "published": "2026-12-07T23:47:58Z",
-      "preview": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
       "title": "pnpm 12.28",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
       "published": "2026-12-07T21:14:40Z",
@@ -839,22 +871,6 @@
       "category": "Registries"
     },
     {
-      "title": "Billing contact email verification is now available",
-      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
-      "published": "2026-12-04T23:13:59Z",
-      "preview": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
-      "published": "2026-12-04T22:59:55Z",
-      "preview": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
       "title": "0.13.13",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
       "published": "2026-12-04T15:28:05Z",
@@ -909,14 +925,6 @@
       "preview": "About jj is a Git-compatible version control system that is both simple and powerful. See the installation instructions to get started. Release highlights jj bookmark set and jj bookmark move now always move bookmarks backwards or sideways. The --allow-backwards flag for jj bookmark set and jj bookmark move is now a no-op. The graph lines in jj log , jj evolog , jj op log , jj op show , and jj op diff can now be colored. Each line uses one of the labels graph line0 to graph line11 , and keeps its label when it moves to another column. The labels have no color by default. Set them in the [color",
       "source": "jj releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "8.3.0.4",
-      "url": "https://github.com/NuGet/NuGet.Client/releases/tag/8.3.0.4",
-      "published": "2026-12-03T19:10:36Z",
-      "preview": "Tag 8.3.0.4",
-      "source": "NuGet Client releases",
-      "category": ".NET"
     },
     {
       "title": "pixi-build-cmake-v0.4.9",
