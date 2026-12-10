@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T01:30:45Z",
-  "cutoff": "2026-11-10T01:30:39Z",
+  "generated": "2026-12-10T02:33:54Z",
+  "cutoff": "2026-11-10T02:33:49Z",
   "feed_count": 104,
   "item_count": 295,
   "categories": [
@@ -23,18 +23,18 @@
   ],
   "items": [
     {
-      "title": "pnpm 12.29",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
-      "published": "2026-12-10T00:48:31Z",
-      "preview": "This release lets pnpm install --filter install only selected dependencies, builds the executables of crate: development dependencies, and adds rustup as a tool dependency. Crates that pnpm builds now honor minimumReleaseAge . Minor Changes pnpm install --filter accepts a selector that names direct dependencies, such as --filter \".>eslint\" or --filter \"app>:prod\" . pnpm then installs only those dependencies of the selected projects, from the lockfile. A CI job can install the tools it needs without installing every dependency. A crate:<name>@<requirement> entry of devDependencies now builds th",
+      "title": "pnpr 0.1.0-alpha.23",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.23",
+      "published": "2026-12-10T01:35:06Z",
+      "preview": "pnpr 0.1.0-alpha.23 adds a Maven repository and applies minimumReleaseAge to npm upstream registries. Browser sessions now last 30 days for reads, and the container image serves the web UI. It carries a security fix for a stack overflow that crafted JSON could trigger. Minor Changes The ghcr.io/pnpm/pnpr container image now includes the web UI and serves it at /-/ui/ without a ui.dir setting. The new --ui-dir flag and PNPR_UI_DIR environment variable override ui.dir . The image sets PNPR_UI_DIR , so a container that served a mounted UI through ui.dir must set PNPR_UI_DIR to that directory inst",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
     {
-      "title": "pnpr@0.1.0-alpha.23",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.23",
-      "published": "2026-12-09T22:37:31Z",
-      "preview": "=pnpr@0.1.0-alpha.23",
+      "title": "pnpm 12.29",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
+      "published": "2026-12-10T00:48:31Z",
+      "preview": "This release lets pnpm install --filter install only selected dependencies, builds the executables of crate: development dependencies, and adds rustup as a tool dependency. Crates that pnpm builds now honor minimumReleaseAge . Minor Changes pnpm install --filter accepts a selector that names direct dependencies, such as --filter \".>eslint\" or --filter \"app>:prod\" . pnpm then installs only those dependencies of the selected projects, from the lockfile. A CI job can install the tools it needs without installing every dependency. A crate:<name>@<requirement> entry of devDependencies now builds th",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
