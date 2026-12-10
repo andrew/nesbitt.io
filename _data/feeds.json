@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T19:24:55Z",
-  "cutoff": "2026-11-10T19:24:49Z",
+  "generated": "2026-12-10T20:24:47Z",
+  "cutoff": "2026-11-10T20:24:41Z",
   "feed_count": 104,
-  "item_count": 294,
+  "item_count": 293,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,18 +23,42 @@
   ],
   "items": [
     {
-      "title": "v10.34.10",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v10.34.10",
-      "published": "2026-12-10T19:06:15Z",
-      "preview": "=v10.34.10",
+      "title": "1.20.0",
+      "url": "https://github.com/pypa/pipx/releases/tag/1.20.0",
+      "published": "2026-12-10T20:18:53Z",
+      "preview": "Features When pipx ensurepath --global cannot read or write the system PATH configuration file, the error now names the file and the reason, and tells you to add the bin directory to PATH yourself, or to run pipx with sudo when access was refused ( #2726 ) by @Doooo4love and @gaborbernat . Bug fixes Suggest a private job directory when GitHub Actions or Azure Pipelines sets PIPX_HOME=/opt/pipx and pipx rejects the runner's permissions ( #2739 ) by @gaborbernat . ( #2714 ) When pipx rejects a directory's write permissions, the error explains why the check applies inside a private parent directo",
+      "source": "pipx releases",
+      "category": "Python"
+    },
+    {
+      "title": "pnpm 11.29.1",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v11.29.1",
+      "published": "2026-12-10T19:47:08Z",
+      "preview": "This release carries security fixes. It updates vulnerable dependencies, makes pnpm read package tarballs the way npm does, and removes terminal control characters from pnpm list --long output. It also stops installs from changing the directory that a node_modules symlink or junction points to. Patch Changes Updated cross-spawn , tar , glob , and minimatch in pnpm to patched releases. pnpm now reads a directory entry in a package tarball as having no content, as npm does. A tarball whose directory entry declared a nonzero size could install different files with pnpm than with npm. A regular fi",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
     {
-      "title": "v11.29.1",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v11.29.1",
-      "published": "2026-12-10T19:01:42Z",
-      "preview": "=v11.29.1",
+      "title": "Issue statuses and repository boards preview improvements",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+      "published": "2026-12-10T19:43:04Z",
+      "preview": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback. The post Issue statuses and repository boards preview improvements appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "published": "2026-12-10T19:34:24Z",
+      "preview": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "pnpm 10.34.10",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v10.34.10",
+      "published": "2026-12-10T19:28:33Z",
+      "preview": "This release fixes a Windows command injection through cross-spawn and strips terminal control characters from package metadata output. A lockfile that relies on very large YAML merges must be regenerated. Patch Changes ae1139e : pnpm now limits YAML merge work when reading lockfiles and uses a parser with a fix for ordered maps. A lockfile with more than 100 sources in one merge, or more than 10,000 combined merge sources and merged keys per document, must be regenerated #18246 . d5933c6 : pnpm no longer expands environment variables in the userAgent setting of pnpm-workspace.yaml . A userAge",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
@@ -635,22 +659,6 @@
       "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
       "published": "2026-12-08T21:56:45Z",
       "preview": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Manage custom pattern dry runs via REST API",
-      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
-      "published": "2026-12-08T21:56:25Z",
-      "preview": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
-      "published": "2026-12-08T21:48:06Z",
-      "preview": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -2357,22 +2365,6 @@
       "preview": "What's Changed graph: apply modifiers to peer dependency edges by @ruyadorno in #2093 chore: upgrade to eslint 10 by @ruyadorno in #2094 graph: apply every modifier that shares a path by @ruyadorno in #2097 graph: mark overridden edges when loading the hidden lockfile by @ruyadorno in #2095 chore: use dependency policies github action by @darcyclarke in #1637 cli-sdk: add vlt skills init to scaffold agent skills by @ruyadorno in #2049 docs: mention vlt skills init in the vlt-cli skill by @ruyadorno in #2100 cli-sdk: add vlt deploy by @evert in #2085 cli-sdk: skip private and already-published ",
       "source": "vlt CLI releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "v6.2.0",
-      "url": "https://github.com/podman-container-tools/podman/releases/tag/v6.2.0",
-      "published": "2026-11-10T20:01:54Z",
-      "preview": "Security Addresses CVE-2026-121885 , untrusted image labels could be used to trick podman auto-update into restarting incorrect systemd units GHSA-55rm-rwr7-q2wr . Addresses CVE-2026-111361, malicious containers images could be able to bypass Digest and Signature validation GHSA-pggw-qqjf-6cxw . Addresses CVE-2026-123876 , default seccomp profile socket deny rule could be bypass by a malicious container. Features The podman push command now supports a new option, --platform , which selects and pushes a single platform-specific manifest instead of the entire list. The podman kube play command n",
-      "source": "Podman releases",
-      "category": "Containers"
-    },
-    {
-      "title": "v5.8.10",
-      "url": "https://github.com/podman-container-tools/podman/releases/tag/v5.8.10",
-      "published": "2026-11-10T19:52:42Z",
-      "preview": "Security Addresses CVE-2026-121885 , untrusted image labels could be used to trick podman auto-update into restarting incorrect systemd units GHSA-55rm-rwr7-q2wr . Addresses CVE-2026-111361, malicious containers images could be able to bypass Digest and Signature validation GHSA-pggw-qqjf-6cxw . Addresses CVE-2026-123876 , default seccomp profile socket deny rule could be bypass by a malicious container.",
-      "source": "Podman releases",
-      "category": "Containers"
     }
   ]
 }
