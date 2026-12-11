@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T17:25:26Z",
-  "cutoff": "2026-11-11T17:25:20Z",
+  "generated": "2026-12-11T18:29:51Z",
+  "cutoff": "2026-11-11T18:29:46Z",
   "feed_count": 104,
-  "item_count": 284,
+  "item_count": 286,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "1.21.0",
+      "url": "https://github.com/pypa/pipx/releases/tag/1.21.0",
+      "published": "2026-12-11T17:39:55Z",
+      "preview": "Features Add --assume-no-preinstalls to pipx reinstall and pipx reinstall-all so users can confirm they installed older environments without --preinstall ( #2746 ) by @xixi-box and @gaborbernat . Bug fixes Keep the suggested pipx reinstall --python command on one line when pipx install --force reuses an environment ( #2747 ) by @gaborbernat . pipx install --force and pipx reinstall now tell you to move a file that blocks the trash directory ( #2744 ) by @qianeric-backup and @gaborbernat . 🐍 PyPI release 📜 Full Changelog",
+      "source": "pipx releases",
+      "category": "Python"
+    },
     {
       "title": "45.30.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.30.1",
@@ -125,6 +133,14 @@
       "preview": "🐛 Bug Fixes Enable ANSI colors on Windows 11 terminals without WT_SESSION ( #14039 ) @cstamas Fix #13985 : Do not reuse imported dependency management cached without locations ( #13988 ) @dodoshell Let build extensions override core lifecycle mappings again ( #14016 ) @slachiewicz [3.10.x] Protect cached version range restrictions ( #13997 ) @AmarGhugare Respect plugin-level inherited=false when the plugin has executions (fixes #7476 ) ( #13952 ) @arturobernalg [MNG-6864] - Report well-formed-but-invalid POMs as invalid, not malformed ( #13953 ) @arturobernalg Report a clear error for an unpar",
       "source": "Maven releases",
       "category": "Maven"
+    },
+    {
+      "title": "PHP Devroom at FOSDEM for the First Time Since 2019",
+      "url": "https://thephp.foundation/blog/2026/12/11/php-devroom-at-fosdem-2027/",
+      "published": "2026-12-11T00:00:00Z",
+      "preview": "It's been a while since there has been a dedicated devroom for PHP at FOSDEM, so we're very glad to be back! Given the events of 2026, and with open source security in the spotlight more than ever, we decided to build a schedule around this theme and invite expert speakers to share knowledge and connect with the community. The event details for the PHP devroom are: Date: Sunday, January 31, 2027 Time: 9:00 am - 12:45 pm Location: ULB Solbosch Campus, Av. F. D. Roosevelt 50, 1050 Brussels, Belgium Room: AY2.112 Cost: Free Schedule: https://fosdem.org/2027/schedule/track/php/ Live-streaming: Ava",
+      "source": "PHP Foundation Blog",
+      "category": "PHP"
     },
     {
       "title": "45.28.5",
