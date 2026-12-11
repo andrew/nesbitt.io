@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T14:27:59Z",
-  "cutoff": "2026-11-11T14:27:53Z",
+  "generated": "2026-12-11T15:26:30Z",
+  "cutoff": "2026-11-11T15:26:24Z",
   "feed_count": 104,
   "item_count": 284,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "pnpm 13 Alpha 0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0",
+      "published": "2026-12-11T15:00:26Z",
+      "preview": "The first pnpm 13 prerelease uses the global virtual store and the v13 lockfile format by default. Peer dependencies now come only from the project that depends on them, and many deprecated settings are gone. pnpm is no longer published as @pnpm/exe . Major Changes Installing pnpm pnpm is no longer published as @pnpm/exe . Install the pnpm package. It is the same native executable and needs no Node.js. If you installed @pnpm/exe globally with npm, run npm uninstall -g @pnpm/exe before npm install -g pnpm . A globally installed pnpm from v11.0.0 to v11.19.x fails to switch to a project that pin",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a",
+      "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a",
+      "published": "2026-12-11T14:46:55Z",
+      "preview": "Tag build swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a",
+      "source": "Swift Package Manager releases",
+      "category": "Registries"
+    },
     {
       "title": "7.0.21",
       "url": "https://github.com/Homebrew/brew/releases/tag/7.0.21",
@@ -53,14 +69,6 @@
       "preview": "45.29.0 (2026-12-11) Features manager/gitlabci: support digest pinning and updating for components ( #48647 ) ( 7453353 ) manager/julia: update Manifest.toml ( #47788 ) ( 33615cb ), closes #48544 Bug Fixes datasource/docker: keep fetched Docker Hub tags when a later page fails ( #47458 ) ( ad157cb ) datasource/go: look up package paths in the module that provides them ( #48659 ) ( 54831fe ) manager/apm: keep apm install from running frozen ( #48403 ) ( 4d5b407 ) workers/branch: keep artifact deletion before re-adding the same… ( #47834 ) ( 76b2b78 ) Miscellaneous Chores deps: update dependency",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v13.0.0-alpha.0",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0",
-      "published": "2026-12-11T12:16:59Z",
-      "preview": "=v13.0.0-alpha.0",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "3.10.3",
@@ -1117,14 +1125,6 @@
       "preview": "What's Changed Test casks in taps created by brew tap-new by @MikeMcQuaid in #24844 Fix the recurring expense link for maintainers by @MikeMcQuaid in #24855 command_path: print paths only when all found by @hyuraku in #24854 analytics: batch install reports after download by @iMichka in #24561 cask: stop reinstalling current self-updating casks by @HaraldNordgren in #24853 brew.rb: exit 141 when piped output is closed early by @krehel in #24852 os/mac/hardware/cpu: add M6 by @fxcoudert in #24857 Require descriptions in homebrew/cask by @MikeMcQuaid in #24851 Stabilise the launchctl uninstall s",
       "source": "Homebrew releases",
       "category": "System"
-    },
-    {
-      "title": "swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
-      "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
-      "published": "2026-12-02T10:03:07Z",
-      "preview": "Tag build swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
-      "source": "Swift Package Manager releases",
-      "category": "Registries"
     },
     {
       "title": "v0.52.0",
