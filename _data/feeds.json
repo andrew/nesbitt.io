@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T18:29:51Z",
-  "cutoff": "2026-11-11T18:29:46Z",
+  "generated": "2026-12-11T19:24:12Z",
+  "cutoff": "2026-11-11T19:24:07Z",
   "feed_count": 104,
-  "item_count": 286,
+  "item_count": 287,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "26.11.0",
+      "url": "https://github.com/conda/conda/releases/tag/26.11.0",
+      "published": "2026-12-11T18:42:26Z",
+      "preview": "Enhancements Use APFS clonefile for copy-mode package file creation when available. ( #15969 via #16368 ) Speed up transaction planning against very large existing environments by avoiding repeated full-graph scans during prefix graph sorting. ( #16331 ) Add conda plugins install , conda plugins remove , and conda plugins update subcommands that validate plugin packages before installation and updates. ( #16354 via #16357 ) Avoid automatic conda upgrades during plugin updates while allowing changes required by plugin dependencies. ( #16354 via #16357 ) Use lib/python/site-packages as the defau",
+      "source": "Conda releases",
+      "category": "Multi-language"
+    },
     {
       "title": "1.21.0",
       "url": "https://github.com/pypa/pipx/releases/tag/1.21.0",
