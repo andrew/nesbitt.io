@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T11:25:36Z",
-  "cutoff": "2026-11-11T11:25:30Z",
+  "generated": "2026-12-11T12:33:53Z",
+  "cutoff": "2026-11-11T12:33:45Z",
   "feed_count": 104,
-  "item_count": 285,
+  "item_count": 284,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
+      "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
+      "published": "2026-12-11T12:28:56Z",
+      "preview": "Tag build swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
+      "source": "Swift Package Manager releases",
+      "category": "Registries"
+    },
+    {
+      "title": "45.29.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.29.0",
+      "published": "2026-12-11T12:24:20Z",
+      "preview": "45.29.0 (2026-12-11) Features manager/gitlabci: support digest pinning and updating for components ( #48647 ) ( 7453353 ) manager/julia: update Manifest.toml ( #47788 ) ( 33615cb ), closes #48544 Bug Fixes datasource/docker: keep fetched Docker Hub tags when a later page fails ( #47458 ) ( ad157cb ) datasource/go: look up package paths in the module that provides them ( #48659 ) ( 54831fe ) manager/apm: keep apm install from running frozen ( #48403 ) ( 4d5b407 ) workers/branch: keep artifact deletion before re-adding the same… ( #47834 ) ( 76b2b78 ) Miscellaneous Chores deps: update dependency",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "v13.0.0-alpha.0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0",
+      "published": "2026-12-11T12:16:59Z",
+      "preview": "=v13.0.0-alpha.0",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
     {
       "title": "3.10.3",
       "url": "https://github.com/apache/maven/releases/tag/maven-3.10.3",
@@ -45,14 +69,6 @@
       "preview": "🐛 Bug Fixes Enable ANSI colors on Windows 11 terminals without WT_SESSION ( #14039 ) @cstamas Fix #13985 : Do not reuse imported dependency management cached without locations ( #13988 ) @dodoshell Let build extensions override core lifecycle mappings again ( #14016 ) @slachiewicz [3.10.x] Protect cached version range restrictions ( #13997 ) @AmarGhugare Respect plugin-level inherited=false when the plugin has executions (fixes #7476 ) ( #13952 ) @arturobernalg [MNG-6864] - Report well-formed-but-invalid POMs as invalid, not malformed ( #13953 ) @arturobernalg Report a clear error for an unpar",
       "source": "Maven releases",
       "category": "Maven"
-    },
-    {
-      "title": "v13.0.0-alpha.0",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0",
-      "published": "2026-12-11T07:50:23Z",
-      "preview": "=v13.0.0-alpha.0",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "45.28.5",
@@ -357,14 +373,6 @@
       "preview": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
-    },
-    {
-      "title": "45.25.3",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.25.3",
-      "published": "2026-12-09T21:57:02Z",
-      "preview": "45.25.3 (2026-12-09) Miscellaneous Chores deps: update dependency tar to v8.1.0 (main) ( #48783 ) ( 4e0fccd ) platform/github: log when tryEnqueuePr fails ( #48777 ) ( 56b1603 ), closes #48640 #48640 Build System deps: update opentelemetry-js monorepo (main) ( #48782 ) ( 81838f6 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a",
@@ -1165,14 +1173,6 @@
       "preview": "Release Notes Released on 2026-12-01. Preview features Require preview features recorded in uv.lock to be enabled before using its resolution, including with --frozen ( astral-sh/uv#23382 ) Allow uv check to select ty 1.x by default when no version is locked or requested ( astral-sh/uv#23482 ) Accept PEP 825 wheel variant dependency markers without applying variant-aware evaluation ( astral-sh/uv#23374 ) Bug fixes Select credentials from the most specific matching URL path prefix ( astral-sh/uv#23456 ) Preserve full versions when normalizing wildcard requirements that omit the dot before * ( a",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "swift-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
-      "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
-      "published": "2026-12-01T14:04:11Z",
-      "preview": "Tag build swift-DEVELOPMENT-SNAPSHOT-2026-11-30-a",
-      "source": "Swift Package Manager releases",
-      "category": "Registries"
     },
     {
       "title": "20261201t104800-all",
@@ -2293,14 +2293,6 @@
       "preview": "What's Changed Component updates ⬆️ fix(portal): Add the missing i18n entries for the operate action and the configuration resource by @bupd in #24104 fix(http): redact the pagination Link in rejection errors by @bupd in #24095 fix(api): bound audited and manifest request bodies by @bupd in #24102 fix(webhook): store the normalized target address (backport #24075 ) by @bupd in #24098 [release-2.15] fix(cnai-parser): enforce actual byte limit to prevent decompression ( #23497 ) by @Vad1mo in #24146 [release-2.15] fix(replication): make the image resource filter take effect again ( #24176 ) by @",
       "source": "Harbor releases",
       "category": "Containers"
-    },
-    {
-      "title": "v1.17.2",
-      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2",
-      "published": "2026-11-11T11:56:51Z",
-      "preview": "1.17.2 (November 11, 2026) ENHANCEMENTS: query: Improve performance and reduce allocations when generating configuration from large HCP Terraform queries. ( #39470 ) BUG FIXES: Providers referencing a managed resource with detroy=false can cause a cycle ( #39507 ) init: Fix repeated unavailable-provider schema warnings in log output ( #39517 )",
-      "source": "Terraform releases",
-      "category": "Infrastructure as Code"
     }
   ]
 }
