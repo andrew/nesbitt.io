@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T00:48:10Z",
-  "cutoff": "2026-11-11T00:48:05Z",
+  "generated": "2026-12-11T08:30:29Z",
+  "cutoff": "2026-11-11T08:30:23Z",
   "feed_count": 104,
   "item_count": 290,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v13.0.0-alpha.0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0",
+      "published": "2026-12-11T07:50:23Z",
+      "preview": "=v13.0.0-alpha.0",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
     {
       "title": "45.28.5",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.28.5",
@@ -1267,14 +1275,6 @@
       "url": "https://github.com/pnpm/pnpm/releases/tag/v12.25.1",
       "published": "2026-11-29T22:40:44Z",
       "preview": "Patch Changes A crate installed globally with rustup can now run cargo and rustc outside a Rust project. pnpm sets stable as the default toolchain of the rustup it installs. cargo dylint failed with \"Could not find git dependency root\" before it had built its lint library. Add the crate again to fix an existing install. Platinum Sponsors Gold Sponsors",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "pnpm 12.25",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.25.0",
-      "published": "2026-11-29T19:50:14Z",
-      "preview": "This release lets pnpm add -g crate:<name> and pnx crate:<name> build and run Rust crates, lets pnpm pack take package specs, and adds dotted keys to pnpm config set . pnpm patch-commit now records changes to binary files. The release carries security fixes. pnpm now refuses a tarball, git, or directory dependency whose package.json has an invalid name . On Unix, it opens store lock files relative to a verified directory handle. Minor Changes pnpm add -g crate:<name> builds the executables of a crate and links them into the global bin directory, such as pnpm add -g crate:ripgrep@14 . pnpm list",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
