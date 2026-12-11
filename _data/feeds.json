@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T12:33:53Z",
-  "cutoff": "2026-11-11T12:33:45Z",
+  "generated": "2026-12-11T13:26:42Z",
+  "cutoff": "2026-11-11T13:26:36Z",
   "feed_count": 104,
-  "item_count": 284,
+  "item_count": 285,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "7.0.21",
+      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.21",
+      "published": "2026-12-11T13:03:22Z",
+      "preview": "What's Changed bump: show resource livecheck errors by @p-linnane in #24935 Fix GCC specs that GCC older than 11 rejects by @MikeMcQuaid in #24946 Read archive filenames from the download response by @andrew in #24928 Reuse Go module version lookups in brew bundle by @andrew in #24929 Avoid crate downloads during bundle checks by @andrew in #24930 Reuse PyPI source archives confirmed by pip by @andrew in #24931 bundle/exec: preserve PATH-like env var values by @ken3ypa in #24951 Promote 22 specs to typed: true or strict by @dduugg in #24954 docs: mention network access in reproducible builds d",
+      "source": "Homebrew releases",
+      "category": "System"
+    },
+    {
+      "title": "45.29.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.29.1",
+      "published": "2026-12-11T12:48:41Z",
+      "preview": "45.29.1 (2026-12-11) Build System deps: update dependency git-url-parse to v16.1.1 (main) ( #48846 ) ( a8f090e )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
@@ -269,14 +285,6 @@
       "preview": "Tag build swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a",
       "source": "Swift Package Manager releases",
       "category": "Registries"
-    },
-    {
-      "title": "45.26.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.26.0",
-      "published": "2026-12-10T12:17:31Z",
-      "preview": "45.26.0 (2026-12-10) Features presets/monorepo: add drizzle-orm monorepo ( #48791 ) ( e435b7c ) presets/monorepo: add varlock monorepo ( #48792 ) ( 27dc44d ) presets/replacements: @frsource/cypress-plugin-visual-regression-diff to @pixsame/cypress-plugin-visual-regression-diff ( #48789 ) ( c9e2f01 ) Bug Fixes platform/github: support SHA-256 repositories in platform-native commits ( #48780 ) ( 5021b49 ) Code Refactoring move commit SHA predicates to schema-utils ( #48794 ) ( 4480153 ) Build System deps: update dependency editorconfig to v4.0.3 (main) ( #48800 ) ( 381d12a ) deps: update depende",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "v9.10.0-M1",
