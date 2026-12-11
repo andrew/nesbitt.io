@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T21:23:41Z",
-  "cutoff": "2026-11-11T21:23:35Z",
+  "generated": "2026-12-11T22:25:01Z",
+  "cutoff": "2026-11-11T22:24:57Z",
   "feed_count": 104,
   "item_count": 287,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "1.21.1",
+      "url": "https://github.com/pypa/pipx/releases/tag/1.21.1",
+      "published": "2026-12-11T22:20:49Z",
+      "preview": "Bug fixes When a file or broken symlink occupies an environment path, pipx install-all reports the path and continues with the other environments in the snapshot ( #2748 ) by @qianeric-backup and @gaborbernat . When pipx refuses an environment's interpreter, it identifies the owner or write permission that failed the check. For paths you own, the suggested chmod command removes only the rejected write permissions ( #2750 ) by @xixi-box and @gaborbernat . 🐍 PyPI release 📜 Full Changelog",
+      "source": "pipx releases",
+      "category": "Python"
+    },
     {
       "title": "45.30.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.30.2",
@@ -2035,14 +2043,6 @@
       "url": "https://github.com/pypa/pipx/releases/tag/1.18.18",
       "published": "2026-11-17T02:34:37Z",
       "preview": "Bug fixes Pressing Ctrl-C during a command that works on several environments at once, such as pipx upgrade-all , could hang pipx forever; it now stops ( #2473 ) by @gaborbernat . 🐍 PyPI release 📜 Full Changelog",
-      "source": "pipx releases",
-      "category": "Python"
-    },
-    {
-      "title": "1.18.17",
-      "url": "https://github.com/pypa/pipx/releases/tag/1.18.17",
-      "published": "2026-11-17T00:58:20Z",
-      "preview": "Bug fixes Fix environments created with Python 3.11 failing to start, and pipx commands failing with UnicodeDecodeError , when pipx runs in UTF-8 mode and PIPX_HOME contains non-ASCII characters. pipx writes pipx_shared.pth in the encoding the environment's Python reads it with, and rewrites an existing one the next time it installs into that environment ( #2462 ) by @8hjkkwikl8 and @gaborbernat . ( #2460 ) Finish updating or rolling back manifest lock files before handling an interrupt, preserving a consistent set of locks ( #2448 ) by @anticipate218 and @gaborbernat . Report malformed URLs i",
       "source": "pipx releases",
       "category": "Python"
     },
