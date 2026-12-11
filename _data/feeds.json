@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T10:26:37Z",
-  "cutoff": "2026-11-11T10:26:29Z",
+  "generated": "2026-12-11T11:25:36Z",
+  "cutoff": "2026-11-11T11:25:30Z",
   "feed_count": 104,
-  "item_count": 286,
+  "item_count": 285,
   "categories": [
     ".NET",
     "C/C++",
@@ -2301,14 +2301,6 @@
       "preview": "1.17.2 (November 11, 2026) ENHANCEMENTS: query: Improve performance and reduce allocations when generating configuration from large HCP Terraform queries. ( #39470 ) BUG FIXES: Providers referencing a managed resource with detroy=false can cause a cycle ( #39507 ) init: Fix repeated unavailable-provider schema warnings in log output ( #39517 )",
       "source": "Terraform releases",
       "category": "Infrastructure as Code"
-    },
-    {
-      "title": "5.4.8.0",
-      "url": "https://github.com/rpm-software-management/dnf5/releases/tag/5.4.8.0",
-      "published": "2026-11-11T10:29:27Z",
-      "preview": "Update translations from weblate Use CMake property to make -Werror overridable from the cmdline Makefile: Add target to run dnf5daemon tests daemon: report list_fd errors through completion signal Fix refresh with non-default cachedir goal: Compare obsoleted versions across architectures libdnf5: subprocess: rename stdout/stderr members of CompletedProcess dnf5: offline: fix building without systemd doc: Annotate CVE-2026-111253 fix dnf5daemon-server: cache_updated requires metadata to be loaded spec: Fix libdnf5-plugin-appstream license spec: Fix dnf5-plugin-manifest license spec: Fix dnf5-p",
-      "source": "DNF5 releases",
-      "category": "System"
     }
   ]
 }
