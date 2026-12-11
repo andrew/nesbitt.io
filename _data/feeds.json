@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T09:28:03Z",
-  "cutoff": "2026-11-11T09:27:57Z",
+  "generated": "2026-12-11T10:26:37Z",
+  "cutoff": "2026-11-11T10:26:29Z",
   "feed_count": 104,
-  "item_count": 289,
+  "item_count": 286,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "3.10.3",
+      "url": "https://github.com/apache/maven/releases/tag/maven-3.10.3",
+      "published": "2026-12-11T10:25:50Z",
+      "preview": "Maven 3.10.3 is a maintenance release of the 3.10 line. It makes dependency management from a BOM in the same reactor consistent, turns two silent failures into warnings, and updates Maven Resolver to 2.0.27. Download · Release notes on the Maven site · Full changelog ✨ Highlights BOMs from the same reactor ( #14124 ). One code path treated a BOM that is part of the reactor as an external one, so the dependency management a module received could differ from what the BOM's effective POM shows. Both now agree. Password encryption explains itself ( #14095 ). mvn --encrypt-password no longer print",
+      "source": "Maven releases",
+      "category": "Maven"
+    },
+    {
+      "title": "v29.10.2",
+      "url": "https://github.com/moby/moby/releases/tag/docker-v29.10.2",
+      "published": "2026-12-11T09:29:25Z",
+      "preview": "29.10.2 For a full list of pull requests and changes in this release, refer to the relevant GitHub milestones: docker/cli, 29.10.2 milestone moby/moby, 29.10.2 milestone Security CVE-2026-115540 Fix Windows junction handling in scoped path resolution by updating moby/sys/symlink to v0.3.1. GHSA-336h-j2jj-g2qg . moby/moby#54427 , docker/cli#7602 Enable hybrid post-quantum TLS key exchange by default for connections made by the Docker CLI. docker/cli#7581 Update Go runtime to 1.27.5 . moby/moby#54394 , docker/cli#7583 Update golang.org/x/crypto to v0.60.0, which includes security fixes for SSH c",
+      "source": "Docker Engine releases",
+      "category": "Containers"
+    },
     {
       "title": "3.10.2",
       "url": "https://github.com/apache/maven/releases/tag/maven-3.10.2",
@@ -53,14 +69,6 @@
       "preview": "45.28.4 (2026-12-10) Miscellaneous Chores deps: update dependency tar to v8.1.2 (main) ( #48834 ) ( 0e030ee ) Build System deps: update dependency cronstrue to v3.58.0 (main) ( #48835 ) ( 4192668 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v29.10.2",
-      "url": "https://github.com/moby/moby/releases/tag/docker-v29.10.2",
-      "published": "2026-12-10T21:46:02Z",
-      "preview": "29.10.2 For a full list of pull requests and changes in this release, refer to the relevant GitHub milestones: docker/cli, 29.10.2 milestone moby/moby, 29.10.2 milestone Security Enable hybrid post-quantum TLS key exchange by default for connections made by the Docker CLI. docker/cli#7581 Update moby/sys/symlink to v0.3.1 to fix Windows junction handling in scoped path resolution ( GHSA-336h-j2jj-g2qg , CVE-2026-115540). moby/moby#54427 , docker/cli#7602 Update Go runtime to 1.27.5 . moby/moby#54394 , docker/cli#7583 Update golang.org/x/crypto v0.59.0 dependency, which includes fixes for CVE-2",
-      "source": "Docker Engine releases",
-      "category": "Containers"
     },
     {
       "title": "45.28.3",
@@ -189,14 +197,6 @@
       "preview": "Release Notes Released on 2026-12-10. Enhancements Suggest uv init when a project command cannot find pyproject.toml ( astral-sh/uv#23580 ) Suggest the appropriate uv tool install command when an upgrade cannot repair a tool ( astral-sh/uv#23594 ) Preview features Generate and upload PyPI Publish attestations during trusted publishing with the pypi-attestations preview feature ( astral-sh/uv#23422 , astral-sh/uv#23423 , astral-sh/uv#23424 , astral-sh/uv#23425 , astral-sh/uv#23427 , astral-sh/uv#23431 ) Configure when uv publish generates attestations ( astral-sh/uv#23428 ) Preserve machine-rea",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "3.10.3",
-      "url": "https://github.com/apache/maven/releases/tag/maven-3.10.3",
-      "published": "2026-12-10T15:09:31Z",
-      "preview": "🚨 Removed [maven-3.10.x] Remove Maven 2 leftovers from maven-compat that nothing uses ( #14237 ) @slachiewicz 🚀 New features and improvements Export org.eclipse.sisu package to plugins ( #14190 ) @slawekjaranowski [maven-3.10.x] Explain an unusable master password and warn about passwords left encrypted ( #14095 ) @slachiewicz 🐛 Bug Fixes [maven-3.10.x] Warn when a mojo sets a non-POM file on a pom project's main artifact ( #14092 ) @slachiewicz fix: resolve the conflict how models are being built ( #14124 ) @cstamas [Backport maven-3.10.x] #13986 : Disable RAT SCM ignore file parsing to avoid",
-      "source": "Maven releases",
-      "category": "Maven"
     },
     {
       "title": "swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
@@ -2309,30 +2309,6 @@
       "preview": "Update translations from weblate Use CMake property to make -Werror overridable from the cmdline Makefile: Add target to run dnf5daemon tests daemon: report list_fd errors through completion signal Fix refresh with non-default cachedir goal: Compare obsoleted versions across architectures libdnf5: subprocess: rename stdout/stderr members of CompletedProcess dnf5: offline: fix building without systemd doc: Annotate CVE-2026-111253 fix dnf5daemon-server: cache_updated requires metadata to be loaded spec: Fix libdnf5-plugin-appstream license spec: Fix dnf5-plugin-manifest license spec: Fix dnf5-p",
       "source": "DNF5 releases",
       "category": "System"
-    },
-    {
-      "title": "2.8.0-beta-20261111: Merge pull request #3977 from chocolatey/update-7zip-to-26.06",
-      "url": "https://github.com/chocolatey/choco/releases/tag/2.8.0-beta-20261111",
-      "published": "2026-11-11T10:13:52Z",
-      "preview": "( #3975 ) Update 7-Zip to version 26.06",
-      "source": "Chocolatey releases",
-      "category": "System"
-    },
-    {
-      "title": "1.4.9-beta-20261111: Merge pull request #3978 from AdmiringWorm/update-7zip-1.x",
-      "url": "https://github.com/chocolatey/choco/releases/tag/1.4.9-beta-20261111",
-      "published": "2026-11-11T10:11:51Z",
-      "preview": "( #3976 ) Update 7-Zip to version 26.06",
-      "source": "Chocolatey releases",
-      "category": "System"
-    },
-    {
-      "title": "8.14.7",
-      "url": "https://github.com/gradle/gradle/releases/tag/v8.14.7",
-      "published": "2026-11-11T09:42:08Z",
-      "preview": "The Gradle team is excited to announce Gradle 8.14.7. Here are the highlights of this release: Java 24 support GraalVM Native Image toolchain selection Enhancements to test reporting Build Authoring improvements Read the Release Notes We would like to thank the following community members for their contributions to this release of Gradle: Aurimas , Ben Bader , Björn Kautler , chandre92 , Daniel Hammer , Danish Nawab , Florian Dreier , Ivy Chen , Jendrik Johannes , jimmy1995-gu , Madalin Valceleanu , Na Minhyeok . Upgrade instructions Switch your build to use Gradle 8.14.7 by updating your wrap",
-      "source": "Gradle releases",
-      "category": "Maven"
     }
   ]
 }
