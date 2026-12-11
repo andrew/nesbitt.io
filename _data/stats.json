@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T08:31:39Z",
-  "total_posts": 245,
-  "total_words": 345204,
-  "reading_minutes": 1727,
-  "average_words": 1409,
+  "generated_at": "2026-12-11T11:16:19Z",
+  "total_posts": 246,
+  "total_words": 347425,
+  "reading_minutes": 1738,
+  "average_words": 1412,
   "longest_post": {
     "title": "Skills Registry Threat Models",
     "url": "/2026/06/03/skills-registry-threat-models.html",
@@ -20,16 +20,16 @@
     "date": "2017-02-24"
   },
   "last_post": {
-    "title": "In Defence of Lockfiles",
-    "url": "/2026/12/07/in-defence-of-lockfiles.html",
-    "date": "2026-12-07"
+    "title": "This Week in Source Control: 9 December 2026",
+    "url": "/2026/12/09/this-week-in-source-control.html",
+    "date": "2026-12-09"
   },
   "years_active": 9.8,
   "posts_per_month": 2.1,
   "posts_by_year": [
     {
       "year": 2026,
-      "count": 205
+      "count": 206
     },
     {
       "year": 2025,
@@ -55,7 +55,7 @@
   "posts_by_month": [
     {
       "month": "2026-12",
-      "count": 4
+      "count": 5
     },
     {
       "month": "2026-11",
@@ -134,7 +134,7 @@
     "sunday": 18,
     "monday": 31,
     "tuesday": 37,
-    "wednesday": 31,
+    "wednesday": 32,
     "thursday": 42,
     "friday": 39,
     "saturday": 47
@@ -154,7 +154,7 @@
     },
     {
       "name": "weekly",
-      "count": 35
+      "count": 36
     },
     {
       "name": "reference",
@@ -174,18 +174,18 @@
     },
     {
       "name": "git",
-      "count": 27
+      "count": 28
     },
     {
       "name": "supply-chain",
       "count": 23
     },
     {
-      "name": "dependencies",
+      "name": "ai",
       "count": 21
     },
     {
-      "name": "ai",
+      "name": "dependencies",
       "count": 21
     },
     {
@@ -229,11 +229,11 @@
       "count": 7
     },
     {
-      "name": "go",
-      "count": 6
+      "name": "twisc",
+      "count": 7
     },
     {
-      "name": "twisc",
+      "name": "go",
       "count": 6
     },
     {
@@ -261,15 +261,15 @@
       "count": 4
     },
     {
-      "name": "versioning",
-      "count": 3
-    },
-    {
       "name": "rust",
       "count": 3
     },
     {
       "name": "docker",
+      "count": 3
+    },
+    {
+      "name": "javascript",
       "count": 3
     },
     {
@@ -281,11 +281,11 @@
       "count": 3
     },
     {
-      "name": "javascript",
+      "name": "versioning",
       "count": 3
     },
     {
-      "name": "python",
+      "name": "metadata",
       "count": 2
     },
     {
@@ -305,11 +305,7 @@
       "count": 2
     },
     {
-      "name": "semver",
-      "count": 2
-    },
-    {
-      "name": "metadata",
+      "name": "taxonomy",
       "count": 2
     },
     {
@@ -317,40 +313,12 @@
       "count": 2
     },
     {
-      "name": "taxonomy",
+      "name": "semver",
       "count": 2
     },
     {
-      "name": "infrastructure",
-      "count": 1
-    },
-    {
-      "name": "testing",
-      "count": 1
-    },
-    {
-      "name": "governance",
-      "count": 1
-    },
-    {
-      "name": "writing",
-      "count": 1
-    },
-    {
-      "name": "github-actions",
-      "count": 1
-    },
-    {
-      "name": "forges",
-      "count": 1
-    },
-    {
-      "name": "swhid",
-      "count": 1
-    },
-    {
-      "name": "productivity",
-      "count": 1
+      "name": "python",
+      "count": 2
     },
     {
       "name": "package-management",
@@ -365,7 +333,39 @@
       "count": 1
     },
     {
+      "name": "productivity",
+      "count": 1
+    },
+    {
       "name": "zig",
+      "count": 1
+    },
+    {
+      "name": "forges",
+      "count": 1
+    },
+    {
+      "name": "github-actions",
+      "count": 1
+    },
+    {
+      "name": "writing",
+      "count": 1
+    },
+    {
+      "name": "governance",
+      "count": 1
+    },
+    {
+      "name": "testing",
+      "count": 1
+    },
+    {
+      "name": "swhid",
+      "count": 1
+    },
+    {
+      "name": "infrastructure",
       "count": 1
     },
     {
@@ -421,11 +421,11 @@
       "count": 1
     },
     {
-      "name": "benchmarks",
+      "name": "software heritage",
       "count": 1
     },
     {
-      "name": "software heritage",
+      "name": "benchmarks",
       "count": 1
     }
   ],
@@ -1316,6 +1316,15 @@
       ]
     },
     {
+      "url": "/2026/12/02/this-week-in-source-control.html",
+      "title": "This Week in Source Control: 2 December 2026",
+      "inbound_count": 2,
+      "inbound_from": [
+        "/2026/12/05/this-week-in-package-management.html",
+        "/2026/12/09/this-week-in-source-control.html"
+      ]
+    },
+    {
       "url": "/2017/02/24/exploring-unseen-open-source-infrastructure.html",
       "title": "Exploring Unseen Open Source Infrastructure",
       "inbound_count": 1,
@@ -1820,22 +1829,22 @@
       ]
     },
     {
-      "url": "/2026/12/02/this-week-in-source-control.html",
-      "title": "This Week in Source Control: 2 December 2026",
+      "url": "/2026/12/05/this-week-in-package-management.html",
+      "title": "This Week in Package Management: 5 December 2026",
       "inbound_count": 1,
       "inbound_from": [
-        "/2026/12/05/this-week-in-package-management.html"
+        "/2026/12/09/this-week-in-source-control.html"
       ]
     }
   ],
   "external_links": {
-    "total": 6522,
-    "unique": 5273,
+    "total": 6563,
+    "unique": 5309,
     "domains": [
       {
         "host": "github.com",
-        "count": 2224,
-        "posts": 185
+        "count": 2237,
+        "posts": 186
       },
       {
         "host": "en.wikipedia.org",
@@ -1844,8 +1853,8 @@
       },
       {
         "host": "github.blog",
-        "count": 88,
-        "posts": 44
+        "count": 96,
+        "posts": 45
       },
       {
         "host": "arxiv.org",
@@ -2008,6 +2017,11 @@
         "posts": 13
       },
       {
+        "host": "www.theregister.com",
+        "count": 13,
+        "posts": 8
+      },
+      {
         "host": "codeberg.org",
         "count": 12,
         "posts": 11
@@ -2021,11 +2035,6 @@
         "host": "snyk.io",
         "count": 12,
         "posts": 12
-      },
-      {
-        "host": "www.theregister.com",
-        "count": 12,
-        "posts": 7
       },
       {
         "host": "ziglang.org",
@@ -2045,7 +2054,7 @@
       {
         "host": "mastodon.social",
         "count": 11,
-        "posts": 62
+        "posts": 63
       },
       {
         "host": "medium.com",
@@ -2173,6 +2182,11 @@
         "posts": 7
       },
       {
+        "host": "blog.gitea.com",
+        "count": 8,
+        "posts": 6
+      },
+      {
         "host": "brew.sh",
         "count": 8,
         "posts": 11
@@ -2223,9 +2237,9 @@
         "posts": 9
       },
       {
-        "host": "blog.gitea.com",
+        "host": "blog.yossarian.net",
         "count": 7,
-        "posts": 5
+        "posts": 11
       },
       {
         "host": "conda.org",
@@ -2268,6 +2282,11 @@
         "posts": 11
       },
       {
+        "host": "tangled.org",
+        "count": 7,
+        "posts": 6
+      },
+      {
         "host": "www.cisa.gov",
         "count": 7,
         "posts": 7
@@ -2301,11 +2320,6 @@
         "host": "blog.python.org",
         "count": 6,
         "posts": 4
-      },
-      {
-        "host": "blog.yossarian.net",
-        "count": 6,
-        "posts": 10
       },
       {
         "host": "bun.sh",
@@ -2483,11 +2497,6 @@
         "posts": 6
       },
       {
-        "host": "tangled.org",
-        "count": 5,
-        "posts": 5
-      },
-      {
         "host": "theupdateframework.io",
         "count": 5,
         "posts": 5
@@ -2616,6 +2625,11 @@
         "host": "programme.europython.eu",
         "count": 4,
         "posts": 2
+      },
+      {
+        "host": "pushin.eu",
+        "count": 4,
+        "posts": 3
       },
       {
         "host": "repos.openssf.org",
@@ -2770,7 +2784,7 @@
       {
         "host": "lobste.rs",
         "count": 3,
-        "posts": 8
+        "posts": 9
       },
       {
         "host": "manpages.debian.org",
@@ -2816,11 +2830,6 @@
         "host": "pkgdocs.julialang.org",
         "count": 3,
         "posts": 4
-      },
-      {
-        "host": "pushin.eu",
-        "count": 3,
-        "posts": 2
       },
       {
         "host": "registry.bazel.build",
@@ -2891,6 +2900,16 @@
         "host": "unit42.paloaltonetworks.com",
         "count": 3,
         "posts": 7
+      },
+      {
+        "host": "words.filippo.io",
+        "count": 3,
+        "posts": 4
+      },
+      {
+        "host": "www.aikido.dev",
+        "count": 3,
+        "posts": 2
       },
       {
         "host": "www.bleepingcomputer.com",
@@ -3143,6 +3162,11 @@
         "posts": 1
       },
       {
+        "host": "foss.heptapod.net",
+        "count": 2,
+        "posts": 2
+      },
+      {
         "host": "funds.ecosyste.ms",
         "count": 2,
         "posts": 2
@@ -3151,6 +3175,11 @@
         "host": "gcc.gnu.org",
         "count": 2,
         "posts": 1
+      },
+      {
+        "host": "git.github.io",
+        "count": 2,
+        "posts": 2
       },
       {
         "host": "gitea.com",
@@ -3493,16 +3522,6 @@
         "posts": 2
       },
       {
-        "host": "words.filippo.io",
-        "count": 2,
-        "posts": 3
-      },
-      {
-        "host": "www.aikido.dev",
-        "count": 2,
-        "posts": 1
-      },
-      {
         "host": "www.chainguard.dev",
         "count": 2,
         "posts": 2
@@ -3799,6 +3818,11 @@
       },
       {
         "host": "basescan.org",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "bauer.codes",
         "count": 1,
         "posts": 1
       },
@@ -4743,11 +4767,6 @@
         "posts": 1
       },
       {
-        "host": "foss.heptapod.net",
-        "count": 1,
-        "posts": 1
-      },
-      {
         "host": "fossa.com",
         "count": 1,
         "posts": 2
@@ -4838,11 +4857,6 @@
         "posts": 1
       },
       {
-        "host": "git.github.io",
-        "count": 1,
-        "posts": 1
-      },
-      {
         "host": "git.sr.ht",
         "count": 1,
         "posts": 1
@@ -4864,6 +4878,16 @@
       },
       {
         "host": "gitopia.com",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "gitto.app",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "gitvolt.com",
         "count": 1,
         "posts": 1
       },
@@ -5426,6 +5450,11 @@
         "host": "nex3.medium.com",
         "count": 1,
         "posts": 6
+      },
+      {
+        "host": "nordlenord.github.io",
+        "count": 1,
+        "posts": 1
       },
       {
         "host": "nostr.com",
@@ -6409,6 +6438,11 @@
       },
       {
         "host": "wpt.fyi",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "wrapped.gitea.com",
         "count": 1,
         "posts": 1
       },
