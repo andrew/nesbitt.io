@@ -34,7 +34,7 @@ description: Posts about package management, dependency resolution, and software
 }
 </script>
 
-<p>Everything I've written about package managers, organized by type.</p>
+<p>My writing, tools and datasets on package managers and registries.</p>
 
 <nav class="page-chips" aria-label="Sections">
   <a class="page-chip" href="#reference">Reference</a>
@@ -53,6 +53,22 @@ description: Posts about package management, dependency resolution, and software
 
 {%- assign reference_posts = pm_posts | where_exp: "post", "post.tags contains 'reference'" | sort: "title" -%}
 <section class="posts">
+<div class="post-item">
+  <a class="post-link" href="/package-manager-matrix/">Package manager matrix</a>
+  <span class="post-description">Which package managers can install each other?</span>
+</div>
+<div class="post-item">
+  <a class="post-link" href="/data/package-manager-clients.csv">Package manager clients (CSV)</a>
+  <span class="post-description">Dependency resolution, lockfiles, build hooks and manifest formats</span>
+</div>
+<div class="post-item">
+  <a class="post-link" href="/data/package-registries.csv">Package registries (CSV)</a>
+  <span class="post-description">How registries handle namespaces, package review, version retention and mirroring</span>
+</div>
+<div class="post-item">
+  <a class="post-link" href="/package-manager-threat-model/">Package manager threat model</a>
+  <span class="post-description">A checklist for auditing clients and registries</span>
+</div>
 {%- for post in reference_posts -%}
 <div class="post-item">
   <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
@@ -95,6 +111,10 @@ description: Posts about package management, dependency resolution, and software
 
 {%- assign tools_posts = pm_posts | where_exp: "post", "post.tags contains 'tools'" | sort: "title" -%}
 <section class="posts">
+<div class="post-item">
+  <a class="post-link" href="/mindmap/">Software, data and connections</a>
+  <span class="post-description">How data flows between my projects at ecosyste.ms, git-pkgs and Alpha-Omega</span>
+</div>
 {%- for post in tools_posts -%}
 <div class="post-item">
   <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>

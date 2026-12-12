@@ -34,7 +34,7 @@ description: Posts about software supply chain security, threat models, and the 
 }
 </script>
 
-<p>Everything I've written about security, organized by type.</p>
+<p>My writing and tools on software supply chain security.</p>
 
 <nav class="page-chips" aria-label="Sections">
   <a class="page-chip" href="#reference">Reference</a>
@@ -52,6 +52,14 @@ description: Posts about software supply chain security, threat models, and the 
 
 {%- assign reference_posts = sec_posts | where_exp: "post", "post.tags contains 'reference'" | sort: "title" -%}
 <section class="posts">
+<div class="post-item">
+  <a class="post-link" href="/package-manager-threat-model/">Package manager threat model</a>
+  <span class="post-description">A checklist for auditing clients and registries (<a href="/package-manager-threat-model.md">Markdown</a>)</span>
+</div>
+<div class="post-item">
+  <a class="post-link" href="/cwe/">CWE map</a>
+  <span class="post-description">Cumulative counts of CVE records by weakness and publication year (<a href="/cwe/cwe_data.json">JSON</a>)</span>
+</div>
 {%- for post in reference_posts -%}
 <div class="post-item">
   <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
