@@ -33,6 +33,12 @@ raise "Backlinks must be newest first" unless dates == dates.sort.reverse
 related = document.css("aside.related-posts:not(.backlinks) a").map { |link| link["href"] }
 raise "Related posts repeat backlinks" unless (related & urls).empty?
 
+posts = Nokogiri::HTML(File.read(File.join(root, "_site/posts/index.html")))
+mobile = posts.at_css("details.mobile-archives")
+desktop = posts.at_css("aside.posts-sidebar")
+raise "Mobile archives must precede the posts" unless mobile.at_xpath("following-sibling::div[@class='posts-main']")
+raise "Archive links differ between layouts" unless mobile.css("a").map { |a| a["href"] } == desktop.css("a").map { |a| a["href"] }
+
 home = Nokogiri::HTML(File.read(File.join(root, "_site/index.html")))
 recent = home.css("#recent-posts + ul a.post-link").map { |link| link["href"] }
 featured = home.css("#featured-writing + ul a.post-link").map { |link| link["href"] }

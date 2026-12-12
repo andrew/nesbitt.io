@@ -510,6 +510,26 @@ a.factoid:hover strong{
 }*/
 
 
+.navbar{
+  justify-content: flex-start;
+  row-gap: 8px;
+}
+
+.site-links{
+  align-items: center;
+  gap: 16px;
+}
+
+@media (max-width: 575px){
+  .site-links{
+    width: 100%;
+    gap: 12px;
+  }
+  .site-links .nav-item{
+    margin-left: auto;
+  }
+}
+
 .face {
   float: left;
   margin-right: 13px;
@@ -566,6 +586,16 @@ h3:first-of-type{
   margin-top: 20px;
 }
 
+aside.posts-sidebar{
+  display: none;
+}
+
+.mobile-archives summary{
+  padding: 10px 0;
+  color: var(--color-accent);
+  cursor: pointer;
+}
+
 .posts-sidebar ul{
   padding-left: 1.2em;
   margin-top: 0;
@@ -581,6 +611,12 @@ h3:first-of-type{
 }
 
 @media (min-width: 768px){
+  .mobile-archives{
+    display: none;
+  }
+  aside.posts-sidebar{
+    display: block;
+  }
   .posts-layout{
     display: flex;
     align-items: flex-start;

@@ -7,7 +7,28 @@ description: Articles about package management, software supply chain security, 
 
 {%- assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
 
+{%- capture archive_links -%}
+<ul>
+{%- for year in posts_by_year -%}
+  <li>
+    <a href="/{{ year.name }}/">{{ year.name }}</a>
+    {%- assign months_in_year = year.items | group_by_exp: "post", "post.date | date: '%m'" -%}
+    <ul>
+    {%- for month in months_in_year -%}
+      {%- assign month_name = month.items.first.date | date: "%B" -%}
+      <li><a href="/{{ year.name }}/{{ month.name }}/">{{ month_name }}</a> ({{ month.size }})</li>
+    {%- endfor -%}
+    </ul>
+  </li>
+{%- endfor -%}
+</ul>
+{%- endcapture -%}
+
 <div class="posts-layout">
+<details class="posts-sidebar mobile-archives">
+  <summary>Archives</summary>
+  {{ archive_links }}
+</details>
 
 <div class="posts-main">
 {%- for year in posts_by_year -%}
@@ -42,20 +63,7 @@ description: Articles about package management, software supply chain security, 
 
 <aside class="posts-sidebar">
 <h3 id="archives">Archives</h3>
-<ul>
-{%- for year in posts_by_year -%}
-  <li>
-    <a href="/{{ year.name }}/">{{ year.name }}</a>
-    {%- assign months_in_year = year.items | group_by_exp: "post", "post.date | date: '%m'" -%}
-    <ul>
-    {%- for month in months_in_year -%}
-      {%- assign month_name = month.items.first.date | date: "%B" -%}
-      <li><a href="/{{ year.name }}/{{ month.name }}/">{{ month_name }}</a> ({{ month.size }})</li>
-    {%- endfor -%}
-    </ul>
-  </li>
-{%- endfor -%}
-</ul>
+{{ archive_links }}
 </aside>
 
 </div>
