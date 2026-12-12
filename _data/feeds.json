@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T22:25:01Z",
-  "cutoff": "2026-11-11T22:24:57Z",
+  "generated": "2026-12-12T00:48:13Z",
+  "cutoff": "2026-11-12T00:48:09Z",
   "feed_count": 104,
-  "item_count": 287,
+  "item_count": 285,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "published": "2026-12-12T00:36:06Z",
+      "preview": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "published": "2026-12-12T00:11:13Z",
+      "preview": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "8.3.0.12",
+      "url": "https://github.com/NuGet/NuGet.Client/releases/tag/8.3.0.12",
+      "published": "2026-12-12T00:10:01Z",
+      "preview": "Tag 8.3.0.12",
+      "source": "NuGet Client releases",
+      "category": ".NET"
+    },
     {
       "title": "1.21.1",
       "url": "https://github.com/pypa/pipx/releases/tag/1.21.1",
@@ -719,14 +743,6 @@
       "category": ".NET"
     },
     {
-      "title": "4.9.8.1",
-      "url": "https://github.com/NuGet/NuGet.Client/releases/tag/4.9.8.1",
-      "published": "2026-12-09T01:04:54Z",
-      "preview": "NuGet 4.9.8.1",
-      "source": "NuGet Client releases",
-      "category": ".NET"
-    },
-    {
       "title": "4.1.2 Released",
       "url": "https://blog.rubygems.org/2026/12/09/4.1.2-released.html",
       "published": "2026-12-09T00:00:00Z",
@@ -748,22 +764,6 @@
       "published": "2026-12-08T23:43:25Z",
       "preview": "What's Changed graph: keep unused registry aliases out of the lockfile by @aurelioolive in #2219 keychain: keep a keychain file that failed to load by @drawliin in #2210 package-info: only trust truthy integrity values by @ruyadorno in #2299 graph: extract file: tarballs when installing from the lockfile by @drawliin in #2212 infra: build vlt as Debian and Fedora packages by @evert in #2327 cli-sdk: leave updating a packaged vlt to apt or dnf by @evert in #2328 graph: load a linked sibling workspace as the workspace by @drawliin in #2224 release: publish the Debian and Fedora packages to pkg.v",
       "source": "vlt CLI releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Dependabot self-hosted runners will require Docker 23+",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
-      "published": "2026-12-08T22:21:55Z",
-      "preview": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Dependabot alerts now pause on inactive repositories",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
-      "published": "2026-12-08T21:56:45Z",
-      "preview": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
       "category": "JavaScript"
     },
     {
@@ -2300,22 +2300,6 @@
       "published": "2026-11-12T10:00:00Z",
       "preview": "Agents navigate the web by trial and error. @affordances/md gives every Next.js page a Markdown version, generated from what your app already renders.",
       "source": "vlt Blog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Announcing Rust 1.100.0",
-      "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
-      "published": "2026-11-12T00:00:00Z",
-      "preview": "The Rust team is happy to announce a new version of Rust, 1.100.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup , you can get 1.100.0 with: $ rustup update stable If you don't have it already, you can get rustup from the appropriate page on our website, and check out the detailed release notes for 1.100.0 . If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel ( rustup default beta ) or the nightly channel ( rustup default ni",
-      "source": "Rust Blog",
-      "category": "Rust"
-    },
-    {
-      "title": "pnpm 12.20.0",
-      "url": "https://pnpm.io/blog/releases/12.20.0",
-      "published": "2026-11-12T00:00:00Z",
-      "preview": "pnpm 12.20.0 records the specifiers of local directory dependencies in the experimental v13 lockfile and fixes several nodeLinker: hoisted, peer dependency, and overrides bugs. The bundled node-gyp no longer ships the undici version that security scanners flag. Remote resolution and shared build...",
-      "source": "pnpm Blog",
       "category": "JavaScript"
     }
   ]
