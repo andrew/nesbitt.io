@@ -34,10 +34,13 @@ jekyll-archives:
   enabled:
     - year
     - month
+    - tags
   layout: archive
+  slug_mode: default
   permalinks:
     year: '/:year/'
     month: '/:year/:month/'
+    tag: '/tags/:name/'
 
 llmstxt:
   full: true

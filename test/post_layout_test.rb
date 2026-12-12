@@ -49,3 +49,18 @@ index = JSON.parse(File.read(File.join(root, "_site/search.json"))).to_h { |post
 tags = featured.flat_map { |url| index.fetch(url) }
 raise "Unexpected featured post type" if tags.intersect?(%w[weekly announcement satire])
 raise "Too many featured posts on one topic" if tags.tally.values.any? { |count| count > 3 }
+
+document.css("a.post-tag").each do |link|
+  path = link["href"]
+  raise "Expected a static tag archive" unless path.start_with?("/tags/")
+  archive = Nokogiri::HTML(File.read(File.join(root, "_site", path, "index.html")))
+  expected = index.select { |_, labels| labels.include?(link.text) }.keys
+  actual = archive.css("a.post-link").map { |a| a["href"] }
+  raise "Incorrect posts or ordering in #{path}" unless actual == expected
+
+  alternate = archive.at_css('link[type="text/markdown"]')["href"]
+  markdown = File.read(File.join(root, "_site", alternate))
+  expected.each do |url|
+    raise "Missing Markdown link for #{url}" unless markdown.include?(url.sub(/\.html\z/, ".md)"))
+  end
+end

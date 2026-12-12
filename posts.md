@@ -47,7 +47,7 @@ description: Articles about package management, software supply chain security, 
       {%- if post.tags.size > 0 -%}
       <span class="post-tags">
         {%- for tag in post.tags -%}
-        <a href="/search#{{ tag | url_encode }}" class="post-tag">{{ tag }}</a>
+        <a href="/tags/{{ tag | slugify }}/" class="post-tag">{{ tag }}</a>
         {%- endfor -%}
       </span>
       {%- endif -%}

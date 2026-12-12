@@ -1,8 +1,16 @@
-{%- if page.type == "month" -%}
+{%- if page.type == "tag" -%}
+  {%- assign archive_title = page.title | prepend: "Posts tagged " -%}
+  {%- assign archive_label = archive_title -%}
+  {%- assign markdown_url = page.title | slugify | prepend: "/tags/" | append: ".md" | relative_url -%}
+{%- elsif page.type == "month" -%}
   {%- assign archive_title = page.date | date: "%B %Y" -%}
 {%- else -%}
   {%- assign archive_title = page.date | date: "%Y" -%}
 {%- endif -%}
+{%- unless archive_label -%}
+  {%- assign archive_label = archive_title | prepend: "Posts from " -%}
+{%- endunless -%}
+{%- assign archive_description = archive_label | append: " by " | append: site.title | append: "." -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang | default: "en" }}">
   <head>
@@ -18,21 +26,22 @@
 
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Posts from {{ archive_title }} | {{ site.title }}</title>
-    <meta property="og:title" content="Posts from {{ archive_title }}" />
+    <title>{{ archive_label | escape }} | {{ site.title }}</title>
+    <meta property="og:title" content="{{ archive_label | escape }}" />
     <meta property="og:site_name" content="{{ site.title }}" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="{{ page.url | absolute_url }}" />
-    <meta name="description" content="Archive of posts from {{ archive_title }}." />
-    <meta property="og:description" content="Archive of posts from {{ archive_title }}." />
+    <meta name="description" content="{{ archive_description | escape }}" />
+    <meta property="og:description" content="{{ archive_description | escape }}" />
+    {% if markdown_url %}<link rel="alternate" type="text/markdown" href="{{ markdown_url }}">{% endif %}
     <link rel="canonical" href="{{ page.url | absolute_url }}" />
     {%- feed_meta -%}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "Posts from {{ archive_title }}",
-      "description": "Archive of posts from {{ archive_title }}.",
+      "name": {{ archive_label | jsonify }},
+      "description": {{ archive_description | jsonify }},
       "url": "{{ page.url | absolute_url }}",
       "isPartOf": {
         "@type": "Blog",
@@ -76,9 +85,9 @@
       </div>
 
       <main aria-label="Content">
-        <h1>{{ archive_title }}</h1>
+        <h1>{{ archive_title | escape }}</h1>
 
-        <p><a href="/posts/">All posts</a></p>
+        <p><a href="/posts/">All posts</a>{% if markdown_url %} · <a href="{{ markdown_url }}">Markdown</a>{% endif %}</p>
 
         <section class="posts">
           {%- for post in page.posts -%}

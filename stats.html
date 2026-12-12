@@ -111,7 +111,7 @@ title: Stats
   <div class="tag-cloud">
     {% for tag in top_tags %}
     {% assign weight = tag.count | times: 100 | divided_by: tag_max.count %}
-    <a class="tag-cloud-item" style="--weight: {{ weight }}" href="/search/#{{ tag.name | url_encode }}">{{ tag.name }}<span class="tag-cloud-count">{{ tag.count }}</span></a>
+    <a class="tag-cloud-item" style="--weight: {{ weight }}" href="/tags/{{ tag.name | slugify }}/">{{ tag.name }}<span class="tag-cloud-count">{{ tag.count }}</span></a>
     {% endfor %}
   </div>
 
