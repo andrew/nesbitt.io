@@ -6,27 +6,7 @@ description: Andrew Nesbitt is a package management and open source metadata exp
 raw_markdown: true
 ---
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "mainEntity": {
-    "@type": "Person",
-    "name": "Andrew Nesbitt",
-    "url": "{{ site.url }}",
-    "image": "{{ site.url }}/face.jpg",
-    "jobTitle": "Software Engineer",
-    "description": "{{ page.description }}",
-    "knowsAbout": ["Package Management", "Open Source", "Software Supply Chain", "Ruby"],
-    "sameAs": [
-      "https://github.com/andrew",
-      "https://mastodon.social/@andrewnez",
-      "https://bsky.app/profile/andrewnez.bsky.social",
-      "https://twitter.com/teabass"
-    ]
-  }
-}
-</script>
+{% include profile.html %}
 
 I'm Andrew Nesbitt. I've spent the last decade thinking about package management.
 

@@ -53,6 +53,17 @@ raise "Mobile archives must precede the posts" unless mobile.at_xpath("following
 raise "Archive links differ between layouts" unless mobile.css("a").map { |a| a["href"] } == desktop.css("a").map { |a| a["href"] }
 
 home = Nokogiri::HTML(File.read(File.join(root, "_site/index.html")))
+about = Nokogiri::HTML(File.read(File.join(root, "_site/about/index.html")))
+profiles = [home, about].map do |page|
+  records = page.css('script[type="application/ld+json"]').map { |script| JSON.parse(script.text) }
+  records.find { |record| record["@type"] == "ProfilePage" }.fetch("mainEntity")
+end
+raise "Home and About describe different authors" unless profiles.first == profiles.last
+author = JSON.parse(document.at_css('script[type="application/ld+json"]').text).fetch("author")
+%w[@id @type name url].each do |field|
+  raise "Article author differs from profile on #{field}" unless author.fetch(field) == profiles.first.fetch(field)
+end
+
 recent = home.css("#recent-posts + ul a.post-link").map { |link| link["href"] }
 featured = home.css("#featured-writing + ul a.post-link").map { |link| link["href"] }
 raise "Featured writing repeats recent posts" unless (featured & recent).empty?

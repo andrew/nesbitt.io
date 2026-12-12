@@ -1,0 +1,23 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ site.author.id | jsonify }},
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ site.author.url | jsonify }},
+    "image": {{ "/face.jpg" | absolute_url | jsonify }},
+    "jobTitle": "Software Engineer",
+    "description": {{ site.description | jsonify }},
+    "knowsAbout": ["Package Management", "Open Source", "Software Supply Chain", "Ruby"],
+    "sameAs": [
+      "https://github.com/andrew",
+      "https://mastodon.social/@andrewnez",
+      "https://bsky.app/profile/andrewnez.bsky.social",
+      "https://twitter.com/teabass"
+    ]
+  }
+}
+</script>

@@ -10,6 +10,7 @@ description: Posts about package management, dependency resolution, and software
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
+  "author": { "@id": {{ site.author.id | jsonify }} },
   "name": "{{ page.title }}",
   "description": "{{ page.description }}",
   "url": "{{ page.url | absolute_url }}",

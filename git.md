@@ -10,6 +10,7 @@ description: Posts about git internals, extensions, and tools built on git.
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
+  "author": { "@id": {{ site.author.id | jsonify }} },
   "name": "{{ page.title }}",
   "description": "{{ page.description }}",
   "url": "{{ page.url | absolute_url }}",
