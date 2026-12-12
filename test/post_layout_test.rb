@@ -20,6 +20,19 @@ raise "Post tagline must follow the title" unless title_index < tagline_index
 raise "Post tagline must precede the metadata" unless tagline_index < meta_index
 raise "Post date must precede the tags" unless date_index < tags_index
 
+backlinks = document.css("article.post aside.backlinks a.related-title")
+urls = backlinks.map { |link| link["href"] }
+source = "/2026/09/15/shadowing-the-standard-library.html"
+raise "Missing backlink to a post that cites this article" unless urls.include?(source)
+source_page = Nokogiri::HTML(File.read(File.join(root, "_site", source)))
+description = source_page.at_css("meta[name='description']")["content"]
+backlink = backlinks.find { |link| link["href"] == source }
+raise "Backlink description does not match the source" unless backlink.parent.at_css(".related-desc")&.text == description
+dates = document.css("aside.backlinks time").map { |time| time["datetime"] }
+raise "Backlinks must be newest first" unless dates == dates.sort.reverse
+related = document.css("aside.related-posts:not(.backlinks) a").map { |link| link["href"] }
+raise "Related posts repeat backlinks" unless (related & urls).empty?
+
 home = Nokogiri::HTML(File.read(File.join(root, "_site/index.html")))
 recent = home.css("#recent-posts + ul a.post-link").map { |link| link["href"] }
 featured = home.css("#featured-writing + ul a.post-link").map { |link| link["href"] }
