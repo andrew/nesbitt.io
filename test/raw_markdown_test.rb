@@ -1,3 +1,6 @@
+require "json"
+require "uri"
+
 root = File.expand_path("..", __dir__)
 
 pages = {
@@ -44,3 +47,18 @@ end
 
 home = File.read(File.join(root, "_site/index.html"))
 raise "footer is missing the llms.txt link" unless home.include?(%(<a href="/llms.txt">llms.txt</a>))
+
+site = File.join(root, "_site")
+index = File.read(File.join(site, "llms.txt"))
+directory, articles = index.split("\n## Posts\n", 2)
+raise "Missing full text link" unless directory.include?("/llms-full.txt)")
+links = index.lines.grep(/^- /).map do |line|
+  url = URI.parse(line.match(/\]\(([^)]+)\)/)[1])
+  raise "Expected an absolute URL for #{line}" unless url.host
+  path = File.join(site, url.path)
+  path = File.join(path, "index.html") if url.path.end_with?("/")
+  raise "Missing llms.txt target #{url}" unless File.file?(path)
+  url.path
+end
+expected = JSON.parse(File.read(File.join(site, "search.json"))).map { |post| post["url"].sub(/\.html\z/, ".md") }
+raise "Expected every Markdown post newest first" unless articles && links.last(expected.size) == expected

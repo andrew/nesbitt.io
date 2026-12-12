@@ -35,6 +35,7 @@
     <meta property="og:description" content="{{ archive_description | escape }}" />
     {% if markdown_url %}<link rel="alternate" type="text/markdown" href="{{ markdown_url }}">{% endif %}
     <link rel="canonical" href="{{ page.url | absolute_url }}" />
+    <link rel="describedby" href="{{ '/llms.txt' | relative_url }}">
     {%- feed_meta -%}
     <script type="application/ld+json">
     {

@@ -1,0 +1,40 @@
+# {{ site.title }}
+
+> I write about package management and Git. I build Ecosyste.ms, an open dataset of packages, repositories and dependencies.
+
+## About and projects
+
+- [About Andrew Nesbitt]({{ "/about.md" | absolute_url }})
+- [Open source projects]({{ "/projects/" | absolute_url }})
+- [Map of projects and datasets]({{ "/mindmap/" | absolute_url }})
+
+## Writing by topic
+
+- [Package managers]({{ "/package-managers/" | absolute_url }})
+- [Git]({{ "/git/" | absolute_url }})
+- [Software supply chain security]({{ "/security/" | absolute_url }})
+- [Reference articles]({{ "/tags/reference.md" | absolute_url }})
+- [Most referenced posts]({{ "/most-referenced/" | absolute_url }})
+- [Full text of all posts in Markdown]({{ "/llms-full.txt" | absolute_url }})
+
+## Tools and datasets
+
+- [Package manager matrix]({{ "/package-manager-matrix/" | absolute_url }})
+- [Package manager threat model]({{ "/package-manager-threat-model.md" | absolute_url }})
+- [Package manager clients (CSV)]({{ "/data/package-manager-clients.csv" | absolute_url }})
+- [Package registries (CSV)]({{ "/data/package-registries.csv" | absolute_url }})
+- [CVE counts by weakness and publication year (JSON)]({{ "/cwe/cwe_data.json" | absolute_url }})
+
+## Weekly roundups and feeds
+
+- [Recent posts (Atom)]({{ "/feed.xml" | absolute_url }})
+- [This Week in Package Management]({{ "/twipm/" | absolute_url }})
+- [Package management roundup (Atom)]({{ "/feed/by_tag/twipm.xml" | absolute_url }})
+- [This Week in Source Control]({{ "/twisc/" | absolute_url }})
+- [Source control roundup (Atom)]({{ "/feed/by_tag/twisc.xml" | absolute_url }})
+
+## Posts
+
+{% for post in site.posts -%}
+- [{{ post.title }}]({{ post.url | replace: ".html", ".md" | absolute_url }}): {{ post.date | date: "%Y-%m-%d" }}{% if post.description %}. {{ post.description | strip_newlines }}{% endif %}{% if post.tags.size > 0 %} ({{ post.tags | join: ", " }}){% endif %}
+{% endfor -%}

@@ -25,6 +25,7 @@
     <link type="application/atom+xml" rel="alternate" href="{{ "/feed/by_tag/" | append: page.feed_tag | append: ".xml" | absolute_url }}" title="{{ page.title | escape }}" />
     {%- endif -%}
     {% llms_markdown_link %}
+    <link rel="describedby" href="{{ '/llms.txt' | relative_url }}">
     {% standard_site_links %}
 
   </head>
