@@ -79,3 +79,55 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+
+  announce:
+    needs: deploy
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - uses: ruby/setup-ruby@dded702b094698505298fa97dd589e6cd7f0db38 # v1.347.0
+        with:
+          bundler-cache: true
+
+      - name: Load announcement history
+        id: history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git init -b announcements "$RUNNER_TEMP/history"
+          cd "$RUNNER_TEMP/history"
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          ref=$(git ls-remote "$remote" refs/heads/announcements)
+          if [[ -n "$ref" ]]; then
+            git fetch --depth=1 "$remote" refs/heads/announcements
+            git checkout -B announcements FETCH_HEAD
+            test -s posts.json
+          fi
+
+      - name: Announce published posts
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          MASTODON_ACCESS_TOKEN: ${{ secrets.MASTODON_ACCESS_TOKEN }}
+        run: bundle exec ruby _social/announce.rb --publish "$RUNNER_TEMP/history/posts.json"
+
+      - name: Save successful announcements even if one network failed
+        if: always() && steps.history.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/history"
+          test -s posts.json
+          git add posts.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email 'github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Record blog announcements'
+            git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/announcements
+          fi
