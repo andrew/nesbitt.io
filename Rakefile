@@ -486,6 +486,7 @@ desc "Build the site and check workflows"
 task :test do
   sh "bundle exec jekyll build"
   sh "bundle exec ruby test/post_layout_test.rb"
+  sh "node test/search_test.mjs"
   sh "bundle exec ruby test/raw_markdown_test.rb"
   sh "bundle exec ruby test/feed_fetch_test.rb"
   sh "bundle exec ruby test/hn_test.rb"

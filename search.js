@@ -1,70 +1,94 @@
-document.addEventListener('DOMContentLoaded', function() {
-  var input = document.getElementById('search-input');
-  var results = document.getElementById('search-results');
-  var posts = [];
-  var postsRequest;
+document.addEventListener('DOMContentLoaded', () => {
+  const input = document.getElementById('search-input');
+  const results = document.getElementById('search-results');
+  const count = document.getElementById('search-count');
+  let index;
+  let revision = 0;
 
   if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     input.focus();
   }
 
-  function loadPosts() {
-    if (!postsRequest) {
-      postsRequest = fetch('/search.json')
-        .then(function(response) { return response.json(); })
-        .then(function(data) { posts = data; });
-    }
-
-    return postsRequest;
+  function tokens(text) {
+    return text.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
   }
 
-  function search() {
-    var query = input.value.toLowerCase().trim();
+  async function search() {
+    const query = input.value.trim().toLowerCase();
+    const request = ++revision;
+    const terms = tokens(query);
+    results.replaceChildren();
+    count.textContent = '';
+    if (query.length < 2 || !terms.length) return;
 
-    if (query.length < 2) {
-      results.innerHTML = '';
+    count.textContent = 'Searching…';
+    index ||= fetch('/search-index.json').then(response => {
+      if (!response.ok) throw new Error(response.status);
+      return response.json();
+    });
+
+    let data;
+    try {
+      data = await index;
+    } catch {
+      index = null;
+      if (request !== revision) return;
+      count.textContent = 'Could not load the search index. Please try again.';
       return;
     }
+    if (request !== revision) return;
 
-    loadPosts().then(function() {
-      if (input.value.toLowerCase().trim() !== query) return;
-
-      var matches = posts.filter(function(post) {
-        return post.title.toLowerCase().includes(query) ||
-               post.excerpt.toLowerCase().includes(query) ||
-               post.tags.some(function(tag) { return tag.toLowerCase().includes(query); });
-      });
-
-      if (matches.length === 0) {
-        results.innerHTML = '<p>No results found.</p>';
-        return;
+    const prefix = terms.at(-1).length >= 4 ? terms.at(-1) : null;
+    const lists = terms.map(term => new Set(Object.hasOwn(data.words, term) ? data.words[term] : []));
+    if (prefix) {
+      const last = lists.at(-1);
+      for (const word of Object.keys(data.words)) {
+        if (word.startsWith(prefix)) {
+          for (const id of data.words[word]) last.add(id);
+        }
       }
-
-      var html = '<ul class="post-list">';
-      matches.forEach(function(post) {
-        html += '<li>';
-        html += '<span class="post-meta">' + post.date + '</span> ';
-        html += '<a href="' + post.url + '">' + post.title + '</a>';
-        html += '</li>';
-      });
-      html += '</ul>';
-
-      results.innerHTML = html;
+    }
+    const matches = [];
+    data.posts.forEach((post, id) => {
+      const tag = post.tags.some(tag => tag.toLowerCase() === query);
+      const title = tokens(post.title);
+      const inTitle = terms.every((term, i) => i === terms.length - 1 && prefix
+        ? title.some(word => word.startsWith(prefix))
+        : title.includes(term));
+      if (tag || inTitle || lists.every(list => list.has(id))) {
+        matches.push({ post, score: Number(tag) * 2 + Number(inTitle) });
+      }
+    });
+    matches.sort((a, b) => b.score - a.score);
+    count.textContent = matches.length === 1 ? '1 result' : matches.length + ' results';
+    matches.forEach(({ post }) => {
+      const item = document.createElement('li');
+      const date = document.createElement('span');
+      date.className = 'post-meta';
+      date.textContent = post.date;
+      const link = document.createElement('a');
+      link.href = post.url;
+      link.textContent = post.title;
+      item.append(date, ' ', link);
+      results.append(item);
     });
   }
 
-  input.addEventListener('input', search);
-
-  document.querySelectorAll('.search-tag').forEach(function(tag) {
-    tag.addEventListener('click', function(e) {
-      e.preventDefault();
-      input.value = this.dataset.tag;
-      search();
-    });
+  input.addEventListener('input', () => {
+    const query = input.value.trim();
+    history.replaceState(null, '', location.pathname + location.search + (query ? '#' + encodeURIComponent(query) : ''));
+    search();
   });
 
-  if (window.location.hash) {
-    input.value = decodeURIComponent(window.location.hash.slice(1));
+  function restore() {
+    const hash = location.hash.slice(1).replaceAll('+', ' ');
+    try {
+      input.value = decodeURIComponent(hash);
+    } catch {
+      input.value = hash;
+    }
     search();
   }
+  window.addEventListener('hashchange', restore);
+  restore();
 });

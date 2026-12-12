@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{{ site.posts | search_index | jsonify }}
