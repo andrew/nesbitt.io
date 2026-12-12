@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12T18:28:24Z",
-  "cutoff": "2026-11-12T18:28:13Z",
+  "generated": "2026-12-12T19:23:22Z",
+  "cutoff": "2026-11-12T19:23:18Z",
   "feed_count": 104,
-  "item_count": 280,
+  "item_count": 281,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.30.9",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.30.9",
+      "published": "2026-12-12T19:10:56Z",
+      "preview": "45.30.9 (2026-12-12) Build System deps: update dependency simple-git to v4.2.0 (main) ( #48896 ) ( 924c835 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "45.30.8",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.30.8",
+      "published": "2026-12-12T18:46:56Z",
+      "preview": "45.30.8 (2026-12-12) Build System deps: update dependency cronstrue to v3.64.0 (main) ( #48895 ) ( 0b45565 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "1.21.2",
       "url": "https://github.com/pypa/pipx/releases/tag/1.21.2",
@@ -367,28 +383,12 @@
       "category": "System"
     },
     {
-      "title": "45.29.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.29.1",
-      "published": "2026-12-11T12:48:41Z",
-      "preview": "45.29.1 (2026-12-11) Build System deps: update dependency git-url-parse to v16.1.1 (main) ( #48846 ) ( a8f090e )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
       "title": "swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
       "published": "2026-12-11T12:28:56Z",
       "preview": "Tag build swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a",
       "source": "Swift Package Manager releases",
       "category": "Registries"
-    },
-    {
-      "title": "45.29.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.29.0",
-      "published": "2026-12-11T12:24:20Z",
-      "preview": "45.29.0 (2026-12-11) Features manager/gitlabci: support digest pinning and updating for components ( #48647 ) ( 7453353 ) manager/julia: update Manifest.toml ( #47788 ) ( 33615cb ), closes #48544 Bug Fixes datasource/docker: keep fetched Docker Hub tags when a later page fails ( #47458 ) ( ad157cb ) datasource/go: look up package paths in the module that provides them ( #48659 ) ( 54831fe ) manager/apm: keep apm install from running frozen ( #48403 ) ( 4d5b407 ) workers/branch: keep artifact deletion before re-adding the same… ( #47834 ) ( 76b2b78 ) Miscellaneous Chores deps: update dependency",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "3.10.3",
@@ -1349,6 +1349,14 @@
       "preview": "What's Changed OpenBSD: Use getexecpath(3) when available in get_exe_path_of_current_process() by c2qd in #2161 x-add-version: Remove the \"version tree shortcut\" by Billy O'Neal (@BillyONeal) in #2169 Write a BOM to the z-applocal tlog by Koi (@ck0i) in #2179 Add end-to-end coverage for MSBuild install property forwarding by Billy O'Neal (@BillyONeal) in #2158 Avoid listing installed packages for no-op manifest installs by Osyotr (@Osyotr) in #2180 Fix test-features cascade suggestion catch-22 by Billy O'Neal (@BillyONeal) in #2181 test-features: add --[no-]enforce-cascades by Billy O'Neal (@B",
       "source": "vcpkg releases",
       "category": "C/C++"
+    },
+    {
+      "title": "v2.16.0",
+      "url": "https://github.com/goharbor/harbor/releases/tag/v2.16.0",
+      "published": "2026-12-01T06:19:37Z",
+      "preview": "Known Issue Harbor fails to create replication policy when the upstream is Harbor and username password is empty #24508 What's Changed Exciting New Features 🎉 Update artifact_accessory to add source column to identify accessory by @stonezdj in #23144 feat: replace redis with valkey as cache backend by @chlins in #23157 Full Multi-Architecture Enablement for Harbor (amd64 + arm64) by @ranimandepudi in #22311 Add ListReferrers API to registry client and update parseScopes by @stonezdj in #23170 Proxy the referrer API to upstream registry with paging and local merge by @stonezdj in #23237 feat(ui",
+      "source": "Harbor releases",
+      "category": "Containers"
     },
     {
       "title": "ty 1.0",
