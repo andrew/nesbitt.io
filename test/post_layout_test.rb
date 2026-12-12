@@ -1,5 +1,6 @@
 require "nokogiri"
 require "json"
+require "time"
 
 root = File.expand_path("..", __dir__)
 post_path = File.join(root, "_site/2026/08/25/hardening-the-override-flag.html")
@@ -19,6 +20,18 @@ raise "Post tagline does not match post description" unless elements[tagline_ind
 raise "Post tagline must follow the title" unless title_index < tagline_index
 raise "Post tagline must precede the metadata" unless tagline_index < meta_index
 raise "Post date must precede the tags" unless date_index < tags_index
+
+if File.exist?(File.join(root, ".git")) && `git rev-parse --is-shallow-repository`.strip == "false"
+  papers = Nokogiri::HTML(File.read(File.join(root, "_site/2025/11/13/package-management-papers.html")))
+  metadata = JSON.parse(papers.at_css('script[type="application/ld+json"]').text)
+  dataset_date = Time.iso8601(`git log -1 --format=%cI -- _data/package_management_papers.yml`.strip)
+  modified = Time.iso8601(metadata.fetch("dateModified"))
+  raise "Papers page predates its dataset" if modified < dataset_date
+  raise "Publication date changed with dataset" unless metadata.fetch("datePublished").start_with?("2025-11-13")
+  sitemap = Nokogiri::XML(File.read(File.join(root, "_site/sitemap.xml"))).remove_namespaces!
+  entry = sitemap.at_xpath("//url[loc='#{metadata.fetch("url")}']")
+  raise "Sitemap disagrees with article metadata" unless Time.iso8601(entry.at_xpath("lastmod").text) == modified
+end
 
 backlinks = document.css("article.post aside.backlinks a.related-title")
 urls = backlinks.map { |link| link["href"] }
