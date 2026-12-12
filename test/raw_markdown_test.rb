@@ -1,4 +1,5 @@
 require "json"
+require "nokogiri"
 require "uri"
 
 root = File.expand_path("..", __dir__)
@@ -43,6 +44,15 @@ posts.each do |slug, (h1, body_marker)|
 
   html = File.read(File.join(root, "_site/#{slug}.html"))
   raise "#{slug} footer is missing the Markdown link" unless html.include?(%(<a href="/#{slug}.md">Markdown</a>))
+
+  document = Nokogiri::HTML(html)
+  article = JSON.parse(document.at_css('script[type="application/ld+json"]').text)
+  metadata = File.read(File.join(root, "_site/#{slug}.md")).split("\n\n", 3)[1]
+  tags = document.css("a.post-tag").map(&:text)
+  raise "#{slug} publication date mismatch" unless metadata.include?("Published: #{article.fetch('datePublished')}")
+  raise "#{slug} modification date mismatch" unless metadata.include?("Modified: #{article.fetch('dateModified')}")
+  raise "#{slug} tag mismatch" unless metadata.include?("Tags: #{tags.join(', ')}")
+  raise "#{slug} canonical URL mismatch" unless metadata.include?(document.at_css('link[rel="canonical"]')["href"])
 end
 
 home = File.read(File.join(root, "_site/index.html"))
