@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-13T13:23:52Z",
-  "cutoff": "2026-11-13T13:23:47Z",
+  "generated": "2026-12-13T21:24:00Z",
+  "cutoff": "2026-11-13T21:23:55Z",
   "feed_count": 104,
-  "item_count": 273,
+  "item_count": 274,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.32.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.32.3",
+      "published": "2026-12-13T20:45:01Z",
+      "preview": "45.32.3 (2026-12-13) Miscellaneous Chores deps: update dependency knip to v6.53.0 (main) ( #48913 ) ( 03aeb7a ) deps: update dependency lint-staged to v17.7.0 (main) ( #48911 ) ( 3b16665 ) Build System deps: update dependency simple-git to v4.2.1 (main) ( #48915 ) ( b812788 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "2.36.1",
+      "url": "https://github.com/NixOS/nix/releases/tag/2.36.1",
+      "published": "2026-12-13T20:36:50Z",
+      "preview": "Tagging release 2.36.1",
+      "source": "Nix releases",
+      "category": "System"
+    },
     {
       "title": "swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-11-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-11-a",
@@ -133,14 +149,6 @@
       "preview": "Bug fixes Ignore leading and trailing whitespace in PIPX_FETCH_PYTHON . A blank value selects the default policy, never ( #2752 ) by @qianeric-backup and @gaborbernat . Sort cached builds by name in both text and JSON output from pipx interpreter list ( #2754 ) by @abhi06032005 and @gaborbernat . pipx interpreter prune now reports builds it cannot remove and exits with code 1 ( #2755 ) by @abhi06032005 and @gaborbernat . pipx list now shows installed environments and marks their apps as missing when PIPX_BIN_DIR points to a file ( #2753 ) by @qianeric-backup and @gaborbernat . pipx continues w",
       "source": "pipx releases",
       "category": "Python"
-    },
-    {
-      "title": "45.30.7",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.30.7",
-      "published": "2026-12-12T16:26:24Z",
-      "preview": "45.30.7 (2026-12-12) Miscellaneous Chores deps: update dependency knip to v6.52.0 (main) ( #48889 ) ( c866c2a ) Build System deps: update dependency cronstrue to v3.63.0 (main) ( #48893 ) ( 8c62ec0 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "swift-DEVELOPMENT-SNAPSHOT-2026-12-11-a",
