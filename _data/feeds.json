@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-13T10:24:54Z",
-  "cutoff": "2026-11-13T10:24:49Z",
+  "generated": "2026-12-13T12:32:02Z",
+  "cutoff": "2026-11-13T12:31:57Z",
   "feed_count": 104,
-  "item_count": 276,
+  "item_count": 275,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-11-a",
+      "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-11-a",
+      "published": "2026-12-13T12:06:52Z",
+      "preview": "Tag build swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-11-a",
+      "source": "Swift Package Manager releases",
+      "category": "Registries"
+    },
     {
       "title": "45.32.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.32.2",
@@ -1101,14 +1109,6 @@
       "preview": "Bug fixes Refuse to run an existing POSIX environment's interpreter during maintenance when another account can change it ( #2701 ) by @gaborbernat . ( #2540 ) Keep a package's recorded URL or local source during pipx install --upgrade NAME ( #2689 ) by @gaborbernat . ( #2541 ) Check the wheel record's digest before exposing console scripts from a package's entry-point metadata ( #2697 ) by @gaborbernat . ( #2544 ) Restore the previous environment when a forced install fails after changing it ( #2682 ) by @gaborbernat . ( #2547 ) Restore injected packages, pins, and exposed apps when an instal",
       "source": "pipx releases",
       "category": "Python"
-    },
-    {
-      "title": "swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
-      "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
-      "published": "2026-12-06T09:57:01Z",
-      "preview": "Tag build swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a",
-      "source": "Swift Package Manager releases",
-      "category": "Registries"
     },
     {
       "title": "0.13.13",
@@ -2221,14 +2221,6 @@
       "preview": "1.57.0 Engine API specification moves to OpenAPI 3.2 Warning The Engine API specification now uses OpenAPI 3.2 as its source format, in api/openapi.yaml . A Swagger 2.0 specification generated from it is still published for existing tooling, in api/swagger.yaml . For the transition, this release also includes a Swagger 2.0 copy pinned to API v1.57, in api/docs/v1.57-swagger.yaml . Future API versions won't get a per-version Swagger 2.0 copy, so update tooling that depends on these files to use the OpenAPI 3.2 specifications. moby/moby#53630 Changelog GET /events : Container die events now incl",
       "source": "Docker Engine releases",
       "category": "Containers"
-    },
-    {
-      "title": "vlt v1.8.0: installs with no setup and simpler registry resolution",
-      "url": "https://vlt.io/blog/vlt-1-8",
-      "published": "2026-11-13T12:00:00Z",
-      "preview": "vlt v1.8.0 installs packages with no setup, through a built-in public npm mirror, and resolves dependencies that have no registry prefix from your own configuration.",
-      "source": "vlt Blog",
-      "category": "JavaScript"
     }
   ]
 }
