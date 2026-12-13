@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12T22:24:04Z",
-  "cutoff": "2026-11-12T22:23:59Z",
+  "generated": "2026-12-13T00:52:30Z",
+  "cutoff": "2026-11-13T00:52:25Z",
   "feed_count": 104,
-  "item_count": 279,
+  "item_count": 276,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.30.10",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.30.10",
+      "published": "2026-12-13T00:48:44Z",
+      "preview": "45.30.10 (2026-12-13) Bug Fixes deps: update renovate-base-image to v14.9.6 (main) ( #48899 ) ( 7bd1dde ) Build System deps: update dependency croner to v11.1.0 (main) ( #48900 ) ( f0a54b8 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
@@ -365,14 +373,6 @@
       "preview": "image proxy 0.0.4-dev",
       "source": "pub.dev releases",
       "category": "Registries"
-    },
-    {
-      "title": "45.30.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.30.0",
-      "published": "2026-12-11T16:15:00Z",
-      "preview": "45.30.0 (2026-12-11) Features manager/maven-wrapper: gate ./mvnw behind allowedUnsafeExecutions ( #48854 ) ( 5a75312 ) Miscellaneous Chores deps: update dependency @containerbase/semantic-release-pnpm to v1.4.5 (main) ( #48852 ) ( b0b1bb9 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "pnpm 13 Alpha 0",
@@ -2228,30 +2228,6 @@
       "published": "2026-11-13T12:00:00Z",
       "preview": "vlt v1.8.0 installs packages with no setup, through a built-in public npm mirror, and resolves dependencies that have no registry prefix from your own configuration.",
       "source": "vlt Blog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "v1.8.0",
-      "url": "https://github.com/vltpkg/vltpkg/releases/tag/v1.8.0",
-      "published": "2026-11-13T00:40:56Z",
-      "preview": "What's Changed negotiate markdown with @affordances/md by @ejkorol in #2110 docs: add upstream npm mirror by @ErickWendel in #2111 cli-sdk: use public npm mirror by default by @ruyadorno in #2117 graph: resolve unprefixed dependencies as npm by @ruyadorno in #2118 release: set version to 1.8.0 by @ruyadorno in #2137 Release v1.8.0 by @vltops in #2112 New Contributors @ErickWendel made their first contribution in #2111 Full Changelog : v1.7.0...v1.8.0",
-      "source": "vlt CLI releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "pnpm 11.28.12",
-      "url": "https://pnpm.io/blog/releases/11.28.12",
-      "published": "2026-11-13T00:00:00Z",
-      "preview": "pnpm 11.28.12 fixes many peer dependency, pnpm deploy, frozen-lockfile, and nodeLinker: hoisted bugs. It also includes a security fix. A ${VAR} placeholder in a repository's registry URL now fails the command, so pnpm no longer sends those requests to another registry. The bundled node-gyp no...",
-      "source": "pnpm Blog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "pnpm 12.21.0",
-      "url": "https://pnpm.io/blog/releases/12.21.0",
-      "published": "2026-11-13T00:00:00Z",
-      "preview": "pnpm 12.21.0 lets pnpm store add prepare tarball and git dependencies for offline installs. It also makes repeated installs keep their peer dependency choices and fixes several lockfile.format: v13, nodeLinker: hoisted, and pnpm deploy failures. If a pnpr server refuses a setting, pnpm now...",
-      "source": "pnpm Blog",
       "category": "JavaScript"
     }
   ]
