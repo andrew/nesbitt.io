@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T10:26:49Z",
-  "cutoff": "2026-11-14T10:26:44Z",
+  "generated": "2026-12-14T12:35:33Z",
+  "cutoff": "2026-11-14T12:35:27Z",
   "feed_count": 104,
   "item_count": 272,
   "categories": [
@@ -23,20 +23,44 @@
   ],
   "items": [
     {
+      "title": "45.34.2",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.34.2",
+      "published": "2026-12-14T12:28:09Z",
+      "preview": "45.34.2 (2026-12-14) Bug Fixes docker: exec node from the renovate wrapper ( #48937 ) ( 3b5e071 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-14T12:10:22Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
+    {
+      "title": "45.34.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.34.1",
+      "published": "2026-12-14T11:57:44Z",
+      "preview": "45.34.1 (2026-12-14) Bug Fixes gradle: correct handling of dependency triples when version is missing ( #48771 ) ( 6d28343 ) manager/gradle: resolve interpolated plugin ID in id \"...\" version \"...\" form ( #48731 ) ( abaa599 ) manager/mix: pass git credentials to mix for git dependencies ( #48734 ) ( 9d9c1fa ) Miscellaneous Chores deps: update linters to v1.97.0 (main) ( #48935 ) ( d0cf9ca )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "v2026.12.8: Skills for whole repositories and git:: sources, apt/dnf/pacman prune, and smarter monorepo task selection",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.8",
+      "published": "2026-12-14T11:49:23Z",
+      "preview": "Declared skills can now follow a whole repository directory, come from any git server, and be limited to particular agent directories. Monorepo tasks can track upstream workspace code and are selected more accurately by --affected . mise bootstrap packages prune now supports apt, dnf, pacman and AUR. This release also fixes a runaway-process bug with an overridden MISE_DATA_DIR , stops publishing test-signed Windows binaries that slowed every launch, and fixes several Rust, Python, aqua and lockfile problems. Highlights Skills (experimental): use one [skills] entry for a whole directory, add e",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
       "title": "45.34.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.34.0",
       "published": "2026-12-14T10:02:04Z",
       "preview": "45.34.0 (2026-12-14) Features deps: update renovate-base-image to v14.12.0 (main) ( #48930 ) ( 0058dd3 ) Build System deps: update dependency node-html-parser to v9.0.15 (main) ( #48929 ) ( 71c135a )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v2026.12.8",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.8",
-      "published": "2026-12-14T09:32:00Z",
-      "preview": "(aqua) add platform URL fallback, and Windows aws-cli and kiro-…",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "45.33.0",
@@ -143,14 +167,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-14T01:04:52Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
-    },
-    {
       "title": "45.32.4",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.32.4",
       "published": "2026-12-13T22:55:18Z",
@@ -203,22 +219,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.32.0",
       "published": "2026-12-13T06:49:16Z",
       "preview": "45.32.0 (2026-12-13) Features deps: update renovate-base-image to v14.11.0 (main) ( #48906 ) ( 2fd9489 ) Bug Fixes deps: update renovate-base-image to v14.11.1 (main) ( #48907 ) ( 965f198 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.31.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.31.0",
-      "published": "2026-12-13T03:52:42Z",
-      "preview": "45.31.0 (2026-12-13) Features deps: update renovate-base-image to v14.10.0 (main) ( #48905 ) ( d0de567 ) Miscellaneous Chores deps: update dependency tsrs to v7.1.0-rc.1 (main) ( #48904 ) ( d242a7a )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.30.12",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.30.12",
-      "published": "2026-12-13T02:46:50Z",
-      "preview": "45.30.12 (2026-12-13) Bug Fixes deps: update renovate-base-image to v14.9.8 (main) ( #48903 ) ( cf42634 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
