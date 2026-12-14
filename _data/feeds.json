@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-14T13:28:38Z",
-  "cutoff": "2026-11-14T13:28:32Z",
+  "generated": "2026-12-14T14:29:21Z",
+  "cutoff": "2026-11-14T14:29:15Z",
   "feed_count": 104,
-  "item_count": 272,
+  "item_count": 273,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,12 +23,28 @@
   ],
   "items": [
     {
+      "title": "20261214t141600-all",
+      "url": "https://github.com/dart-lang/pub-dev/releases/tag/20261214t141600-all",
+      "published": "2026-12-14T14:16:55Z",
+      "preview": "Deployment at 2026-12-14T14:16:54.701813Z.",
+      "source": "pub.dev releases",
+      "category": "Registries"
+    },
+    {
       "title": "45.34.3",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.34.3",
       "published": "2026-12-14T13:19:33Z",
       "preview": "45.34.3 (2026-12-14) Bug Fixes deps: update renovate-base-image to v14.12.1 (main) ( #48938 ) ( 8db8bc1 ) Tests dependency-dashboard: cover categories with multiple base branches ( #48194 ) ( 8b31099 ), closes #47920",
       "source": "Renovate releases",
       "category": "Infrastructure"
+    },
+    {
+      "title": "pixi-build-ros-v0.8.2",
+      "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-ros-v0.8.2",
+      "published": "2026-12-14T13:07:40Z",
+      "preview": "chore(release): bump backend versions ( #7708 )",
+      "source": "pixi releases",
+      "category": "Multi-language"
     },
     {
       "title": "45.34.2",
@@ -173,6 +189,14 @@
       "preview": "45.32.5 (2026-12-14) Bug Fixes deps: update renovate-base-image to v14.11.3 (main) ( #48922 ) ( d94a821 ) Documentation update references to python to d7b6a37 (main) ( #48919 ) ( 19a4774 ) update references to renovatebot/github-action to v48.0.2 (main) ( #48920 ) ( 86f1326 ) update references to renovatebot/github-action to v48.0.3 (main) ( #48921 ) ( befd7df ) Miscellaneous Chores deps: update dependency tar to v8.1.4 (main) ( #48918 ) ( 02a293a )",
       "source": "Renovate releases",
       "category": "Infrastructure"
+    },
+    {
+      "title": "The State of PHP 2026 Survey Results are In",
+      "url": "https://thephp.foundation/blog/2026/12/14/the-state-of-php-2026-results-are-in/",
+      "published": "2026-12-14T00:00:00Z",
+      "preview": "The PHP Foundation exists to support, advance, and develop the PHP language. Doing that well starts with knowing how people use PHP, what their pain points are, and what they need from it. Earlier this year, we launched the State of PHP 2026 survey together with JetBrains . The community helped shape the survey questionnaire too . Between June and October 2026, around 6,500 respondents took part in it, telling us about their experience, tooling, and how they want the language to evolve. Today we're publishing the results: The State of PHP 2026 Report . It's the first edition, and we hope it be",
+      "source": "PHP Foundation Blog",
+      "category": "PHP"
     },
     {
       "title": "45.32.4",
@@ -1551,14 +1575,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "v0.85.0",
-      "url": "https://github.com/prefix-dev/pixi/releases/tag/v0.85.0",
-      "published": "2026-11-25T11:18:03Z",
-      "preview": "[0.85.0] - 2026-11-24 ✨ Highlights We streamlined the platform selection process and overhauled the multi-platform configuration guide and the platforms manifest reference . This fixes some inconsistent behaviour and enables compatibility with dependencies on virtual packages provided by detectors which use semantics other than >= , such as == . Workspace platform definitions now use the subdir key instead of platform , distinguishing the conda operating system and architecture from a named Pixi platform with virtual packages. The old platform key remains accepted but emits a deprecation warni",
-      "source": "pixi releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "v4.0.25",
       "url": "https://github.com/ruby/rubygems/releases/tag/v4.0.25",
       "published": "2026-11-25T04:57:36Z",
@@ -1989,14 +2005,6 @@
       "preview": "What's Changed docs: add trusted publishing to the vlt registry by @evert in #2141 tar: size the zlib chunk from the gzip trailer by @ruyadorno in #2129 chore: bencher ci from the public npm mirror by @ruyadorno in #2149 package-info: cache resolved manifests and keep late records by @ruyadorno in #2130 graph: defer ci node_modules delete until after reify by @ruyadorno in #2128 graph: skip the full build walk and extra ci lockfile load by @ruyadorno in #2133 graph: skip building graphs on an up-to-date tree by @ruyadorno in #2135 graph: avoid noop renames and scoped symlink retries in reify b",
       "source": "vlt CLI releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "20261119t130200-all",
-      "url": "https://github.com/dart-lang/pub-dev/releases/tag/20261119t130200-all",
-      "published": "2026-11-19T13:02:08Z",
-      "preview": "Deployment at 2026-11-19T13:02:07.045380Z.",
-      "source": "pub.dev releases",
-      "category": "Registries"
     },
     {
       "title": "vlt v1.8.1: faster repeat installs and bug fixes",
