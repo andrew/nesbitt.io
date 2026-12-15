@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T13:26:45Z",
-  "cutoff": "2026-11-15T13:26:39Z",
+  "generated": "2026-12-15T14:27:04Z",
+  "cutoff": "2026-11-15T14:26:58Z",
   "feed_count": 104,
-  "item_count": 277,
+  "item_count": 276,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.38.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.38.0",
+      "published": "2026-12-15T13:44:58Z",
+      "preview": "45.38.0 (2026-12-15) Features config: rename pnpmMinimumReleaseAgeExcludeSecurityUpdates to minimumReleaseAgeExcludeSecurityUpdates ( #48762 ) ( d0d4caf ) manager/cargo: exclude security updates from the Cargo minimum publish age ( #48779 ) ( 7ef3087 ) manager/npm: exclude security updates from the npm minimum release age ( #48763 ) ( da103c0 ) Bug Fixes deps: update renovate-base-image to v14.13.4 (main) ( #48982 ) ( a3f391e ) Documentation manager: show minimumReleaseAgeExcludeSecurityUpdates support in the minimum release age table ( #48781 ) ( 9867793 ) Miscellaneous Chores lint: restrict ",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.37.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.37.0",
@@ -269,14 +277,6 @@
       "preview": "chore(release): bump backend versions ( #7708 )",
       "source": "pixi releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "45.34.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.34.2",
-      "published": "2026-12-14T12:28:09Z",
-      "preview": "45.34.2 (2026-12-14) Bug Fixes docker: exec node from the renovate wrapper ( #48937 ) ( 3b5e071 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "4.25.0",
@@ -2229,14 +2229,6 @@
       "preview": "TL;DR: We are enabling the parallel frontend of the Rust compiler on nightly by default, to find remaining issues in preparation for its stabilization. Context The Rust compiler has been using multiple threads to compile code in its \"backend\" part (using LLVM) for a long time. However, its \"frontend\" part (which includes type checking and borrow checking) has been executing sequentially, on a single thread, which of course limits the performance of the compiler. If you are interested in a more in-depth explanation of parallelism in the Rust compiler, see this previous post . The compiler front",
       "source": "Rust Blog",
       "category": "Rust"
-    },
-    {
-      "title": "3.10.1",
-      "url": "https://github.com/apache/maven/releases/tag/maven-3.10.1",
-      "published": "2026-11-15T14:10:13Z",
-      "preview": "For more information read https://maven.apache.org/docs/3.10.1/release-notes.html 🚀 New features and improvements [maven-3.10.x] Replace the 3.10 MessageBuilderFactory with the Maven 4 API ( #13919 ) @slachiewicz Drop JLine, emit ANSI colors directly ( #13888 ) @cstamas [3.10.x] Accept the ? optional-profile prefix in -P ( #13480 ) @slachiewicz 🐛 Bug Fixes [maven-3.10.x] Replace the 3.10 MessageBuilderFactory with the Maven 4 API ( #13919 ) @slachiewicz Fix recursion detection for custom rootDirectory aliases ( #13891 ) @goutamadwant Fix #13883 : Do not shadow a custom rootDirectory property (",
-      "source": "Maven releases",
-      "category": "Maven"
     }
   ]
 }
