@@ -74,6 +74,10 @@ Pressing enter on a removed or context line in a diff jumps to the previous comm
 - `git archive` truncated 4GB entries.
 - Renames failed when the file was open, and are now retried.
 
+In [A purely functional version control system](https://fzakaria.com/2026/12/14/a-purely-functional-version-control-system), Farid Zakaria describes drvcs, a design in which each commit is a Nix derivation whose builder is the command that produces the new files from the parent's files. A hand edit is committed as a generated script that installs the changed files. Zakaria built a demo as a backend on jj-lib and has not published the implementation.
+
+Rebasing a commit runs its command again on the new parent, inside the Nix sandbox. In the post's example a `sed` rename of `timeout` to `deadline` is replayed over a file added on another branch and renames the caller in that file. A Git merge of the same two branches produced a caller that passes `timeout` and fails. When a rebuilt commit produces the same files as before, every commit after it is reused from the Nix store.
+
 ## Forges
 
 The [GitHub availability report for November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) (GitHub Blog) covers the 5 December move of six core databases to Azure Central US together, including the ones behind repositories, issues, pull requests and sign-in. After the move, 46 of 51 production MySQL primaries are in Azure, up from 32 at the start of November. The last one to move supports Git storage and is expected in January. Central US now serves roughly 90% of requests to the core application.
