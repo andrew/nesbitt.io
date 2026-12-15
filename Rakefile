@@ -492,7 +492,9 @@ task :test do
   sh "bundle exec ruby test/hn_test.rb"
   sh "bundle exec ruby test/mastodon_test.rb"
   sh "bundle exec ruby test/announcements_test.rb"
-  sh "BUNDLE_GEMFILE=_twipm/Gemfile bundle exec ruby test/git_pkgs_test.rb"
+  Bundler.with_unbundled_env do
+    sh({ "BUNDLE_GEMFILE" => "_twipm/Gemfile" }, "bundle", "exec", "ruby", "test/git_pkgs_test.rb")
+  end
   sh "bundle exec ruby test/cwe_build_test.rb"
   sh "node test/cwe_page_test.mjs"
   sh "zizmor .github/workflows/"

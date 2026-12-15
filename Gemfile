@@ -4,6 +4,7 @@ ruby '4.0.9'
 
 gem "jekyll"
 gem "feedjira"
+gem "bigdecimal"
 
 group :jekyll_plugins do
   gem "jekyll-feed"
