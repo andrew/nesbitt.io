@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T10:26:45Z",
-  "cutoff": "2026-11-15T10:26:25Z",
+  "generated": "2026-12-15T11:26:09Z",
+  "cutoff": "2026-11-15T11:25:43Z",
   "feed_count": 104,
   "item_count": 277,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.36.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.36.0",
+      "published": "2026-12-15T10:59:36Z",
+      "preview": "45.36.0 (2026-12-15) Features dependency-dashboard: optionally group updates by base branch ( #48195 ) ( d87b53d ), closes #47920 Miscellaneous Chores deps: update dependency vite to v8.4.2 (main) ( #48975 ) ( c6d1ce9 ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.36 (main) ( #48976 ) ( 9fa726c ) Code Refactoring workers/repository: extract combineSemanticCommits ( #48964 ) ( 1c05eb1 ) Build System deps: update dependency cronstrue to v3.66.0 (main) ( #48950 ) ( eb0d40e )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.35.4",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.35.4",
@@ -259,14 +267,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.34.0",
       "published": "2026-12-14T10:02:04Z",
       "preview": "45.34.0 (2026-12-14) Features deps: update renovate-base-image to v14.12.0 (main) ( #48930 ) ( 0058dd3 ) Build System deps: update dependency node-html-parser to v9.0.15 (main) ( #48929 ) ( 71c135a )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.33.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.33.0",
-      "published": "2026-12-14T09:31:42Z",
-      "preview": "45.33.0 (2026-12-14) Features static-data: add 12 new mise tools ( #48926 ) ( b5fa11d ) static-data: add AWS Lambda Node.js 26 ( #48925 ) ( 709ad4c ) Documentation update references to otel/opentelemetry-collector-contrib to v0.167.0 (main) ( #48924 ) ( 3f6947d ) Miscellaneous Chores deps: update jdx/mise-action action to v5.6.1 (main) ( #48923 ) ( 9c0b46d )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
