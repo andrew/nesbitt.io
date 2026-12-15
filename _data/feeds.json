@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T16:29:50Z",
-  "cutoff": "2026-11-15T16:29:20Z",
+  "generated": "2026-12-15T17:24:59Z",
+  "cutoff": "2026-11-15T17:24:53Z",
   "feed_count": 104,
-  "item_count": 275,
+  "item_count": 276,
   "categories": [
     ".NET",
     "C/C++",
@@ -1165,6 +1165,14 @@
       "preview": "image proxy 0.0.3",
       "source": "pub.dev releases",
       "category": "Registries"
+    },
+    {
+      "title": "v2.8.0",
+      "url": "https://github.com/hexpm/hex/releases/tag/v2.8.0",
+      "published": "2026-12-07T11:37:45Z",
+      "preview": "Backwards incompatible changes Require a mirror of Hex.pm to serve the keys/intermediate and keys/signing files and to pass on the x-hex-freshness response header. Hex needs them to verify the Hex.pm registry with the new registry signing scheme, so existing mirrors may not work until they are updated Enhancements Exit mix hex.info PACKAGE [VERSION] with status 2 when the package or release doesn't exist, so scripts can tell it apart from other errors, which still exit with status 1 Add --root-key PATH to mix hex.repo add and mix hex.repo set . The registry of a repository with root keys is ve",
+      "source": "Hex releases",
+      "category": "Elixir"
     },
     {
       "title": "image-proxy-0.0.3-dev",
