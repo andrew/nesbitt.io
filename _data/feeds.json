@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T00:48:23Z",
-  "cutoff": "2026-11-15T00:48:17Z",
+  "generated": "2026-12-15T09:29:04Z",
+  "cutoff": "2026-11-15T09:28:59Z",
   "feed_count": 104,
-  "item_count": 276,
+  "item_count": 277,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "5.4.10.0",
+      "url": "https://github.com/rpm-software-management/dnf5/releases/tag/5.4.10.0",
+      "published": "2026-12-15T08:48:47Z",
+      "preview": "Update translations from weblate dnf5daemon-server: Require authorization for staging offline transactions dnf5daemon-server: Validate releasever session options comps: Escape group IDs used as file names dnf5daemon: Skip unavailable attributes for removed packages dnf5daemon: Reject unsupported attributes for removed packages dnf5daemon: Filter package attributes for removed packages dnf5daemon-server: Log with journald priorities Base: always create parent dirs for system repo lock clean: Do not follow repository cache symlinks repo: skip countme gracefully when persistdir is not usable need",
+      "source": "DNF5 releases",
+      "category": "System"
+    },
     {
       "title": "1.21.5",
       "url": "https://github.com/pypa/pipx/releases/tag/1.21.5",
