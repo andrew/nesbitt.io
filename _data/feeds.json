@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T12:34:42Z",
-  "cutoff": "2026-11-15T12:34:27Z",
+  "generated": "2026-12-15T13:26:45Z",
+  "cutoff": "2026-11-15T13:26:39Z",
   "feed_count": 104,
   "item_count": 277,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.37.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.37.0",
+      "published": "2026-12-15T12:50:53Z",
+      "preview": "45.37.0 (2026-12-15) Features deps: update renovate-base-image to v14.13.3 (main) ( #48981 ) ( 40ac602 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "pixi-build-python-v0.8.10",
       "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-python-v0.8.10",
@@ -267,14 +275,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.34.2",
       "published": "2026-12-14T12:28:09Z",
       "preview": "45.34.2 (2026-12-14) Bug Fixes docker: exec node from the renovate wrapper ( #48937 ) ( 3b5e071 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.34.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.34.1",
-      "published": "2026-12-14T11:57:44Z",
-      "preview": "45.34.1 (2026-12-14) Bug Fixes gradle: correct handling of dependency triples when version is missing ( #48771 ) ( 6d28343 ) manager/gradle: resolve interpolated plugin ID in id \"...\" version \"...\" form ( #48731 ) ( abaa599 ) manager/mix: pass git credentials to mix for git dependencies ( #48734 ) ( 9d9c1fa ) Miscellaneous Chores deps: update linters to v1.97.0 (main) ( #48935 ) ( d0cf9ca )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
