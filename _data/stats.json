@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T11:30:34Z",
-  "total_posts": 246,
-  "total_words": 347425,
-  "reading_minutes": 1738,
+  "generated_at": "2026-12-15T19:37:13Z",
+  "total_posts": 248,
+  "total_words": 350087,
+  "reading_minutes": 1751,
   "average_words": 1412,
   "longest_post": {
     "title": "Skills Registry Threat Models",
@@ -20,16 +20,16 @@
     "date": "2017-02-24"
   },
   "last_post": {
-    "title": "This Week in Source Control: 9 December 2026",
-    "url": "/2026/12/09/this-week-in-source-control.html",
-    "date": "2026-12-09"
+    "title": "This Week in Package Management: 12 December 2026",
+    "url": "/2026/12/12/this-week-in-package-management.html",
+    "date": "2026-12-12"
   },
   "years_active": 9.8,
   "posts_per_month": 2.1,
   "posts_by_year": [
     {
       "year": 2026,
-      "count": 206
+      "count": 208
     },
     {
       "year": 2025,
@@ -55,7 +55,7 @@
   "posts_by_month": [
     {
       "month": "2026-12",
-      "count": 5
+      "count": 7
     },
     {
       "month": "2026-11",
@@ -136,13 +136,13 @@
     "tuesday": 37,
     "wednesday": 32,
     "thursday": 42,
-    "friday": 39,
-    "saturday": 47
+    "friday": 40,
+    "saturday": 48
   },
   "tags": [
     {
       "name": "package-managers",
-      "count": 164
+      "count": 166
     },
     {
       "name": "security",
@@ -154,11 +154,15 @@
     },
     {
       "name": "weekly",
-      "count": 36
+      "count": 37
     },
     {
       "name": "reference",
       "count": 34
+    },
+    {
+      "name": "twipm",
+      "count": 30
     },
     {
       "name": "satire",
@@ -167,10 +171,6 @@
     {
       "name": "deep-dive",
       "count": 30
-    },
-    {
-      "name": "twipm",
-      "count": 29
     },
     {
       "name": "git",
@@ -261,6 +261,14 @@
       "count": 4
     },
     {
+      "name": "fosdem",
+      "count": 4
+    },
+    {
+      "name": "conferences",
+      "count": 4
+    },
+    {
       "name": "rust",
       "count": 3
     },
@@ -270,14 +278,6 @@
     },
     {
       "name": "javascript",
-      "count": 3
-    },
-    {
-      "name": "fosdem",
-      "count": 3
-    },
-    {
-      "name": "conferences",
       "count": 3
     },
     {
@@ -1765,6 +1765,14 @@
       ]
     },
     {
+      "url": "/2026/10/26/package-management-devroom-at-fosdem-2027-call-for-participation.html",
+      "title": "Package Management Devroom at FOSDEM 2027: Call for Participation",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html"
+      ]
+    },
+    {
       "url": "/2026/10/28/this-week-in-source-control.html",
       "title": "This Week in Source Control: 28 October 2026",
       "inbound_count": 1,
@@ -1835,16 +1843,32 @@
       "inbound_from": [
         "/2026/12/09/this-week-in-source-control.html"
       ]
+    },
+    {
+      "url": "/2026/12/09/this-week-in-source-control.html",
+      "title": "This Week in Source Control: 9 December 2026",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/12/this-week-in-package-management.html"
+      ]
+    },
+    {
+      "url": "/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html",
+      "title": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/12/this-week-in-package-management.html"
+      ]
     }
   ],
   "external_links": {
-    "total": 6563,
-    "unique": 5309,
+    "total": 6641,
+    "unique": 5380,
     "domains": [
       {
         "host": "github.com",
-        "count": 2237,
-        "posts": 186
+        "count": 2280,
+        "posts": 188
       },
       {
         "host": "en.wikipedia.org",
@@ -1863,8 +1887,8 @@
       },
       {
         "host": "pnpm.io",
-        "count": 67,
-        "posts": 40
+        "count": 69,
+        "posts": 41
       },
       {
         "host": "nvd.nist.gov",
@@ -1873,8 +1897,8 @@
       },
       {
         "host": "fosdem.org",
-        "count": 44,
-        "posts": 15
+        "count": 54,
+        "posts": 17
       },
       {
         "host": "peps.python.org",
@@ -1883,8 +1907,8 @@
       },
       {
         "host": "blog.rubygems.org",
-        "count": 33,
-        "posts": 25
+        "count": 34,
+        "posts": 26
       },
       {
         "host": "blog.rust-lang.org",
@@ -1932,13 +1956,13 @@
         "posts": 13
       },
       {
-        "host": "docs.github.com",
+        "host": "blog.packagist.com",
         "count": 22,
-        "posts": 20
+        "posts": 21
       },
       {
-        "host": "blog.packagist.com",
-        "count": 20,
+        "host": "docs.github.com",
+        "count": 22,
         "posts": 20
       },
       {
@@ -1977,6 +2001,11 @@
         "posts": 7
       },
       {
+        "host": "hex.pm",
+        "count": 14,
+        "posts": 14
+      },
+      {
         "host": "www.rfc-editor.org",
         "count": 14,
         "posts": 3
@@ -1990,11 +2019,6 @@
         "host": "docs.gradle.org",
         "count": 13,
         "posts": 9
-      },
-      {
-        "host": "hex.pm",
-        "count": 13,
-        "posts": 13
       },
       {
         "host": "pypi.org",
@@ -2054,7 +2078,7 @@
       {
         "host": "mastodon.social",
         "count": 11,
-        "posts": 63
+        "posts": 64
       },
       {
         "host": "medium.com",
@@ -2107,6 +2131,11 @@
         "posts": 1
       },
       {
+        "host": "reproducible-builds.org",
+        "count": 10,
+        "posts": 11
+      },
+      {
         "host": "socket.dev",
         "count": 10,
         "posts": 12
@@ -2119,7 +2148,7 @@
       {
         "host": "archive.fosdem.org",
         "count": 9,
-        "posts": 6
+        "posts": 7
       },
       {
         "host": "bazel.build",
@@ -2155,11 +2184,6 @@
         "host": "nix.dev",
         "count": 9,
         "posts": 6
-      },
-      {
-        "host": "reproducible-builds.org",
-        "count": 9,
-        "posts": 10
       },
       {
         "host": "sethmlarson.dev",
@@ -2287,6 +2311,11 @@
         "posts": 6
       },
       {
+        "host": "thephp.foundation",
+        "count": 7,
+        "posts": 9
+      },
+      {
         "host": "www.cisa.gov",
         "count": 7,
         "posts": 7
@@ -2347,6 +2376,11 @@
         "posts": 4
       },
       {
+        "host": "helm.sh",
+        "count": 6,
+        "posts": 7
+      },
+      {
         "host": "jfrog.com",
         "count": 6,
         "posts": 10
@@ -2375,11 +2409,6 @@
         "host": "tea.xyz",
         "count": 6,
         "posts": 3
-      },
-      {
-        "host": "thephp.foundation",
-        "count": 6,
-        "posts": 8
       },
       {
         "host": "wiki.archlinux.org",
@@ -2422,6 +2451,11 @@
         "posts": 10
       },
       {
+        "host": "blog.trailofbits.com",
+        "count": 5,
+        "posts": 8
+      },
+      {
         "host": "central.sonatype.org",
         "count": 5,
         "posts": 5
@@ -2462,11 +2496,6 @@
         "posts": 5
       },
       {
-        "host": "helm.sh",
-        "count": 5,
-        "posts": 6
-      },
-      {
         "host": "lwn.net",
         "count": 5,
         "posts": 5
@@ -2494,7 +2523,7 @@
       {
         "host": "rustfoundation.org",
         "count": 5,
-        "posts": 6
+        "posts": 7
       },
       {
         "host": "theupdateframework.io",
@@ -2520,11 +2549,6 @@
         "host": "blog.ecosyste.ms",
         "count": 4,
         "posts": 4
-      },
-      {
-        "host": "blog.trailofbits.com",
-        "count": 4,
-        "posts": 7
       },
       {
         "host": "cdn-images-1.medium.com",
@@ -2909,7 +2933,7 @@
       {
         "host": "www.aikido.dev",
         "count": 3,
-        "posts": 2
+        "posts": 3
       },
       {
         "host": "www.bleepingcomputer.com",
@@ -2998,6 +3022,11 @@
       },
       {
         "host": "blog.chocolatey.org",
+        "count": 2,
+        "posts": 1
+      },
+      {
+        "host": "blog.github.com",
         "count": 2,
         "posts": 1
       },
@@ -3278,6 +3307,11 @@
       },
       {
         "host": "luarocks.org",
+        "count": 2,
+        "posts": 2
+      },
+      {
+        "host": "mako.cc",
         "count": 2,
         "posts": 2
       },
@@ -3602,6 +3636,11 @@
         "posts": 1
       },
       {
+        "host": "www.software.ac.uk",
+        "count": 2,
+        "posts": 2
+      },
+      {
         "host": "www.taoensso.com",
         "count": 2,
         "posts": 1
@@ -3873,6 +3912,11 @@
       },
       {
         "host": "blog.johanneslink.net",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "blog.khinsen.net",
         "count": 1,
         "posts": 1
       },
@@ -4408,6 +4452,11 @@
       },
       {
         "host": "discuss.circleci.com",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "discuss.hashicorp.com",
         "count": 1,
         "posts": 1
       },
@@ -5017,6 +5066,11 @@
         "posts": 2
       },
       {
+        "host": "hyperknot.com",
+        "count": 1,
+        "posts": 1
+      },
+      {
         "host": "iain.rocks",
         "count": 1,
         "posts": 1
@@ -5278,11 +5332,6 @@
       },
       {
         "host": "mail.haskell.org",
-        "count": 1,
-        "posts": 1
-      },
-      {
-        "host": "mako.cc",
         "count": 1,
         "posts": 1
       },
@@ -5893,6 +5942,11 @@
       },
       {
         "host": "rushjs.io",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "rustsec.org",
         "count": 1,
         "posts": 1
       },
@@ -7043,11 +7097,6 @@
       },
       {
         "host": "www.slackware.com",
-        "count": 1,
-        "posts": 1
-      },
-      {
-        "host": "www.software.ac.uk",
         "count": 1,
         "posts": 1
       },
