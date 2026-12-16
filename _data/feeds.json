@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T10:22:26Z",
-  "cutoff": "2026-11-16T10:22:19Z",
+  "generated": "2026-12-16T12:26:29Z",
+  "cutoff": "2026-11-16T12:26:21Z",
   "feed_count": 104,
-  "item_count": 270,
+  "item_count": 269,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,12 +23,20 @@
   ],
   "items": [
     {
-      "title": "v2026.12.10",
+      "title": "v2026.12.10: Sharded, remote and Windows-friendly tasks, plus a built-in mise skill for coding agents",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.10",
-      "published": "2026-12-16T09:44:46Z",
-      "preview": "(bootstrap) apply only the named services with `mise bootstrap …",
+      "published": "2026-12-16T12:24:19Z",
+      "preview": "This release adds three experimental ways to run tasks: split one across CI jobs with --shard , run it on another machine over SSH with --on , and run sh-style scripts on Windows without bash. mise also now ships its own documentation as a built-in agent skill. Other changes include new bootstrap options for bare repositories, fnox-backed secrets and single-service applies, two security fixes, and fixes for shims, npm tools, --affected with pnpm, and Homebrew source builds. Highlights Tasks: experimental sharding, remote execution and a cross-platform built-in shell. A new per-task enable_tool",
       "source": "mise releases",
       "category": "Multi-language"
+    },
+    {
+      "title": "Weekly scheduled AI scans for repositories",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "published": "2026-12-16T11:50:25Z",
+      "preview": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post Weekly scheduled AI scans for repositories appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
     },
     {
       "title": "mise-oci-v2026.12.10",
@@ -195,14 +203,6 @@
       "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
       "published": "2026-12-15T15:42:40Z",
       "preview": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Copilot Automations: easier sharing and new tools",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
-      "published": "2026-12-15T15:42:40Z",
-      "preview": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -2173,14 +2173,6 @@
       "preview": "apt Debian release 3.3.8",
       "source": "APT releases",
       "category": "System"
-    },
-    {
-      "title": "v29.10.0",
-      "url": "https://github.com/moby/moby/releases/tag/docker-v29.10.0",
-      "published": "2026-11-16T12:14:27Z",
-      "preview": "29.10.0 For a full list of pull requests and changes in this release, refer to the relevant GitHub milestones: docker/cli, 29.10.0 milestone moby/moby, 29.10.0 milestone ⚠️ Potential breaking change: local registry connections If you explicitly configure insecure-registries in daemon.json or use --insecure-registry , Docker Engine no longer automatically treats loopback addresses ( 127.0.0.0/8 and ::1/128 ) as insecure registries. Warning After upgrading, pulls and pushes to local registries that use HTTP or untrusted TLS certificates may fail unless those registries are explicitly included in",
-      "source": "Docker Engine releases",
-      "category": "Containers"
     }
   ]
 }
