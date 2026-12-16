@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T21:23:16Z",
-  "cutoff": "2026-11-16T21:23:11Z",
+  "generated": "2026-12-16T22:21:37Z",
+  "cutoff": "2026-11-16T22:21:31Z",
   "feed_count": 104,
-  "item_count": 269,
+  "item_count": 270,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,54 @@
     "System"
   ],
   "items": [
+    {
+      "title": "pnpr@0.1.0-alpha.24",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.24",
+      "published": "2026-12-16T22:07:14Z",
+      "preview": "=pnpr@0.1.0-alpha.24",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "get-pnpm@0.2.0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/get-pnpm%400.2.0",
+      "published": "2026-12-16T22:06:34Z",
+      "preview": "=get-pnpm@0.2.0",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "v12.30.0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.0",
+      "published": "2026-12-16T22:05:02Z",
+      "preview": "=v12.30.0",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "published": "2026-12-16T21:58:26Z",
+      "preview": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y… The post GitHub CLI: Expiring tokens by default for new sign-ins appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "0.13.17",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.17",
+      "published": "2026-12-16T21:39:26Z",
+      "preview": "Release Notes Released on 2026-12-16. Enhancements Allow selection of bundled TLS roots, system TLS roots, or both with --tls-ca-store ( astral-sh/uv#23895 ) Follow PEP 832 .venv redirect files, including when creating environments with uv venv , without enabling a preview feature ( astral-sh/uv#23813 , astral-sh/uv#23814 ) Show shell setup commands as hints when installed Python or tool executables are missing from PATH ( astral-sh/uv#23913 , astral-sh/uv#23914 ) Suggest --active when the active virtual environment does not match the project environment ( astral-sh/uv#23910 ) Suggest passing ",
+      "source": "uv releases",
+      "category": "Python"
+    },
+    {
+      "title": "Enterprise teams now support up to 15,000 members",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "published": "2026-12-16T21:24:56Z",
+      "preview": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "Assign code scanning alerts to agentic autofix via REST API",
       "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
@@ -227,22 +275,6 @@
       "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
       "published": "2026-12-15T21:59:30Z",
       "preview": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "published": "2026-12-15T21:31:11Z",
-      "preview": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
-      "published": "2026-12-15T21:10:27Z",
-      "preview": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Enterprise Cloud with data residency in India and Brazil is generally available appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -1279,14 +1311,6 @@
       "category": "Python"
     },
     {
-      "title": "pnpm 12.27",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.27.0",
-      "published": "2026-12-04T14:07:33Z",
-      "preview": "This release adds the gh-release: protocol, which installs command-line tools from any GitHub repository's releases. It also installs more aqua: tool formats and gives Windows commands an .exe that Cargo and rustc can run. The release carries a security fix in the node-gyp bundled with pnpm. Minor Changes Added the gh-release: protocol. It installs a command-line tool from the assets of a GitHub repository's releases, for a tool the aqua registry has no entry for, such as pnpm add my-tool@gh-release:owner/repo . The new ghReleaseTools setting names the release asset and the commands of a gh-re",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
       "title": "3.3.9",
       "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
       "published": "2026-12-04T14:05:56Z",
@@ -1447,14 +1471,6 @@
       "category": "Rust"
     },
     {
-      "title": "pnpm 12.26",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
-      "published": "2026-12-02T00:41:13Z",
-      "preview": "This release installs command-line tools such as jq and the GitHub CLI from their publishers' releases. It also adds separate supportedArchitectures lists for lockfile coverage and local downloads, and adds sideEffectsCache.key for builds that target other runtimes. The release carries security fixes. Scripts now run with an absolute /bin/sh , and pnpm view strips control characters from registry metadata. Minor Changes pnpm can install command-line tools such as jq, ripgrep, and the GitHub CLI from the archives their publishers release. pnpm add gh@aqua:cli/cli adds \"gh\": \"aqua:cli/cli@^2.106",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
       "title": "pnpm 12.26.0",
       "url": "https://pnpm.io/blog/releases/12.26.0",
       "published": "2026-12-02T00:00:00Z",
@@ -1573,14 +1589,6 @@
       "preview": "How Python package maintainers can describe wheel variants and how installers choose a compatible build.",
       "source": "Astral Blog",
       "category": "Python"
-    },
-    {
-      "title": "pnpm 12.25.1",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.25.1",
-      "published": "2026-11-29T22:40:44Z",
-      "preview": "Patch Changes A crate installed globally with rustup can now run cargo and rustc outside a Rust project. pnpm sets stable as the default toolchain of the rustup it installs. cargo dylint failed with \"Could not find git dependency root\" before it had built its lint library. Add the crate again to fix an existing install. Platinum Sponsors Gold Sponsors",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "Maven 4.0.0-rc-7",
