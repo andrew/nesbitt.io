@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T00:41:02Z",
-  "cutoff": "2026-11-16T00:40:55Z",
+  "generated": "2026-12-16T02:23:57Z",
+  "cutoff": "2026-11-16T02:23:51Z",
   "feed_count": 104,
-  "item_count": 276,
+  "item_count": 274,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "published": "2026-12-16T02:12:13Z",
+      "preview": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "Release of Microsoft.PowerShell.PSResourceGet v1.2.2",
       "url": "https://github.com/PowerShell/PSResourceGet/releases/tag/v1.2.2",
@@ -115,14 +123,6 @@
       "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
       "published": "2026-12-15T15:42:40Z",
       "preview": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "GitHub Noodles is in technical preview",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
-      "published": "2026-12-15T15:42:40Z",
-      "preview": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together. The post GitHub Noodles is in technical preview appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -2213,22 +2213,6 @@
       "preview": "Helm v4.3.1 is a patch release. Users are encouraged to upgrade for the best experience. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack : for questions and just to hang out for discussing PRs, code, and bugs Hang out at the Public Developer Call: Thursday, 9:30 Pacific via Zoom Test, debug, and contribute charts: ArtifactHub/packages Notable Changes fix(action): wait for CRD establishment under HookOnlyStrategy #32672 by @pujitha24 fix(linters): update golangci-lint to v2.14.0 #32744 by @ruslan-shaydullin Installation and Upgrading Download",
       "source": "Helm releases",
       "category": "Containers"
-    },
-    {
-      "title": "v0.405.0",
-      "url": "https://github.com/dependabot/dependabot-core/releases/tag/v0.405.0",
-      "published": "2026-11-16T02:01:27Z",
-      "preview": "What's Changed nix: parse indirect flake inputs that the registry resolved to a tarball by @v-sachin-sandhu in #16648 npm: skip non-string values for engines Dependabot does not read by @v-sachin-sandhu in #16838 Pass error-context from core to api for forwarding to sentry by @v-abhishekbhaskar in #16801 Add error-context to unknown errors from common error producers by @v-abhishekbhaskar in #16844 Treat numeric arch tag -386 as a suffix in Docker tags by @corroded in #16816 Fix Gradle security updates for lockfile-only transitive dependencies by @v-thavaahariharangit in #16880 Align uv marker",
-      "source": "Dependabot Core releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "v4.1.0",
-      "url": "https://github.com/ruby/rubygems/releases/tag/v4.1.0",
-      "published": "2026-11-16T01:42:22Z",
-      "preview": "RubyGems Changes already released in 4.0.x are not repeated here. Features: Support content addressable gems in Gem::PackageTask . Pull request #9897 by Harriet Oughton, Gira Chawda and Jenny Shen Add --content-addressable to gem build and make --ruby-abi only set the Ruby ABI. Pull request #9906 by Harriet Oughton Add content addressable gems support. Pull request #9773 by Jenny Shen, Harriet Oughton and Gira Chawda Let the gem and bundle cooldown settings cover each other. Pull request #9852 by Hiroshi SHIBATA Rubygems: Add PQC ML-DSA support for cryptographically signed gems workflow. Pull ",
-      "source": "RubyGems releases",
-      "category": "Ruby"
     }
   ]
 }
