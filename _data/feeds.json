@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T08:27:06Z",
-  "cutoff": "2026-11-16T08:26:57Z",
+  "generated": "2026-12-16T10:22:26Z",
+  "cutoff": "2026-11-16T10:22:19Z",
   "feed_count": 104,
-  "item_count": 272,
+  "item_count": 270,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.10",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.10",
+      "published": "2026-12-16T09:44:46Z",
+      "preview": "(bootstrap) apply only the named services with `mise bootstrap …",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.10",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.10",
+      "published": "2026-12-16T09:44:06Z",
+      "preview": "Release mise-oci 2026.12.10",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.10",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.10",
+      "published": "2026-12-16T09:43:51Z",
+      "preview": "Release mise-system 2026.12.10",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.10",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.10",
+      "published": "2026-12-16T09:43:36Z",
+      "preview": "Release vfox 2026.12.10",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.10",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.10",
+      "published": "2026-12-16T09:43:20Z",
+      "preview": "Release mise-system-packages 2026.12.10",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.10",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.10",
+      "published": "2026-12-16T09:43:04Z",
+      "preview": "Release mise-ui 2026.12.10",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.10",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.10",
+      "published": "2026-12-16T09:42:52Z",
+      "preview": "Release mise-util 2026.12.10",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.10",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.10",
+      "published": "2026-12-16T09:42:37Z",
+      "preview": "Release mise-sigstore 2026.12.10",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.10",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.10",
+      "published": "2026-12-16T09:42:24Z",
+      "preview": "Release mise-settings 2026.12.10",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-lsp-v2026.12.2",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-lsp-v2026.12.2",
+      "published": "2026-12-16T09:41:58Z",
+      "preview": "Release mise-lsp 2026.12.2",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "0.13.16",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.16",
@@ -183,14 +263,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "v2026.12.9: Task retries and matrix runs, `mise sbom`, `mise upgrade --pr`, and completions for any tool",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.9",
-      "published": "2026-12-15T11:30:45Z",
-      "preview": "Tasks can now retry on failure and run once per combination of tool versions. mise sbom prints a CycloneDX bill of materials, and mise upgrade --pr opens a GitHub pull request with your tool upgrades. Shell completion now works for tools from any backend. This release also tightens several trust and credential rules. Some of these change existing behavior; see Breaking Changes . Highlights Tasks: experimental retries with flaky-pass reporting, experimental matrix runs across tool versions, lock-wait times in run reports, and better cleanup when a parallel task fails. Supply chain and maintenan",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "45.36.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.36.0",
       "published": "2026-12-15T10:59:36Z",
@@ -213,78 +285,6 @@
       "preview": "45.35.3 (2026-12-15) Bug Fixes workers/branch: skip artifacts on reuse pass for lock-only updates ( #48137 ) ( 5789a00 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "mise-daemons-v2026.12.9",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.9",
-      "published": "2026-12-15T09:28:54Z",
-      "preview": "Release mise-daemons 2026.12.9",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.9",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.9",
-      "published": "2026-12-15T09:28:39Z",
-      "preview": "Release mise-oci 2026.12.9",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.9",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.9",
-      "published": "2026-12-15T09:28:25Z",
-      "preview": "Release mise-system 2026.12.9",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.9",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.9",
-      "published": "2026-12-15T09:28:08Z",
-      "preview": "Release vfox 2026.12.9",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.9",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.9",
-      "published": "2026-12-15T09:27:52Z",
-      "preview": "Release mise-system-packages 2026.12.9",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.9",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.9",
-      "published": "2026-12-15T09:27:30Z",
-      "preview": "Release mise-ui 2026.12.9",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.9",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.9",
-      "published": "2026-12-15T09:27:13Z",
-      "preview": "Release mise-util 2026.12.9",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.9",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.9",
-      "published": "2026-12-15T09:26:59Z",
-      "preview": "Release mise-sigstore 2026.12.9",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.9",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.9",
-      "published": "2026-12-15T09:26:45Z",
-      "preview": "Release mise-settings 2026.12.9",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "5.4.10.0",
@@ -2181,22 +2181,6 @@
       "preview": "29.10.0 For a full list of pull requests and changes in this release, refer to the relevant GitHub milestones: docker/cli, 29.10.0 milestone moby/moby, 29.10.0 milestone ⚠️ Potential breaking change: local registry connections If you explicitly configure insecure-registries in daemon.json or use --insecure-registry , Docker Engine no longer automatically treats loopback addresses ( 127.0.0.0/8 and ::1/128 ) as insecure registries. Warning After upgrading, pulls and pushes to local registries that use HTTP or untrusted TLS certificates may fail unless those registries are explicitly included in",
       "source": "Docker Engine releases",
       "category": "Containers"
-    },
-    {
-      "title": "v2.0.0-beta.31",
-      "url": "https://github.com/moby/moby/releases/tag/v2.0.0-beta.31",
-      "published": "2026-11-16T09:50:13Z",
-      "preview": "v2.0.0-beta.31",
-      "source": "Docker Engine releases",
-      "category": "Containers"
-    },
-    {
-      "title": "7.0.14",
-      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.14",
-      "published": "2026-11-16T09:31:45Z",
-      "preview": "What's Changed Type named_args options instead of **options by @dduugg in #24544 Type VCS command options instead of **options by @dduugg in #24546 uninstall, info: find dependents with no dependency list by @HaraldNordgren in #24519 Require explicit internal package source loading by @MikeMcQuaid in #24442 doctor: clarify guidance for obsolete dependencies by @HaraldNordgren in #24529 Type inner curl options instead of **options by @dduugg in #24551 Type bundle install options as EntryOption by @dduugg in #24550 Type curl_output options instead of **options by @dduugg in #24552 cask/audit: ch",
-      "source": "Homebrew releases",
-      "category": "System"
     }
   ]
 }
