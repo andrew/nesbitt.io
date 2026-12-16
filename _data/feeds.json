@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T03:24:00Z",
-  "cutoff": "2026-11-16T03:23:54Z",
+  "generated": "2026-12-16T04:23:33Z",
+  "cutoff": "2026-11-16T04:23:28Z",
   "feed_count": 104,
-  "item_count": 272,
+  "item_count": 273,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "0.13.16",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.16",
+      "published": "2026-12-16T03:51:36Z",
+      "preview": "Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg ( astral-sh/uv#20569 ) Install wheels without a RECORD file by generating one from the extracted files ( astral-sh/uv#23634 ) Nest hints beneath their warning chains ( astral-sh/uv#22087 ) Show suggested --from commands as hints in uv tool run provider warnings ( astral-sh/uv#23899 ) Format Python pin advice as a standard diagnostic hint ( astral-sh/uv#22085 ) Use consistent hyphen bullets for package lists in file-conflict warnings ( astral-sh/uv#23896 ) Python Add CPython 3.16.0a3 ( astral",
+      "source": "uv releases",
+      "category": "Python"
+    },
     {
       "title": "Secret scanning adds detectors for Datadog and Siemens",
       "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
