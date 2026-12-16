@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T13:22:23Z",
-  "cutoff": "2026-11-16T13:22:11Z",
+  "generated": "2026-12-16T15:22:20Z",
+  "cutoff": "2026-11-16T15:21:53Z",
   "feed_count": 104,
   "item_count": 270,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.39.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.39.1",
+      "published": "2026-12-16T14:51:23Z",
+      "preview": "45.39.1 (2026-12-16) Bug Fixes deps: update renovate-base-image to v14.14.2 (main) ( #49019 ) ( d92a148 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "Download GitHub Enterprise Server licenses with the REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+      "published": "2026-12-16T14:49:35Z",
+      "preview": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "v1.5.0",
       "url": "https://github.com/oras-project/oras/releases/tag/v1.5.0",
@@ -215,14 +231,6 @@
       "category": "Registries"
     },
     {
-      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-      "published": "2026-12-15T15:42:40Z",
-      "preview": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
       "title": "GitHub Copilot now supports computer use in cloud sessions",
       "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
       "published": "2026-12-15T15:42:40Z",
@@ -349,14 +357,6 @@
       "preview": "[0.87.0] - 2026-12-14 ✨ Highlights This release adds a --describe flag to pixi config list for programmatic inspection of one's Pixi configuration, and a new package-cache configuration table , enabling support for layered caches which can be useful on multi-user systems, as described in the Pixi on distributed clusters docs . It also fixes many bugs, including an unintentional breaking change to the v7 lock file format which made lock files written by a newer version of Pixi unusable by older versions, and a license file globbing crash in pixi-build. Features config: Add --describe flag to pi",
       "source": "pixi releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "45.35.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.35.0",
-      "published": "2026-12-14T15:50:25Z",
-      "preview": "45.35.0 (2026-12-14) Features manager/pep621: support updateLockedDependency for uv lock files ( #48190 ) ( 87d2112 ) Bug Fixes deps: update renovate-base-image to v14.12.2 (main) ( #48943 ) ( 7283d67 ) manager/pep621: pin version for uv lock-file-only updates ( #48178 ) ( d6b0a23 ) platform/gitlab: don't enable automerge with an outdated MR pipeline ( #48449 ) ( 5e7e074 ) Miscellaneous Chores deps: update dependency @containerbase/semantic-release-pnpm to v1.4.6 (main) ( #48939 ) ( cf0678b ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15 (main) ( #48758 ) ( 6221503 ) Build ",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "1.21.4",
