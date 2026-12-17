@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T17:22:52Z",
-  "cutoff": "2026-11-17T17:22:46Z",
+  "generated": "2026-12-17T18:23:15Z",
+  "cutoff": "2026-11-17T18:23:08Z",
   "feed_count": 104,
   "item_count": 279,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "published": "2026-12-17T17:45:23Z",
+      "preview": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "v2026.12.11",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.11",
@@ -381,14 +389,6 @@
       "preview": "45.39.0 (2026-12-16) Features deps: update renovate-base-image to v14.14.1 (main) ( #48998 ) ( e922d2b ) Miscellaneous Chores deps: update dependency astral-sh/uv to v0.13.16 (main) ( #49006 ) ( 0370cdb ) deps: update dependency tsrs to v7.1.0-rc.2 (main) ( #48992 ) ( 6f40b39 ) deps: update dependency uv to v0.13.16 (main) ( #49007 ) ( 37e4432 ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.37 (main) ( #49004 ) ( cce1239 ) deps: update jdx/mise-action action to v5.6.2 (main) ( #49009 ) ( b1ea673 ) Code Refactoring tools: import quickStringify after sparse-checkout guard (",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "Weekly scheduled AI scans for repositories",
-      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
-      "published": "2026-12-16T11:50:25Z",
-      "preview": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post Weekly scheduled AI scans for repositories appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
     },
     {
       "title": "0.13.16",
