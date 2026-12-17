@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T20:22:32Z",
-  "cutoff": "2026-11-17T20:22:26Z",
+  "generated": "2026-12-17T21:22:35Z",
+  "cutoff": "2026-11-17T21:22:29Z",
   "feed_count": 104,
-  "item_count": 279,
+  "item_count": 278,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.40.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.40.3",
+      "published": "2026-12-17T20:49:11Z",
+      "preview": "45.40.3 (2026-12-17) Bug Fixes deps: update renovate-base-image to v14.15.2 (main) ( #49059 ) ( 5430143 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "v2026.12.11: mise status, experimental project dependency upgrades, and install verification against mise.lock",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.11",
+      "published": "2026-12-17T20:35:51Z",
+      "preview": "This release adds mise status , a read-only summary of what mise does in a project. It also adds two experimental features: mise deps upgrade , which refreshes project lockfiles across several ecosystems and can open pull requests, and verify_installs , which checks cached tool installs against mise.lock . It also fixes bugs in shims, bun-based npm installs, monorepo lockfiles and lock-time downloads. Highlights Project dependency upgrades (experimental): mise deps upgrade refreshes Cargo, npm/pnpm/Yarn/Bun, uv, Bundler and Go lockfiles, GitHub Actions pins and Docker image digests. You can al",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "published": "2026-12-17T20:17:50Z",
+      "preview": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. The post Rerun checks and manage reviews from pull request Overview appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "1.21.7",
       "url": "https://github.com/pypa/pipx/releases/tag/1.21.7",
@@ -133,14 +157,6 @@
       "preview": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
-    },
-    {
-      "title": "v2026.12.11",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.11",
-      "published": "2026-12-17T16:58:39Z",
-      "preview": "(bootstrap) run launchd jobs while a file exists with keep_aliv…",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "mise-daemons-v2026.12.14",
@@ -471,14 +487,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "Download GitHub Enterprise Server licenses with the REST API",
-      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
-      "published": "2026-12-16T14:49:35Z",
-      "preview": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
       "title": "v1.5.0",
       "url": "https://github.com/oras-project/oras/releases/tag/v1.5.0",
       "published": "2026-12-16T13:20:49Z",
@@ -565,14 +573,6 @@
       "preview": "chore(release): bump backend versions ( #7728 )",
       "source": "pixi releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "45.36.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.36.1",
-      "published": "2026-12-15T11:56:06Z",
-      "preview": "45.36.1 (2026-12-15) Miscellaneous Chores deps: update dependency tsdown to v0.23.9 (main) ( #48979 ) ( c0a3082 ) Build System deps: update dependency google-auth-library to v11.4.0 (main) ( #48980 ) ( 0083fd3 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "5.4.10.0",
@@ -2245,14 +2245,6 @@
       "preview": "Over the past few months, PyPI has added some additional checks that can reject uploaded source distributions (\"sdists\") and built distributions (\"bdists\" or \"wheels\"). These checks are part of a larger initiative to make the Python packaging ecosystem more resistant to parser differentials, and will be followed by additional checks that aim to make PyPI's handling of distributions less permissive and more strictly conformant to their respective specifications. For downstream users (package consumers), there are no breaking implications to these changes. Package maintainers who see failures sh",
       "source": "PyPI Blog",
       "category": "Python"
-    },
-    {
-      "title": "Introducing staged publishing on NuGet.org",
-      "url": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
-      "published": "2026-11-17T21:00:00Z",
-      "preview": "Stage and validate packages privately on NuGet.org, then approve their release when you are ready. The post Introducing staged publishing on NuGet.org appeared first on .NET Blog .",
-      "source": "NuGet Blog",
-      "category": ".NET"
     }
   ]
 }
