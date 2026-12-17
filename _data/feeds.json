@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T14:23:17Z",
-  "cutoff": "2026-11-17T14:23:11Z",
+  "generated": "2026-12-17T15:23:12Z",
+  "cutoff": "2026-11-17T15:23:05Z",
   "feed_count": 104,
-  "item_count": 278,
+  "item_count": 279,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.40.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.40.0",
+      "published": "2026-12-17T14:38:50Z",
+      "preview": "45.40.0 (2026-12-17) Features deps: update renovate-base-image to v14.15.1 (main) ( #49049 ) ( 56d6d17 ) Miscellaneous Chores deps: update dependency vale to v3.32.0 (main) ( #49002 ) ( 0e01ef6 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "v1.13.12",
       "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.12",
@@ -53,6 +61,14 @@
       "preview": "Private Packagist Self-Hosted can run as a highly available (HA) service on Kubernetes. We recently audited and stabilized our HA support, and this post shows how to configure replicas, spread them across nodes and move PostgreSQL, Redis and package storage to services that handle failover. We also tested what",
       "source": "Packagist Blog",
       "category": "PHP"
+    },
+    {
+      "title": "vlt v1.10.1: bug fixes",
+      "url": "https://vlt.io/blog/vlt-1-10-1",
+      "published": "2026-12-17T12:00:00Z",
+      "preview": "vlt v1.10.1 is a maintenance release with fixes for graph modifiers, frozen lockfile installs and the way package.json is saved and packed.",
+      "source": "vlt Blog",
+      "category": "JavaScript"
     },
     {
       "title": "v1.2.3 (2026-12-16)",
@@ -443,14 +459,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.35.4",
       "published": "2026-12-15T10:22:38Z",
       "preview": "45.35.4 (2026-12-15) Build System deps: update dependency node-html-parser to v9.0.16 (main) ( #48971 ) ( 6b090a4 ) deps: update dependency simple-git to v4.2.2 (main) ( #48972 ) ( fefb6d1 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.35.3",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.35.3",
-      "published": "2026-12-15T09:57:34Z",
-      "preview": "45.35.3 (2026-12-15) Bug Fixes workers/branch: skip artifacts on reuse pass for lock-only updates ( #48137 ) ( 5789a00 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
