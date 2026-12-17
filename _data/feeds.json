@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T09:23:56Z",
-  "cutoff": "2026-11-17T09:23:49Z",
+  "generated": "2026-12-17T10:22:42Z",
+  "cutoff": "2026-11-17T10:22:38Z",
   "feed_count": 104,
-  "item_count": 271,
+  "item_count": 270,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.39.2",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.39.2",
+      "published": "2026-12-17T10:04:55Z",
+      "preview": "45.39.2 (2026-12-17) Bug Fixes workers/lookup: keep an exact current version for deprecated releases and custom managers ( #48310 ) ( b759d01 ) Miscellaneous Chores deps: update dependency knip to v6.54.0 (main) ( #49001 ) ( 13128be ) deps: update dependency knip to v6.55.0 (main) ( #49022 ) ( 12b0a29 ) deps: update dependency tar to v8.1.6 (main) ( #49025 ) ( d3c8b18 ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.38 (main) ( #49026 ) ( e37d43e )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "pnpm 12.30.1",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.1",
@@ -403,14 +411,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.35.2",
       "published": "2026-12-14T19:59:34Z",
       "preview": "45.35.2 (2026-12-14) Miscellaneous Chores deps: update dependency tar to v8.1.5 (main) ( #48959 ) ( 45d4bc9 ) Build System deps: update dependency minimatch to v11.0.11 (main) ( #48958 ) ( 4d0463e )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.35.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.35.1",
-      "published": "2026-12-14T18:55:53Z",
-      "preview": "45.35.1 (2026-12-14) Bug Fixes deps: update renovate-base-image to v14.12.3 (main) ( #48957 ) ( d5c6db3 ) Miscellaneous Chores deps: update github/codeql-action action to v4.39.7 (main) ( #48956 ) ( a89cc0d )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -2181,14 +2181,6 @@
       "preview": "Changes since v1.3.6 Highlights ORAS now uses oras-go v3 ( github.com/oras-project/oras-go/v3 v3.0.0) instead of oras.land/oras-go/v2 ( #2002 ) oras copy can use different credentials for the source and destination when both are on the same registry. Authentication is now cached per repository, not per registry host (fixes #1892 ) Login works again for registries whose token realm is on another private-network host, such as self-hosted GitLab. Only loopback, link-local, unspecified and cloud-metadata realm addresses are blocked by default (fixes #2260 ) Experimental Containers configuration su",
       "source": "ORAS releases",
       "category": "Containers"
-    },
-    {
-      "title": "0.13.9",
-      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.9",
-      "published": "2026-11-17T09:57:55Z",
-      "preview": "Release Notes Released on 2026-11-17. Preview features Support PEP 832 .venv redirect files for project environments ( #21822 ) Add the http2-keep-alive preview feature to close unresponsive HTTP/2 connections with active requests ( #23236 ) Performance Reduce lockfile size and speed up reads by factoring repeated conditions in environment markers ( #23184 ) Bug fixes Reject wheels advertised by an index under a different package name ( #23261 ) Fix uv lock --locked rejecting lockfiles with equivalent platform markers written in different forms ( #23185 ) Correctly quote environment marker val",
-      "source": "uv releases",
-      "category": "Python"
     }
   ]
 }
