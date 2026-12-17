@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T19:22:05Z",
-  "cutoff": "2026-11-17T19:21:59Z",
+  "generated": "2026-12-17T20:22:32Z",
+  "cutoff": "2026-11-17T20:22:26Z",
   "feed_count": 104,
   "item_count": 279,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "1.21.7",
+      "url": "https://github.com/pypa/pipx/releases/tag/1.21.7",
+      "published": "2026-12-17T20:09:09Z",
+      "preview": "Bug fixes pipx reset now reports failed uninstalls and directories it could not clear, and exits with code 1 if any removal fails ( #2779 ) by @Eruditi and @gaborbernat . New Contributors @Eruditi made their first contribution in #2779 🐍 PyPI release 📜 Full Changelog",
+      "source": "pipx releases",
+      "category": "Python"
+    },
+    {
+      "title": "1.21.6",
+      "url": "https://github.com/pypa/pipx/releases/tag/1.21.6",
+      "published": "2026-12-17T19:24:55Z",
+      "preview": "Bug fixes If pipx lacks permission to write the fallback log, pipx list and pipx environment run without a log. Other commands name the path and suggest writable directories ( #2783 ) by @2004lryan , 2004lryan and @gaborbernat . Report the installed shared pip version when available and suggest a repair command when Python bundles a suitable pip. pipx upgrade-all tries to repair shared pip before checking for updates and prints repeated errors once ( #2778 ) by @xixi-box and @gaborbernat . Report why --fetch-python failed instead of saying the requested version is missing when pipx cannot fetc",
+      "source": "pipx releases",
+      "category": "Python"
+    },
     {
       "title": "@verdaccio/test-helper@5.0.0-next-9.51",
       "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Ftest-helper%405.0.0-next-9.51",
@@ -1407,14 +1423,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "1.19.3",
-      "url": "https://github.com/pypa/pipx/releases/tag/1.19.3",
-      "published": "2026-12-06T18:44:06Z",
-      "preview": "Bug fixes Refuse to run an existing POSIX environment's interpreter during maintenance when another account can change it ( #2701 ) by @gaborbernat . ( #2540 ) Keep a package's recorded URL or local source during pipx install --upgrade NAME ( #2689 ) by @gaborbernat . ( #2541 ) Check the wheel record's digest before exposing console scripts from a package's entry-point metadata ( #2697 ) by @gaborbernat . ( #2544 ) Restore the previous environment when a forced install fails after changing it ( #2682 ) by @gaborbernat . ( #2547 ) Restore injected packages, pins, and exposed apps when an instal",
-      "source": "pipx releases",
-      "category": "Python"
-    },
-    {
       "title": "0.13.13",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
       "published": "2026-12-04T15:28:05Z",
@@ -1717,14 +1725,6 @@
       "preview": null,
       "source": "pnpm Blog",
       "category": "JavaScript"
-    },
-    {
-      "title": "1.19.2",
-      "url": "https://github.com/pypa/pipx/releases/tag/1.19.2",
-      "published": "2026-11-28T01:55:02Z",
-      "preview": "Bug fixes A manifest that is not valid UTF-8 now reports that pipx cannot read it, instead of ending in a traceback ( #2512 ) by @qianeric-backup and @gaborbernat . Report invalid PEP 723 script command names before installation and suggest using --app with a valid name ( #2511 ) by @xixi-box and @gaborbernat . Run a script from a URL or a named pipe that starts with a UTF-8 byte order mark, instead of failing with a SyntaxError ( #2513 ) by @DheerajPiduru52 and @gaborbernat . Stop pipx from crashing with InterpolationSyntaxError when the pipx home, or the virtual environment given to --python",
-      "source": "pipx releases",
-      "category": "Python"
     },
     {
       "title": "9.9.3",
