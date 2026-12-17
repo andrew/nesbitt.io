@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T21:22:35Z",
-  "cutoff": "2026-11-17T21:22:29Z",
+  "generated": "2026-12-17T22:22:24Z",
+  "cutoff": "2026-11-17T22:22:18Z",
   "feed_count": 104,
-  "item_count": 278,
+  "item_count": 281,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "published": "2026-12-17T21:38:38Z",
+      "preview": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "45.40.3",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.40.3",
@@ -303,6 +311,14 @@
       "category": "Infrastructure"
     },
     {
+      "title": "The Official Swift SDK for MCP Reaches 1.0",
+      "url": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/",
+      "published": "2026-12-17T13:00:00Z",
+      "preview": "This guest blog post is written by maintainers of the Model Context Protocol and its Swift SDK. The Model Context Protocol (MCP) is an open protocol that lets applications built on large language models discover and call tools, read resources, and use prompts that other programs provide. Coding agents, IDEs, and AI applications use it to connect a model to the systems around it: a build tool, a database, a calendar, or your app. Today, we’ve released version 1.0 of the Swift SDK for MCP , the official Swift implementation of MCP. The SDK is open source, maintained by the community and in colla",
+      "source": "Swift Blog",
+      "category": "Registries"
+    },
+    {
       "title": "Highly available Private Packagist Self-Hosted on Kubernetes",
       "url": "https://blog.packagist.com/highly-available-private-packagist-self-hosted-on-kubernetes/",
       "published": "2026-12-17T12:40:21Z",
@@ -373,6 +389,14 @@
       "preview": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
+    },
+    {
+      "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+      "url": "https://go.dev/blog/go-256ecc-pqc",
+      "published": "2026-12-17T00:00:00Z",
+      "preview": "How the latest Go release incorporates the NSA’s guidance towards post-quantum cryptography.",
+      "source": "Go Blog",
+      "category": "Go"
     },
     {
       "title": "Announcing rustup 1.29.4",
@@ -467,14 +491,6 @@
       "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
       "published": "2026-12-16T16:50:08Z",
       "preview": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "New IP ranges for GitHub Enterprise Importer",
-      "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
-      "published": "2026-12-16T16:11:41Z",
-      "preview": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition: The post New IP ranges for GitHub Enterprise Importer appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -589,6 +605,14 @@
       "preview": "Packaging Distribution packagers can set PYTHON_SBOM_DISABLE=1 to build wheels without installing python-sbom ( #2766 ) by @gaborbernat . 🐍 PyPI release 📜 Full Changelog",
       "source": "pipx releases",
       "category": "Python"
+    },
+    {
+      "title": "The Next Step of the Ecosystem Security Team",
+      "url": "https://thephp.foundation/blog/2026/12/15/the-next-step-of-the-ecosystem-security-team/",
+      "published": "2026-12-15T00:00:00Z",
+      "preview": "This May, we announced the creation of the Ecosystem Security Team , funded by Alpha-Omega. Six months later, the team is expanding and undergoing a restructuring: I am very pleased to take on the role of Security Engineer in Residence (SEiR), and to lead the team for the next six months, following the tremendous work done by Volker Dusch. My name is Alexandre Daubois. I'm a php-src contributor and part of its security team, a member of the Symfony core team, and one of the maintainers of FrankenPHP. I've been working for several months on triaging and fixing vulnerabilities in php-src. Volker",
+      "source": "PHP Foundation Blog",
+      "category": "PHP"
     },
     {
       "title": "v0.409.0",
