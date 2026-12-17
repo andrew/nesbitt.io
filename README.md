@@ -7,6 +7,7 @@ I write about package management, software supply chain security, and open sourc
 ## Recent posts
 
 <!-- POSTS:START -->
+- [This Week in Source Control: 16 December 2026](https://nesbitt.io/2026/12/16/this-week-in-source-control.html)
 - [This Week in Package Management: 12 December 2026](https://nesbitt.io/2026/12/12/this-week-in-package-management.html)
 - [Package Management Devroom at FOSDEM 2027: Schedule Announced](https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html)
 - [This Week in Source Control: 9 December 2026](https://nesbitt.io/2026/12/09/this-week-in-source-control.html)
@@ -16,5 +17,4 @@ I write about package management, software supply chain security, and open sourc
 - [This Week in Source Control: 2 December 2026](https://nesbitt.io/2026/12/02/this-week-in-source-control.html)
 - [The Contributor Pledge](https://nesbitt.io/2026/11/30/the-contributor-pledge.html)
 - [This Week in Package Management: 28 November 2026](https://nesbitt.io/2026/11/28/this-week-in-package-management.html)
-- [This Week in Source Control: 25 November 2026](https://nesbitt.io/2026/11/25/this-week-in-source-control.html)
 <!-- POSTS:END -->
