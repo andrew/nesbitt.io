@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T08:24:39Z",
-  "cutoff": "2026-11-17T08:24:34Z",
+  "generated": "2026-12-17T09:23:56Z",
+  "cutoff": "2026-11-17T09:23:49Z",
   "feed_count": 104,
-  "item_count": 270,
+  "item_count": 271,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v12.30.1",
+      "title": "pnpm 12.30.1",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.1",
-      "published": "2026-12-17T07:30:14Z",
-      "preview": "=v12.30.1",
+      "published": "2026-12-17T08:34:33Z",
+      "preview": "Patch Changes Git dependencies from repositories that use the SHA-256 object format now install. pnpm rejected their 64-character commit hashes as invalid #19178 . The experimental store loader now bundles enhanced-resolve 5.27.3, which resolves symlinks faster. The v13 lockfile format now writes a project's runtime: specifier as tool: , as it writes the package keys. A devEngines.runtime entry was recorded as \"node\": \"runtime:24.6.0\" beside the key node@tool:24.6.0 . pnpm reads either spelling. Platinum Sponsors Gold Sponsors",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
@@ -44,6 +44,14 @@
       "published": "2026-12-17T01:09:56Z",
       "preview": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog .",
       "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "pnpm 12.30.1",
+      "url": "https://pnpm.io/blog/releases/12.30.1",
+      "published": "2026-12-17T00:00:00Z",
+      "preview": null,
+      "source": "pnpm Blog",
       "category": "JavaScript"
     },
     {
