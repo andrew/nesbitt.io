@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T14:23:05Z",
-  "cutoff": "2026-11-18T14:23:00Z",
+  "generated": "2026-12-18T16:22:58Z",
+  "cutoff": "2026-11-18T16:22:52Z",
   "feed_count": 104,
-  "item_count": 280,
+  "item_count": 281,
   "categories": [
     ".NET",
     "C/C++",
@@ -205,6 +205,14 @@
       "preview": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
+    },
+    {
+      "title": "crates.io: API changes for crate versions",
+      "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+      "published": "2026-12-18T00:00:00Z",
+      "preview": "TL;DR On 2027-02-01 , GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default. On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default. API clients that ignore meta.next_page will silently miss versions after this change. If you need the list of versions of a crate, consider using the sparse index instead, which has no rate limits. cargo does not use these endpoints and is unaffected. What is changing? GET /api/v1/crates/{name} currently returns everything we know about a crate, unless the include que",
+      "source": "Rust Blog",
+      "category": "Rust"
     },
     {
       "title": "1.21.8",
