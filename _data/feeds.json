@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T23:22:31Z",
-  "cutoff": "2026-11-17T23:22:25Z",
+  "generated": "2026-12-18T00:38:17Z",
+  "cutoff": "2026-11-18T00:38:10Z",
   "feed_count": 104,
   "item_count": 282,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "1.21.8",
+      "url": "https://github.com/pypa/pipx/releases/tag/1.21.8",
+      "published": "2026-12-17T23:57:43Z",
+      "preview": "Bug fixes pipx uninstall warns when another environment needs a manual page or shell completion it removes. pipx repair restores missing pages and completions and reports names another environment owns ( #2785 ) by @gaborbernat . ( #2784 ) 🐍 PyPI release 📜 Full Changelog",
+      "source": "pipx releases",
+      "category": "Python"
+    },
     {
       "title": "0.14.0",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.14.0",
@@ -1149,14 +1157,6 @@
       "preview": "RubyGems Performance: Skip dependency resolution for verified dependency-free Bundler startup. Pull request #10183 by Andrew Nesbitt and Hiroshi SHIBATA Reuse compact index metadata when installing multiple gems. Pull request #10180 by Andrew Nesbitt Enhancements: Verify cached gems against the compact index checksum. Pull request #10197 by Hiroshi SHIBATA Ask for a gem scope when customising API key scopes in gem signin . Pull request #10192 by Hiroshi SHIBATA and Jenny Shen Explain why gem install picks an older version. Pull request #10153 by Hiroshi SHIBATA Add RSA and ML-DSA signed gem te",
       "source": "RubyGems releases",
       "category": "Ruby"
-    },
-    {
-      "title": "1.19.4",
-      "url": "https://github.com/pypa/pipx/releases/tag/1.19.4",
-      "published": "2026-12-09T05:14:54Z",
-      "preview": "Changes With --output json , pipx upgrade , pipx upgrade-all , pipx reinstall-all , pipx repair and pipx manifest sync report unwrapped error messages that end with the failed installer's output, which now goes to stderr so stdout holds only the JSON document. On the terminal, the errors of pipx upgrade --install , pipx reinstall and pipx manifest sync read like those of pipx install ( #2719 ) by @gaborbernat and @vinilpolepalli . With --output json , error messages from pipx install , pipx inject , pipx interpreter upgrade and uncaught errors are no longer wrapped or indented, and a failed pi",
-      "source": "pipx releases",
-      "category": "Python"
     },
     {
       "title": "Windows Package Manager 1.30.320",
