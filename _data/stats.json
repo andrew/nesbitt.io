@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T22:21:56Z",
-  "total_posts": 248,
-  "total_words": 350087,
-  "reading_minutes": 1751,
-  "average_words": 1412,
+  "generated_at": "2026-12-18T16:16:09Z",
+  "total_posts": 249,
+  "total_words": 352026,
+  "reading_minutes": 1761,
+  "average_words": 1414,
   "longest_post": {
     "title": "Skills Registry Threat Models",
     "url": "/2026/06/03/skills-registry-threat-models.html",
@@ -20,16 +20,16 @@
     "date": "2017-02-24"
   },
   "last_post": {
-    "title": "This Week in Package Management: 12 December 2026",
-    "url": "/2026/12/12/this-week-in-package-management.html",
-    "date": "2026-12-12"
+    "title": "This Week in Source Control: 16 December 2026",
+    "url": "/2026/12/16/this-week-in-source-control.html",
+    "date": "2026-12-16"
   },
   "years_active": 9.8,
   "posts_per_month": 2.1,
   "posts_by_year": [
     {
       "year": 2026,
-      "count": 208
+      "count": 209
     },
     {
       "year": 2025,
@@ -55,7 +55,7 @@
   "posts_by_month": [
     {
       "month": "2026-12",
-      "count": 7
+      "count": 8
     },
     {
       "month": "2026-11",
@@ -134,7 +134,7 @@
     "sunday": 18,
     "monday": 31,
     "tuesday": 37,
-    "wednesday": 32,
+    "wednesday": 33,
     "thursday": 42,
     "friday": 40,
     "saturday": 48
@@ -154,7 +154,7 @@
     },
     {
       "name": "weekly",
-      "count": 37
+      "count": 38
     },
     {
       "name": "reference",
@@ -174,18 +174,18 @@
     },
     {
       "name": "git",
-      "count": 28
+      "count": 29
     },
     {
       "name": "supply-chain",
       "count": 23
     },
     {
-      "name": "ai",
+      "name": "dependencies",
       "count": 21
     },
     {
-      "name": "dependencies",
+      "name": "ai",
       "count": 21
     },
     {
@@ -221,15 +221,15 @@
       "count": 8
     },
     {
+      "name": "twisc",
+      "count": 8
+    },
+    {
       "name": "npm",
       "count": 7
     },
     {
       "name": "sbom",
-      "count": 7
-    },
-    {
-      "name": "twisc",
       "count": 7
     },
     {
@@ -257,7 +257,7 @@
       "count": 5
     },
     {
-      "name": "sustainability",
+      "name": "conferences",
       "count": 4
     },
     {
@@ -265,15 +265,15 @@
       "count": 4
     },
     {
-      "name": "conferences",
+      "name": "sustainability",
       "count": 4
     },
     {
-      "name": "rust",
+      "name": "docker",
       "count": 3
     },
     {
-      "name": "docker",
+      "name": "rust",
       "count": 3
     },
     {
@@ -285,15 +285,7 @@
       "count": 3
     },
     {
-      "name": "metadata",
-      "count": 2
-    },
-    {
-      "name": "roundup",
-      "count": 2
-    },
-    {
-      "name": "oci",
+      "name": "policy",
       "count": 2
     },
     {
@@ -301,11 +293,7 @@
       "count": 2
     },
     {
-      "name": "policy",
-      "count": 2
-    },
-    {
-      "name": "taxonomy",
+      "name": "oci",
       "count": 2
     },
     {
@@ -313,7 +301,7 @@
       "count": 2
     },
     {
-      "name": "semver",
+      "name": "roundup",
       "count": 2
     },
     {
@@ -321,11 +309,23 @@
       "count": 2
     },
     {
-      "name": "package-management",
+      "name": "metadata",
+      "count": 2
+    },
+    {
+      "name": "taxonomy",
+      "count": 2
+    },
+    {
+      "name": "semver",
+      "count": 2
+    },
+    {
+      "name": "swhid",
       "count": 1
     },
     {
-      "name": "unboxed",
+      "name": "zig",
       "count": 1
     },
     {
@@ -333,11 +333,15 @@
       "count": 1
     },
     {
-      "name": "productivity",
+      "name": "unboxed",
       "count": 1
     },
     {
-      "name": "zig",
+      "name": "infrastructure",
+      "count": 1
+    },
+    {
+      "name": "productivity",
       "count": 1
     },
     {
@@ -361,11 +365,7 @@
       "count": 1
     },
     {
-      "name": "swhid",
-      "count": 1
-    },
-    {
-      "name": "infrastructure",
+      "name": "package-management",
       "count": 1
     },
     {
@@ -1859,16 +1859,24 @@
       "inbound_from": [
         "/2026/12/12/this-week-in-package-management.html"
       ]
+    },
+    {
+      "url": "/2026/12/12/this-week-in-package-management.html",
+      "title": "This Week in Package Management: 12 December 2026",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/16/this-week-in-source-control.html"
+      ]
     }
   ],
   "external_links": {
-    "total": 6641,
-    "unique": 5380,
+    "total": 6673,
+    "unique": 5408,
     "domains": [
       {
         "host": "github.com",
-        "count": 2280,
-        "posts": 188
+        "count": 2287,
+        "posts": 189
       },
       {
         "host": "en.wikipedia.org",
@@ -1946,14 +1954,14 @@
         "posts": 19
       },
       {
+        "host": "fzakaria.com",
+        "count": 24,
+        "posts": 14
+      },
+      {
         "host": "changelog.com",
         "count": 23,
         "posts": 5
-      },
-      {
-        "host": "fzakaria.com",
-        "count": 23,
-        "posts": 13
       },
       {
         "host": "blog.packagist.com",
@@ -1991,6 +1999,11 @@
         "posts": 12
       },
       {
+        "host": "codeberg.org",
+        "count": 15,
+        "posts": 12
+      },
+      {
         "host": "rubygems.org",
         "count": 15,
         "posts": 11
@@ -2009,6 +2022,11 @@
         "host": "www.rfc-editor.org",
         "count": 14,
         "posts": 3
+      },
+      {
+        "host": "blog.github.com",
+        "count": 13,
+        "posts": 2
       },
       {
         "host": "daniel.haxx.se",
@@ -2046,11 +2064,6 @@
         "posts": 8
       },
       {
-        "host": "codeberg.org",
-        "count": 12,
-        "posts": 11
-      },
-      {
         "host": "doi.org",
         "count": 12,
         "posts": 9
@@ -2078,7 +2091,7 @@
       {
         "host": "mastodon.social",
         "count": 11,
-        "posts": 64
+        "posts": 65
       },
       {
         "host": "medium.com",
@@ -2156,6 +2169,11 @@
         "posts": 8
       },
       {
+        "host": "blog.gitea.com",
+        "count": 9,
+        "posts": 7
+      },
+      {
         "host": "bun.com",
         "count": 9,
         "posts": 9
@@ -2204,11 +2222,6 @@
         "host": "www.stepsecurity.io",
         "count": 9,
         "posts": 7
-      },
-      {
-        "host": "blog.gitea.com",
-        "count": 8,
-        "posts": 6
       },
       {
         "host": "brew.sh",
@@ -2506,6 +2519,11 @@
         "posts": 4
       },
       {
+        "host": "news.ycombinator.com",
+        "count": 5,
+        "posts": 5
+      },
+      {
         "host": "opam.ocaml.org",
         "count": 5,
         "posts": 6
@@ -2604,11 +2622,6 @@
         "host": "hexdocs.pm",
         "count": 4,
         "posts": 5
-      },
-      {
-        "host": "news.ycombinator.com",
-        "count": 4,
-        "posts": 4
       },
       {
         "host": "nodejs.org",
@@ -2808,7 +2821,7 @@
       {
         "host": "lobste.rs",
         "count": 3,
-        "posts": 9
+        "posts": 10
       },
       {
         "host": "manpages.debian.org",
@@ -3026,11 +3039,6 @@
         "posts": 1
       },
       {
-        "host": "blog.github.com",
-        "count": 2,
-        "posts": 1
-      },
-      {
         "host": "blog.sigstore.dev",
         "count": 2,
         "posts": 2
@@ -3221,6 +3229,11 @@
         "posts": 1
       },
       {
+        "host": "gitlab.com",
+        "count": 2,
+        "posts": 2
+      },
+      {
         "host": "gittuf.dev",
         "count": 2,
         "posts": 3
@@ -3312,6 +3325,11 @@
       },
       {
         "host": "mako.cc",
+        "count": 2,
+        "posts": 2
+      },
+      {
+        "host": "marketplace.visualstudio.com",
         "count": 2,
         "posts": 2
       },
@@ -3882,6 +3900,11 @@
       },
       {
         "host": "blog.container-solutions.com",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "blog.dera.page",
         "count": 1,
         "posts": 1
       },
@@ -4911,11 +4934,6 @@
         "posts": 1
       },
       {
-        "host": "gitlab.com",
-        "count": 1,
-        "posts": 1
-      },
-      {
         "host": "gitlab.gnome.org",
         "count": 1,
         "posts": 1
@@ -5068,7 +5086,7 @@
       {
         "host": "hyperknot.com",
         "count": 1,
-        "posts": 1
+        "posts": 2
       },
       {
         "host": "iain.rocks",
@@ -5357,11 +5375,6 @@
       },
       {
         "host": "manifold.markets",
-        "count": 1,
-        "posts": 1
-      },
-      {
-        "host": "marketplace.visualstudio.com",
         "count": 1,
         "posts": 1
       },
@@ -6227,6 +6240,11 @@
       },
       {
         "host": "swiftpackageindexing.transistor.fm",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "tadhglewis.dev",
         "count": 1,
         "posts": 1
       },
