@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T20:22:34Z",
-  "cutoff": "2026-11-18T20:22:09Z",
+  "generated": "2026-12-18T21:22:23Z",
+  "cutoff": "2026-11-18T21:22:16Z",
   "feed_count": 104,
-  "item_count": 280,
+  "item_count": 281,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "8.3.0.15",
+      "url": "https://github.com/NuGet/NuGet.Client/releases/tag/8.3.0.15",
+      "published": "2026-12-18T20:36:14Z",
+      "preview": "Tag 8.3.0.15",
+      "source": "NuGet Client releases",
+      "category": ".NET"
+    },
     {
       "title": "GitHub Copilot models deprecated on December 18, 2026",
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
@@ -1231,14 +1239,6 @@
       "category": ".NET"
     },
     {
-      "title": "5.11.8.1",
-      "url": "https://github.com/NuGet/NuGet.Client/releases/tag/5.11.8.1",
-      "published": "2026-12-09T01:05:05Z",
-      "preview": "NuGet 5.11.8.1",
-      "source": "NuGet Client releases",
-      "category": ".NET"
-    },
-    {
       "title": "4.1.2 Released",
       "url": "https://blog.rubygems.org/2026/12/09/4.1.2-released.html",
       "published": "2026-12-09T00:00:00Z",
@@ -1709,6 +1709,14 @@
       "preview": "SECURITY ADVISORIES: Upgrade Go toolchain to 1.26.11 to address GO-2026-6859, an HTTP/1 server crash due to a MaxBytesReader header race. ( #4831 ) ssh connection for provisioners now uses bastion_host_key correctly instead of using the host_key as it did before. ( #4886 ) ❗ This change can be considered also a breaking change for those that use host_key and bastion configurations. Before this change host_key was used instead of bastion_host_key . If you are in a situation like that, you need to add the bastion_host_key configuration pointing to the same value as host_key . BUG FIXES: Download",
       "source": "OpenTofu releases",
       "category": "Infrastructure as Code"
+    },
+    {
+      "title": "v2.29.8",
+      "url": "https://github.com/pdm-project/pdm/releases/tag/2.29.8",
+      "published": "2026-11-30T09:07:05Z",
+      "preview": "Features & Improvements Retain dependency extra markers in lockfiles and evaluate them against the parent package's extras when traversing dependencies. ( #2638 ) Allow specifying lock targets in pyproject.toml via tool.pdm.lock.targets . ( #3188 ) Add python.auto_install config (env var PDM_PYTHON_AUTO_INSTALL ) to disable automatically installing a Python interpreter when no matching one is found. ( #4022 ) Bug Fixes Stop the HTTP cache from being cleared every time a client is created, which made concurrent hash fetching fail and left packages without files in pdm.lock and exported pylock.t",
+      "source": "PDM releases",
+      "category": "Python"
     },
     {
       "title": "7.0.18",
