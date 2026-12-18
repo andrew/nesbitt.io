@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T16:22:58Z",
-  "cutoff": "2026-11-18T16:22:52Z",
+  "generated": "2026-12-18T17:23:14Z",
+  "cutoff": "2026-11-18T17:23:07Z",
   "feed_count": 104,
   "item_count": 281,
   "categories": [
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v2026.12.12",
+      "title": "v2026.12.12: `mise doctor` checks installs against mise.lock, and `--bump` now updates skills",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.12",
-      "published": "2026-12-18T14:05:51Z",
-      "preview": "(deps) update GitHub Actions with arbitre by @jdx in [ #17059 ](h…",
+      "published": "2026-12-18T16:58:24Z",
+      "preview": "With experimental verify_installs on, mise doctor can now check installed tools against mise.lock without reinstalling anything, and mise lock records Windows install trees for every backend. --bump now updates [skills] versions. mise deps upgrade github-actions moves to arbitre. This release also fixes lockfile, dotfiles and Windows bugs. Added mise doctor reports tools whose files differ from mise.lock (experimental). With verify_installs on, a new install_trees section lists each installed tool as verified , differs or not_verified (with a reason). A tool whose files differ is reported as a",
       "source": "mise releases",
       "category": "Multi-language"
     },
