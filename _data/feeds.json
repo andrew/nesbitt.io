@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T03:24:28Z",
-  "cutoff": "2026-11-18T03:24:22Z",
+  "generated": "2026-12-18T04:23:59Z",
+  "cutoff": "2026-11-18T04:23:54Z",
   "feed_count": 104,
   "item_count": 282,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.41.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.41.3",
+      "published": "2026-12-18T03:36:07Z",
+      "preview": "45.41.3 (2026-12-18) Bug Fixes deps: update renovate-base-image to v14.16.2 (main) ( #49072 ) ( 815e82d )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.41.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.41.2",
@@ -421,14 +429,6 @@
       "preview": "Bug fixes Concretizer: compiler_mixing: false restricts mixing per language, instead of forcing one compiler for C, C++ and Fortran across all dependencies #51796 %virtual=provider in a when= condition only matches when the package itself depends on the virtual #51923 Fix unsatisfiable solves when one package depends on a virtual through one provider and another package through a different provider #52003 Allow multiple py-setuptools-scm specs in a dependency graph #52595 Environments: Record namespaces of abstract roots when concretizing, so namespaced specs are not re-concretized every time ",
       "source": "Spack releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "45.39.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.39.2",
-      "published": "2026-12-17T10:04:55Z",
-      "preview": "45.39.2 (2026-12-17) Bug Fixes workers/lookup: keep an exact current version for deprecated releases and custom managers ( #48310 ) ( b759d01 ) Miscellaneous Chores deps: update dependency knip to v6.54.0 (main) ( #49001 ) ( 13128be ) deps: update dependency knip to v6.55.0 (main) ( #49022 ) ( 12b0a29 ) deps: update dependency tar to v8.1.6 (main) ( #49025 ) ( d3c8b18 ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.38 (main) ( #49026 ) ( e37d43e )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "pnpm 12.30.1",
