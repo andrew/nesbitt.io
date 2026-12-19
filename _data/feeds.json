@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T19:21:30Z",
-  "cutoff": "2026-11-19T19:21:26Z",
+  "generated": "2026-12-19T20:23:06Z",
+  "cutoff": "2026-11-19T20:23:01Z",
   "feed_count": 104,
   "item_count": 277,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.44.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.44.0",
+      "published": "2026-12-19T19:59:48Z",
+      "preview": "45.44.0 (2026-12-19) Features presets/workarounds: add Mend Renovate Self-Hosted image versioning ( #49016 ) ( 1e1a51f ) Documentation docker-build-process: correct commands ( #48933 ) ( 2b422d0 ) major-release: add missing reference for GitLab runner ( #48802 ) ( 8e67f55 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "v2026.12.14",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.14",
@@ -267,14 +275,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.1",
       "published": "2026-12-18T12:50:20Z",
       "preview": "45.43.1 (2026-12-18) Build System deps: update dependency node-html-parser to v9.0.18 (main) ( #49082 ) ( fb16e68 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.43.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.0",
-      "published": "2026-12-18T11:04:22Z",
-      "preview": "45.43.0 (2026-12-18) Features config: add global urlReplacements option for Maven Datasource ( #47690 ) ( a476adc ) Miscellaneous Chores config: migrate Renovate config ( #49079 ) ( 51e7fe6 ) deps: update dependency re2js@>=2.2.0 <2.8.7 to v2.11.0 (main) ( #49078 ) ( e444315 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
