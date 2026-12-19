@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-19T00:36:54Z",
-  "cutoff": "2026-11-19T00:36:48Z",
+  "generated": "2026-12-19T02:24:24Z",
+  "cutoff": "2026-11-19T02:24:01Z",
   "feed_count": 104,
-  "item_count": 283,
+  "item_count": 281,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.43.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.3",
+      "published": "2026-12-19T01:59:34Z",
+      "preview": "45.43.3 (2026-12-19) Bug Fixes deps: update renovate-base-image to v14.16.5 (main) ( #49090 ) ( 4145014 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
@@ -293,14 +301,6 @@
       "preview": "Release Notes Released on 2026-12-17. As uv matures, we're increasingly focused on making its behavior consistent and predictable. Since we released uv 0.13.0 in October, we've accumulated a number of changes that improve correctness, security, and reproducibility. With this release, we've also realized our long-standing goal of making uv's cache content-addressed, which provides significant space savings at scale. As in previous releases, we've marked many of these changes as breaking out of an abundance of caution. We expect most users to be able to upgrade without making changes. Breaking c",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "45.40.4",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.40.4",
-      "published": "2026-12-17T22:54:19Z",
-      "preview": "45.40.4 (2026-12-17) Bug Fixes deps: update renovate-base-image to v14.15.3 (main) ( #49062 ) ( 8bd4297 ) Miscellaneous Chores deps: update dependency pnpm to v11.29.1 (main) ( #49060 ) ( 42bdfcc )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "List GitHub Code Quality findings with the GitHub MCP server",
@@ -1511,14 +1511,6 @@
       "category": "Multi-language"
     },
     {
-      "title": "MacPorts 2.13.0 beta 1",
-      "url": "https://github.com/macports/macports-base/releases/tag/v2.13.0-beta1",
-      "published": "2026-12-04T10:24:04Z",
-      "preview": "Changes since 2.12.7: Added a --purge option for 'port clean' that quickly and unconditionally deletes all files of the chosen type(s). (jmr in 22e1abd ) Added a -T flag to prepend ISO 8601 timestamps to each line of output, and elapsed time logging for each phase. ( #2020 , herbygillot in 037d168 ) The extract commands for distfiles are now auto-detected based on the file suffix, including for multiple distfiles with different archive formats. Setting the use_* options ( use_bzip2 , use_xz , etc) now just sets extract.suffix appropriately. If the correct extract command is not discovered base",
-      "source": "MacPorts releases",
-      "category": "System"
-    },
-    {
       "title": "pnpm 12.27.0",
       "url": "https://pnpm.io/blog/releases/12.27.0",
       "published": "2026-12-04T00:00:00Z",
@@ -2277,14 +2269,6 @@
       "preview": "This is a security release. It updates lsquic, c-ares, SQLite, llhttp and BoringSSL.",
       "source": "Bun Blog",
       "category": "JavaScript"
-    },
-    {
-      "title": "7.0.15",
-      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.15",
-      "published": "2026-11-19T01:53:22Z",
-      "preview": "What's Changed Fetch a bottle's own manifest from the API by @MikeMcQuaid in #24605 Verify Sigstore bundles in Ruby by @MikeMcQuaid in #24611 Widen portable tests and Linux cask coverage by @MikeMcQuaid in #24621 cleanup: warn once about untrusted cache entries by @krehel in #24630 Reduce RuboCop block length to 100 by @MikeMcQuaid in #24633 formula_installer: allow postinstall writes to prefix libexec by @adrum in #24622 bump: add crates.io release cooldown by @daeho-ro in #24616 unpack_strategy/dmg: use diskutil image attach on macOS 27.2 by @bevanjkay in #24632 autoremove: keep kegs require",
-      "source": "Homebrew releases",
-      "category": "System"
     }
   ]
 }
