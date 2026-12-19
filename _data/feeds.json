@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T12:24:40Z",
-  "cutoff": "2026-11-19T12:24:33Z",
+  "generated": "2026-12-19T13:22:29Z",
+  "cutoff": "2026-11-19T13:22:23Z",
   "feed_count": 104,
   "item_count": 279,
   "categories": [
@@ -23,12 +23,20 @@
   ],
   "items": [
     {
-      "title": "v2026.12.13",
+      "title": "v2026.12.13: Grouped upgrade pull requests, a rebase box, and a prompt setting that fails instead of asking",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.13",
-      "published": "2026-12-19T10:28:36Z",
-      "preview": "(bootstrap) run the terminate_process post-install step for bre…",
+      "published": "2026-12-19T13:00:03Z",
+      "preview": "Upgrade pull requests can now be declared as groups in mise.toml , opened by any mise deps upgrade provider, rebased on demand with a checkbox, and closed once they go stale. A new prompt setting makes mise fail instead of waiting on a question nobody will answer. This release also fixes bugs in registry version caps, self-update downloads, skills, dotfiles and identity-layout installs. Added Upgrade pull requests (experimental) Groups in mise.toml . An [upgrade_prs] table declares groups, and one mise upgrade --pr opens a pull request per group on mise/upgrade-<group> . A tool or package goes",
       "source": "mise releases",
       "category": "Multi-language"
+    },
+    {
+      "title": "45.43.6",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.6",
+      "published": "2026-12-19T12:47:05Z",
+      "preview": "45.43.6 (2026-12-19) Bug Fixes deps: update renovate-base-image to v14.16.7 (main) ( #49095 ) ( e8d8de1 ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.46 (main) ( #49094 ) ( 820d2a5 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
     },
     {
       "title": "mise-daemons-v2026.12.16",
@@ -259,14 +267,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.41.3",
       "published": "2026-12-18T03:36:07Z",
       "preview": "45.41.3 (2026-12-18) Bug Fixes deps: update renovate-base-image to v14.16.2 (main) ( #49072 ) ( 815e82d )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.41.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.41.2",
-      "published": "2026-12-18T02:48:23Z",
-      "preview": "45.41.2 (2026-12-18) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.44 (main) ( #49070 ) ( ea57e9f ) Build System deps: update dependency node to v26.15.1 (main) ( #49069 ) ( d41526a )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
