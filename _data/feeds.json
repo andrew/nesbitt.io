@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:21:37Z",
-  "cutoff": "2026-11-19T21:21:31Z",
+  "generated": "2026-12-19T22:22:00Z",
+  "cutoff": "2026-11-19T22:21:54Z",
   "feed_count": 104,
   "item_count": 265,
   "categories": [
@@ -23,6 +23,14 @@
   ],
   "items": [
     {
+      "title": "v2026.12.14: Per-host HTTP credentials for private mirrors and PyPI indexes",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.14",
+      "published": "2026-12-19T21:33:57Z",
+      "preview": "A new http.credentials setting lets mise get a login for a private mirror from a command or a git credential helper, so you don't have to store it in ~/.netrc . mise also passes that login to uv for private PyPI indexes. Experimental [upgrade_prs] groups gain several matching options and a new docs page. The release also fixes a credential-helper deadlock, unreadable files in apps installed from HFS+ DMGs, and pruning after mise upgrade . Added http.credentials for private mirrors. mise can now fetch a login for a host when it makes the request. It runs a shell command , or git credential fill",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
       "published": "2026-12-19T20:39:12Z",
@@ -37,14 +45,6 @@
       "preview": "45.44.0 (2026-12-19) Features presets/workarounds: add Mend Renovate Self-Hosted image versioning ( #49016 ) ( 1e1a51f ) Documentation docker-build-process: correct commands ( #48933 ) ( 2b422d0 ) major-release: add missing reference for GitLab runner ( #48802 ) ( 8e67f55 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v2026.12.14",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.14",
-      "published": "2026-12-19T19:12:13Z",
-      "preview": "(cli) add -g shorthand for --global on upgrade, outdated and ru…",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "mise-system-v2026.12.17",
