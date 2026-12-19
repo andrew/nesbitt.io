@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T10:21:49Z",
-  "cutoff": "2026-11-19T10:21:44Z",
+  "generated": "2026-12-19T11:21:49Z",
+  "cutoff": "2026-11-19T11:21:44Z",
   "feed_count": 104,
   "item_count": 280,
   "categories": [
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.13",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.13",
+      "published": "2026-12-19T10:28:36Z",
+      "preview": "(bootstrap) run the terminate_process post-install step for bre…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-daemons-v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.16",
+      "published": "2026-12-19T10:28:12Z",
+      "preview": "Release mise-daemons 2026.12.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.16",
+      "published": "2026-12-19T10:27:55Z",
+      "preview": "Release mise-oci 2026.12.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.16",
+      "published": "2026-12-19T10:27:36Z",
+      "preview": "Release mise-system 2026.12.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.16",
+      "published": "2026-12-19T10:27:17Z",
+      "preview": "Release vfox 2026.12.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.16",
+      "published": "2026-12-19T10:26:58Z",
+      "preview": "Release mise-system-packages 2026.12.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.16",
+      "published": "2026-12-19T10:26:39Z",
+      "preview": "Release mise-ui 2026.12.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.16",
+      "published": "2026-12-19T10:26:21Z",
+      "preview": "Release mise-util 2026.12.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.16",
+      "published": "2026-12-19T10:26:02Z",
+      "preview": "Release mise-sigstore 2026.12.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.16",
+      "published": "2026-12-19T10:25:44Z",
+      "preview": "Release mise-settings 2026.12.16",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-17-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-17-a",
@@ -117,86 +197,6 @@
       "preview": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
-    },
-    {
-      "title": "v2026.12.12: `mise doctor` checks installs against mise.lock, and `--bump` now updates skills",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.12",
-      "published": "2026-12-18T16:58:24Z",
-      "preview": "With experimental verify_installs on, mise doctor can now check installed tools against mise.lock without reinstalling anything, and mise lock records Windows install trees for every backend. --bump now updates [skills] versions. mise deps upgrade github-actions moves to arbitre. This release also fixes lockfile, dotfiles and Windows bugs. Added mise doctor reports tools whose files differ from mise.lock (experimental). With verify_installs on, a new install_trees section lists each installed tool as verified , differs or not_verified (with a reason). A tool whose files differ is reported as a",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-daemons-v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.15",
-      "published": "2026-12-18T14:05:24Z",
-      "preview": "Release mise-daemons 2026.12.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.15",
-      "published": "2026-12-18T14:05:06Z",
-      "preview": "Release mise-oci 2026.12.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.15",
-      "published": "2026-12-18T14:04:48Z",
-      "preview": "Release mise-system 2026.12.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.15",
-      "published": "2026-12-18T14:04:28Z",
-      "preview": "Release vfox 2026.12.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.15",
-      "published": "2026-12-18T14:04:08Z",
-      "preview": "Release mise-system-packages 2026.12.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.15",
-      "published": "2026-12-18T14:03:48Z",
-      "preview": "Release mise-ui 2026.12.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.15",
-      "published": "2026-12-18T14:03:27Z",
-      "preview": "Release mise-util 2026.12.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.15",
-      "published": "2026-12-18T14:03:05Z",
-      "preview": "Release mise-sigstore 2026.12.15",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.15",
-      "published": "2026-12-18T14:02:43Z",
-      "preview": "Release mise-settings 2026.12.15",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "AI Scan adds alerts for weak and classical cryptography",
