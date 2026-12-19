@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T18:23:32Z",
-  "cutoff": "2026-11-19T18:23:27Z",
+  "generated": "2026-12-19T19:21:30Z",
+  "cutoff": "2026-11-19T19:21:26Z",
   "feed_count": 104,
   "item_count": 277,
   "categories": [
@@ -22,6 +22,54 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.14",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.14",
+      "published": "2026-12-19T19:12:13Z",
+      "preview": "(cli) add -g shorthand for --global on upgrade, outdated and ru…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.17",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.17",
+      "published": "2026-12-19T19:11:13Z",
+      "preview": "Release mise-system 2026.12.17",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.17",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.17",
+      "published": "2026-12-19T19:10:53Z",
+      "preview": "Release vfox 2026.12.17",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.17",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.17",
+      "published": "2026-12-19T19:10:13Z",
+      "preview": "Release mise-ui 2026.12.17",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.17",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.17",
+      "published": "2026-12-19T19:09:54Z",
+      "preview": "Release mise-util 2026.12.17",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-19T18:58:31Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
     {
       "title": "45.43.9",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.9",
@@ -71,22 +119,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "mise-daemons-v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.16",
-      "published": "2026-12-19T10:28:12Z",
-      "preview": "Release mise-daemons 2026.12.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.16",
-      "published": "2026-12-19T10:27:55Z",
-      "preview": "Release mise-oci 2026.12.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "mise-system-v2026.12.16",
       "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.16",
       "published": "2026-12-19T10:27:36Z",
@@ -99,14 +131,6 @@
       "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.16",
       "published": "2026-12-19T10:27:17Z",
       "preview": "Release vfox 2026.12.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.16",
-      "published": "2026-12-19T10:26:58Z",
-      "preview": "Release mise-system-packages 2026.12.16",
       "source": "mise releases",
       "category": "Multi-language"
     },
@@ -127,22 +151,6 @@
       "category": "Multi-language"
     },
     {
-      "title": "mise-sigstore-v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.16",
-      "published": "2026-12-19T10:26:02Z",
-      "preview": "Release mise-sigstore 2026.12.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.16",
-      "published": "2026-12-19T10:25:44Z",
-      "preview": "Release mise-settings 2026.12.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-17-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-17-a",
       "published": "2026-12-19T09:58:03Z",
@@ -157,14 +165,6 @@
       "preview": "45.43.5 (2026-12-19) Build System deps: update dependency cronstrue to v3.68.0 (main) ( #49093 ) ( d361167 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-19T07:54:20Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "45.43.4",
