@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T03:23:39Z",
-  "cutoff": "2026-11-19T03:23:34Z",
+  "generated": "2026-12-19T04:22:57Z",
+  "cutoff": "2026-11-19T04:22:53Z",
   "feed_count": 104,
   "item_count": 282,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.43.4",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.4",
+      "published": "2026-12-19T03:48:18Z",
+      "preview": "45.43.4 (2026-12-19) Build System deps: update dependency node-html-parser to v9.0.20 (main) ( #49091 ) ( e383801 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.43.3",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.3",
@@ -261,14 +269,6 @@
       "preview": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
-    },
-    {
-      "title": "45.41.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.41.0",
-      "published": "2026-12-18T00:58:12Z",
-      "preview": "45.41.0 (2026-12-18) Features deps: update renovate-base-image to v14.16.0 (main) ( #49066 ) ( 9922441 ) Miscellaneous Chores deps: update dependency astral-sh/uv to v0.14.0 (main) ( #49063 ) ( 2ce6317 ) deps: update dependency uv to v0.14.0 (main) ( #49064 ) ( 7d2dd70 ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.42 (main) ( #49065 ) ( 45bbb1e )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "GitHub Copilot app versions now available in the usage metrics API",
