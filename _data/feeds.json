@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-19T08:22:46Z",
-  "cutoff": "2026-11-19T08:22:41Z",
+  "generated": "2026-12-19T09:23:47Z",
+  "cutoff": "2026-11-19T09:23:42Z",
   "feed_count": 104,
-  "item_count": 281,
+  "item_count": 280,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.43.5",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.5",
+      "published": "2026-12-19T08:46:40Z",
+      "preview": "45.43.5 (2026-12-19) Build System deps: update dependency cronstrue to v3.68.0 (main) ( #49093 ) ( d361167 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
@@ -251,14 +259,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.41.2",
       "published": "2026-12-18T02:48:23Z",
       "preview": "45.41.2 (2026-12-18) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.44 (main) ( #49070 ) ( ea57e9f ) Build System deps: update dependency node to v26.15.1 (main) ( #49069 ) ( d41526a )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.41.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.41.1",
-      "published": "2026-12-18T01:55:44Z",
-      "preview": "45.41.1 (2026-12-18) Bug Fixes deps: update renovate-base-image to v14.16.1 (main) ( #49068 ) ( 08e65be ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.43 (main) ( #49067 ) ( 7ef15d5 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -2260,14 +2260,6 @@
       "published": "2026-11-19T12:00:00Z",
       "preview": "vlt v1.8.1 makes vlt install return sooner on a project that is already up to date, and fixes bugs in lockfile installs, vlt pack and semver range comparisons.",
       "source": "vlt Blog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Bun v1.4.5",
-      "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5",
-      "published": "2026-11-19T08:48:44Z",
-      "preview": "To install Bun v1.4.5 curl -fsSL https://bun.com/install | bash # or you can use npm # npm install -g bun Windows: powershell -c \" irm bun.com/install.ps1|iex \" To upgrade to Bun v1.4.5: bun upgrade Read Bun v1.4.5's release notes on Bun's blog Thanks to 3 contributors! @dylan-conway @Jarred-Sumner @robobun",
-      "source": "Bun releases",
       "category": "JavaScript"
     }
   ]
