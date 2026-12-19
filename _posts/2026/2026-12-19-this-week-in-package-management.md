@@ -19,17 +19,21 @@ GitHub's package firewall [now checks Python packages pulled from PyPI](https://
 
 [OpenTofu 1.13.12](https://github.com/opentofu/opentofu/releases/tag/v1.13.12) and [1.12.14](https://github.com/opentofu/opentofu/releases/tag/v1.12.14) fix [GHSA-6v8p-grxf-g7q5](https://github.com/opentofu/opentofu/security/advisories/GHSA-6v8p-grxf-g7q5), rated Medium. A module fetched during `tofu init` could call `file` or a related function in the source address of a child module, and OpenTofu then sent the contents of a file from anywhere on disk to the server named in that address. In the fixed releases, those expressions in a module from a remote package can read only files from the same package.
 
+GitHub Apps [can now accept an Actions workflow's OIDC token](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/) in place of a stored private key. An organisation owner creates a workload federation policy that lists one repository, workflow file, branch and set of event types, and a matching run exchanges its token for a short-lived installation access token through `actions/create-github-app-token` 3.5.0 or later. The public preview covers private apps that are installable only on their owning organisation.
+
 ## Releases
+
+[Bun 1.5](https://bun.com/blog/bun-v1.5) adds an ahead-of-time compiler, a type checker, a linter and a formatter. The release has security fixes for `bun install`, `bunx`, `bun publish` and `bun pm pack`, and Bun now reads package tarballs more like npm does and rejects some malformed ones that it previously installed. `bun build --library` builds a package for publishing and writes a `package.json` with its `exports`, `types` and `files` fields set.
 
 [pnpm 12.30.0 to 12.30.1](https://pnpm.io/blog/releases/12.30.1) can install an npm package from `devDependencies` as a tool. pnpm links only the tool's commands into `node_modules/.bin`, so the project's code cannot import it, and hoists none of its dependencies. A config dependency, a package pnpm installs before resolution to supply shared settings, can now distribute patches for other dependencies. A patch can list the GHSA advisories it fixes, and `pnpm audit` suppresses those once the lockfile records the patch.
 
 [pnpm 13.0.0-alpha.0](https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0), the first pnpm 13 prerelease, installs from the global virtual store by default and writes `pnpm-lock.yaml` in a new `v13` format. A project gets a peer dependency only from its own dependencies or the workspace root's, where previously another workspace project could supply it. pnpm also caches dependency builds that change no files in their package, so later installs on the same machine reuse the package without running its scripts.
 
-[mise 2026.12.7 to 2026.12.11](https://github.com/jdx/mise/releases/tag/v2026.12.11) adds [`mise sbom`](https://github.com/jdx/mise/pull/16833), which prints a CycloneDX 1.6 SBOM of a project's tools with the download URL and checksum for every platform in `mise.lock`. The experimental [`mise deps upgrade`](https://github.com/jdx/mise/pull/16921) refreshes a project's Cargo, npm, uv, Bundler and Go lockfiles, GitHub Actions pins and Docker image digests, and `--minimum-release-age` limits upgrades to releases older than the given age. With [`verify_installs`](https://github.com/jdx/mise/pull/16974), `mise.lock` records a digest of each tool's unpacked files and `mise install` reinstalls a tool whose files have changed.
+[mise 2026.12.7 to 2026.12.12](https://github.com/jdx/mise/releases/tag/v2026.12.12) adds [`mise sbom`](https://github.com/jdx/mise/pull/16833), which prints a CycloneDX 1.6 SBOM of a project's tools with the download URL and checksum for every platform in `mise.lock`. The experimental [`mise deps upgrade`](https://github.com/jdx/mise/pull/16921) refreshes a project's Cargo, npm, uv, Bundler and Go lockfiles, GitHub Actions pins and Docker image digests, and `--minimum-release-age` limits upgrades to releases older than the given age. With [`verify_installs`](https://github.com/jdx/mise/pull/16974), `mise.lock` records a digest of each tool's unpacked files and `mise install` reinstalls a tool whose files have changed.
 
 [Conda 26.11.0](https://github.com/conda/conda/releases/tag/26.11.0) adds `conda plugins install`, `remove` and `update` subcommands that validate plugin packages before installing or updating them. Channel credentials are no longer written to `repodata_record.json` entries in the package cache.
 
-[Renovate 45.29.0 to 45.41.3](https://github.com/renovatebot/renovate/releases/tag/45.41.3) [exempts security updates from npm's minimum release age](https://github.com/renovatebot/renovate/pull/48763) when `minimumReleaseAgeExcludeSecurityUpdates` is set. Renovate passes `--min-release-age-exclude` for those packages while it updates the lock file, so npm 11.17.0 or later installs the fixed version despite a `min-release-age` in `.npmrc`. Updating the Maven Wrapper runs `./mvnw` from the repository checkout, which can execute arbitrary code, and self-hosted administrators [now have to opt in to it](https://github.com/renovatebot/renovate/pull/48854).
+[Renovate 45.29.0 to 45.43.4](https://github.com/renovatebot/renovate/releases/tag/45.43.4) [exempts security updates from npm's minimum release age](https://github.com/renovatebot/renovate/pull/48763) when `minimumReleaseAgeExcludeSecurityUpdates` is set. Renovate passes `--min-release-age-exclude` for those packages while it updates the lock file, so npm 11.17.0 or later installs the fixed version despite a `min-release-age` in `.npmrc`. Updating the Maven Wrapper runs `./mvnw` from the repository checkout, which can execute arbitrary code, and self-hosted administrators [now have to opt in to it](https://github.com/renovatebot/renovate/pull/48854).
 
 [DNF5 5.4.10.0](https://github.com/rpm-software-management/dnf5/releases/tag/5.4.10.0) requires authorisation in `dnf5daemon-server` for staging offline transactions. `dnf5 clean` stops at symlinks in the repository cache, and the copr plugin validates repository ids.
 
@@ -50,7 +54,7 @@ Also out:
 - [pipx 1.21.8](https://github.com/pypa/pipx/releases/tag/1.21.8)
 - [sbt 2.1.3](https://github.com/sbt/sbt/releases/tag/v2.1.3)
 - [Nix 2.36.1](https://github.com/NixOS/nix/releases/tag/2.36.1)
-- [NuGet Client 8.3.0.12](https://github.com/NuGet/NuGet.Client/releases/tag/8.3.0.12)
+- [NuGet Client 8.3.0.15](https://github.com/NuGet/NuGet.Client/releases/tag/8.3.0.15)
 - [diffoscope 342](https://diffoscope.org/news/diffoscope-342-released/)
 - [vlt 1.10.1](https://github.com/vltpkg/vltpkg/releases/tag/v1.10.1)
 - [Spack 1.2.3](https://github.com/spack/spack/releases/tag/v1.2.3), [1.1.2](https://github.com/spack/spack/releases/tag/v1.1.2) and [1.0.5](https://github.com/spack/spack/releases/tag/v1.0.5)
@@ -74,6 +78,8 @@ In a second post, [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qe
 
 The PHP Foundation's Ecosystem Security Team, funded by Alpha-Omega, [has a new lead and two new members](https://thephp.foundation/blog/2026/12/15/the-next-step-of-the-ecosystem-security-team/). Alexandre Daubois writes that security reports to php-src are now triaged by Tamis, an automated harness that flags duplicates and prepares each report for a human reviewer. For the next six months the team plans to add widely used libraries to its work on the PHP runtime.
 
+In [Highly available Private Packagist Self-Hosted on Kubernetes](https://blog.packagist.com/highly-available-private-packagist-self-hosted-on-kubernetes/), the Private Packagist team powers off a node while three `composer install` loops run against a three-node cluster. With three repository replicas all 479 runs succeeded, because Composer retries a failed GET up to three times and the retries reached the other pods. On a single replica, 25 of 363 runs failed and the repository was unreachable for six minutes.
+
 ## Papers
 
 [Independent Rebuilding of Rust Crates: An Empirical Study](https://arxiv.org/abs/2612.21103) (Chenye Ni et al., arXiv) rebuilds 20,000 crates.io releases with OSS-Rebuild and reproduces 10.3% byte for byte. 68.6% of runs stop before comparison, mostly while locating the source, determining the toolchain or preparing the dependency index. Of the 4,229 releases whose bytes differ, 1,717 differ only in archive properties such as timestamps or in the recorded commit identifier. The most common cause among the rest is the Cargo version.
@@ -88,10 +94,19 @@ Dependabot version updates [can be triggered through the REST API](https://blog.
 
 From February 2027 PostgreSQL [will ship minor releases every two months](https://www.postgresql.org/about/news/changes-to-the-postgresql-minor-release-schedule-3482/), on the second Thursday of even-numbered months. The project has fixed more security vulnerabilities in the past six months than in the ten years before, and the new schedule shortens the time between a fix and its release.
 
+The crates.io API [will return a crate's versions, keywords and categories only on request](https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/) from 1 February 2027, and the versions endpoint will paginate every response, ten to a page by default. `GET /api/v1/crates/{name}` receives roughly 62 million requests a week and some of its responses are several megabytes. Cargo uses the sparse index, which has every version of a crate in one file with no rate limits, and the crates.io team recommends it to other clients.
+
 FOSDEM 2027 has [a PHP devroom for the first time since 2019](https://thephp.foundation/blog/2026/12/11/php-devroom-at-fosdem-2027/), on the morning of Sunday 31 January, with a schedule of talks on open source security.
 
 ## git-pkgs
 
-I tagged [bibtex v0.1.1](https://github.com/git-pkgs/bibtex/releases/tag/v0.1.1), [clone v0.8.0](https://github.com/git-pkgs/clone/releases/tag/v0.8.0), [manifests v0.16.0](https://github.com/git-pkgs/manifests/releases/tag/v0.16.0), [proxy v0.13.0](https://github.com/git-pkgs/proxy/releases/tag/v0.13.0) and [registries v0.16.0](https://github.com/git-pkgs/registries/releases/tag/v0.16.0).
+I tagged 6 repos this week:
+
+- [bibtex v0.1.1](https://github.com/git-pkgs/bibtex/releases/tag/v0.1.1)
+- [clone v0.8.0](https://github.com/git-pkgs/clone/releases/tag/v0.8.0)
+- [manifests v0.16.0](https://github.com/git-pkgs/manifests/releases/tag/v0.16.0)
+- [pom v0.1.10](https://github.com/git-pkgs/pom/releases/tag/v0.1.10)
+- [proxy v0.13.0](https://github.com/git-pkgs/proxy/releases/tag/v0.13.0)
+- [registries v0.16.0](https://github.com/git-pkgs/registries/releases/tag/v0.16.0)
 
 Send links for next week to [@andrewnez@mastodon.social](https://mastodon.social/@andrewnez).
