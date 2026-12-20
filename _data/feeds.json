@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T05:22:29Z",
-  "cutoff": "2026-11-20T05:22:23Z",
+  "generated": "2026-12-20T06:29:19Z",
+  "cutoff": "2026-11-20T06:29:14Z",
   "feed_count": 104,
   "item_count": 265,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-20T06:11:18Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
     {
       "title": "45.44.4",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.44.4",
@@ -61,14 +69,6 @@
       "preview": "A new http.credentials setting lets mise get a login for a private mirror from a command or a git credential helper, so you don't have to store it in ~/.netrc . mise also passes that login to uv for private PyPI indexes. Experimental [upgrade_prs] groups gain several matching options and a new docs page. The release also fixes a credential-helper deadlock, unreadable files in apps installed from HFS+ DMGs, and pruning after mise upgrade . Added http.credentials for private mirrors. mise can now fetch a login for a host when it makes the request. It runs a shell command , or git credential fill",
       "source": "mise releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-19T20:39:12Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "45.44.0",
