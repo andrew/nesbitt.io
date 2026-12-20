@@ -5,7 +5,7 @@
     lists, updated daily.
   stars: 228
   language:
-  pushed_at: '2026-12-13T00:37:42Z'
+  pushed_at: '2026-12-20T00:27:07Z'
 - name: gitgres
   url: https://github.com/andrew/gitgres
   description: Store git objects and refs in PostgreSQL tables. Standard git push/clone
@@ -19,13 +19,13 @@
     about package management, software supply chain security, and open source infrastructure. '
   stars: 39
   language: JavaScript
-  pushed_at: '2026-12-13T06:36:24Z'
+  pushed_at: '2026-12-20T06:29:20Z'
 - name: gitballs
   url: https://github.com/andrew/gitballs
   description: Storing multiple tarballs in git to save space
   stars: 26
   language: Ruby
-  pushed_at: '2026-12-12T11:59:57Z'
+  pushed_at: '2026-12-18T18:57:28Z'
 - name: sidekiq-mcp
   url: https://github.com/andrew/sidekiq-mcp
   description: A Sidekiq plugin that provides an MCP (Model Context Protocol) server
@@ -60,26 +60,19 @@
     (PURLs) as defined by the PURL specification
   stars: 13
   language: Ruby
-  pushed_at: '2026-12-12T15:38:26Z'
+  pushed_at: '2026-12-18T12:00:11Z'
 - name: swhid
   url: https://github.com/andrew/swhid
   description: Generate and parse SoftWare Hash IDentifiers (SWHIDs)
   stars: 12
   language: Ruby
-  pushed_at: '2026-12-07T09:25:13Z'
+  pushed_at: '2026-12-14T08:07:24Z'
 - name: go-bundler
   url: https://github.com/andrew/go-bundler
   description: Go-style imports for Ruby
   stars: 12
   language: Ruby
   pushed_at: '2026-04-27T10:05:30Z'
-- name: pycon
-  url: https://github.com/andrew/pycon
-  description: Data collection and analysis for a PyCon talk on GitHub Actions security
-    across Python packages.
-  stars: 11
-  language: HTML
-  pushed_at: '2026-11-04T09:38:12Z'
 - name: state-of-oss-funding
   url: https://github.com/andrew/state-of-oss-funding
   description: 'The State of OSS Funding data: Insights from ecosyste.ms - talk at
@@ -87,43 +80,50 @@
   stars: 11
   language: HTML
   pushed_at: '2026-05-15T17:17:28Z'
-- name: typosquatting
-  url: https://github.com/andrew/typosquatting
-  description: Detect potential typosquatting packages across package ecosystems
-  stars: 10
-  language: Ruby
-  pushed_at: '2026-12-02T14:21:02Z'
-- name: json-schema-diff
-  url: https://github.com/andrew/json-schema-diff
-  description: Semantic diff for JSON files using JSON Schema metadata
-  stars: 10
-  language: Ruby
-  pushed_at: '2026-12-02T14:21:19Z'
+- name: pycon
+  url: https://github.com/andrew/pycon
+  description: Data collection and analysis for a PyCon talk on GitHub Actions security
+    across Python packages.
+  stars: 11
+  language: HTML
+  pushed_at: '2026-11-04T09:38:12Z'
 - name: hanami-sprockets
   url: https://github.com/andrew/hanami-sprockets
   description: An alternative to hanami-assets that doesn't rely on npm
   stars: 10
   language: Ruby
   pushed_at: '2026-12-04T13:23:25Z'
+- name: json-schema-diff
+  url: https://github.com/andrew/json-schema-diff
+  description: Semantic diff for JSON files using JSON Schema metadata
+  stars: 10
+  language: Ruby
+  pushed_at: '2026-12-02T14:21:19Z'
+- name: typosquatting
+  url: https://github.com/andrew/typosquatting
+  description: Detect potential typosquatting packages across package ecosystems
+  stars: 10
+  language: Ruby
+  pushed_at: '2026-12-02T14:21:02Z'
 - name: PBOM
   url: https://github.com/andrew/PBOM
   description: Paper Bill of Materials (PBOM) - Generate a paper bill of materials
     from the software of a paper
   stars: 9
   language: Ruby
-  pushed_at: '2026-08-09T17:36:22Z'
-- name: jekyll-standard-site
-  url: https://github.com/andrew/jekyll-standard-site
-  description: Jekyll plugin that emits standard.site verification artifacts
-  stars: 8
-  language: Ruby
-  pushed_at: '2026-12-02T14:20:17Z'
+  pushed_at: '2026-12-14T08:34:59Z'
 - name: swh-git
   url: https://github.com/andrew/swh-git
   description: Clone archived repositories from Software Heritage using ordinary Git.
   stars: 8
   language: Go
   pushed_at: '2026-12-01T09:11:19Z'
+- name: jekyll-standard-site
+  url: https://github.com/andrew/jekyll-standard-site
+  description: Jekyll plugin that emits standard.site verification artifacts
+  stars: 8
+  language: Ruby
+  pushed_at: '2026-12-02T14:20:17Z'
 - name: changelog-parser
   url: https://github.com/andrew/changelog-parser
   description: Parse changelog files into structured data
@@ -148,19 +148,19 @@
   description: Parse, generate, and validate Software Bill of Materials (SBOM)
   stars: 5
   language: Ruby
-  pushed_at: '2026-12-07T09:21:11Z'
+  pushed_at: '2026-12-14T07:33:25Z'
+- name: weekend-at-bernies
+  url: https://github.com/andrew/weekend-at-bernies
+  description: Data collection for Weekend at Bernie's blog post
+  stars: 5
+  language: Ruby
+  pushed_at: '2026-12-13T14:35:52Z'
 - name: homebrew-actions
   url: https://github.com/andrew/homebrew-actions
   description: Install GitHub Actions from a Homebrew tap
   stars: 5
   language: Ruby
   pushed_at: '2026-08-04T08:06:24Z'
-- name: weekend-at-bernies
-  url: https://github.com/andrew/weekend-at-bernies
-  description: Data collection for Weekend at Bernie's blog post
-  stars: 5
-  language: Ruby
-  pushed_at: '2026-11-15T18:36:58Z'
 - name: gitlocal
   url: https://github.com/andrew/gitlocal
   description: A pre-commit hook for .gitlocal marked files
@@ -172,7 +172,14 @@
   description: Content-addressed vulnerability identifiers
   stars: 4
   language: Go
-  pushed_at: '2026-12-02T14:21:20Z'
+  pushed_at: '2026-12-16T11:29:06Z'
+- name: clone
+  url: https://github.com/andrew/clone
+  description: Clone git repositories into ~/code/<owner>/<repo>, skipping ones you
+    already have
+  stars: 4
+  language: Go
+  pushed_at: '2026-11-09T18:07:40Z'
 - name: bundler-resolver-logger
   url: https://github.com/andrew/bundler-resolver-logger
   description: Experimental structured tracing for Bundler's PubGrub resolver
@@ -193,20 +200,6 @@
   stars: 4
   language: Go
   pushed_at: '2026-08-03T16:39:29Z'
-- name: clone
-  url: https://github.com/andrew/clone
-  description: Clone git repositories into ~/code/<owner>/<repo>, skipping ones you
-    already have
-  stars: 4
-  language: Go
-  pushed_at: '2026-11-09T18:07:40Z'
-- name: diffoscope
-  url: https://github.com/andrew/diffoscope
-  description: Ruby bindings for diffoscope - Compare packages, tarballs, files, URLs,
-    or package URLs
-  stars: 3
-  language: Ruby
-  pushed_at: '2026-12-02T14:20:28Z'
 - name: sarif
   url: https://github.com/andrew/sarif
   description: A Ruby SDK for SARIF (Static Analysis Results Interchange Format) 2.1.0.
@@ -219,6 +212,13 @@
   stars: 3
   language: Ruby
   pushed_at: '2026-12-02T14:20:44Z'
+- name: diffoscope
+  url: https://github.com/andrew/diffoscope
+  description: Ruby bindings for diffoscope - Compare packages, tarballs, files, URLs,
+    or package URLs
+  stars: 3
+  language: Ruby
+  pushed_at: '2026-12-02T14:20:28Z'
 - name: foss-backstage
   url: https://github.com/andrew/foss-backstage
   description: Is InnerSource Commons good for open source?
@@ -232,20 +232,6 @@
   stars: 2
   language: Ruby
   pushed_at: '2026-08-09T17:36:16Z'
-- name: embedded-rust-packages
-  url: https://github.com/andrew/embedded-rust-packages
-  description: Find critical open-source packages that ship Rust code inside a non-Rust
-    ecosystem
-  stars: 2
-  language: Ruby
-  pushed_at: '2026-11-14T07:37:42Z'
-- name: oss-community-benchmarks
-  url: https://github.com/andrew/oss-community-benchmarks
-  description: A benchmark framework where maintainers define what good AI-generated
-    code looks like for their ecosystem.
-  stars: 2
-  language:
-  pushed_at: '2025-11-26T18:50:44Z'
 - name: dirhash
   url: https://github.com/andrew/dirhash
   description: Generate Go module zip digests compatible with sum.golang.org
@@ -262,15 +248,23 @@
   url: https://github.com/andrew/nebraska
   description: Critical open source packages whose maintainers kept shipping security
     fixes and releases through 2026, selected from ecosyste.ms data
-  stars: 1
+  stars: 2
   language: Ruby
   pushed_at: '2026-12-10T14:26:04Z'
-- name: swh-critical
-  url: https://github.com/andrew/swh-critical
-  description: Software Heritage coverage checks for critical package repositories
-  stars: 1
+- name: embedded-rust-packages
+  url: https://github.com/andrew/embedded-rust-packages
+  description: Find critical open-source packages that ship Rust code inside a non-Rust
+    ecosystem
+  stars: 2
   language: Ruby
-  pushed_at: '2026-12-12T18:32:01Z'
+  pushed_at: '2026-11-14T07:37:42Z'
+- name: oss-community-benchmarks
+  url: https://github.com/andrew/oss-community-benchmarks
+  description: A benchmark framework where maintainers define what good AI-generated
+    code looks like for their ecosystem.
+  stars: 2
+  language:
+  pushed_at: '2025-11-26T18:50:44Z'
 - name: package-manager-library-reuse
   url: https://github.com/andrew/package-manager-library-reuse
   description: Survey of which libraries package managers themselves depend on, vendor,
@@ -285,12 +279,12 @@
   stars: 1
   language: JavaScript
   pushed_at: '2026-09-30T17:53:16Z'
-- name: renovate-index-cache-repros
-  url: https://github.com/andrew/renovate-index-cache-repros
-  description: Reproduce repeated Helm and RPM index downloads in Renovate
-  stars: 0
-  language: JavaScript
-  pushed_at: '2026-12-06T16:39:33Z'
+- name: swh-critical
+  url: https://github.com/andrew/swh-critical
+  description: Software Heritage coverage checks for critical package repositories
+  stars: 1
+  language: Ruby
+  pushed_at: '2026-12-19T20:38:08Z'
 - name: renovate-rubygems-range-repro
   url: https://github.com/andrew/renovate-rubygems-range-repro
   description: Reproduce a full RubyGems index download after a failed Renovate delta
@@ -298,6 +292,12 @@
   stars: 0
   language: JavaScript
   pushed_at: '2026-12-06T14:59:41Z'
+- name: renovate-index-cache-repros
+  url: https://github.com/andrew/renovate-index-cache-repros
+  description: Reproduce repeated Helm and RPM index downloads in Renovate
+  stars: 0
+  language: JavaScript
+  pushed_at: '2026-12-06T16:39:33Z'
 - name: nyu-lecture
   url: https://github.com/andrew/nyu-lecture
   description: 'Ten Years of Mapping Open Source: Lessons for Supply Chain Security.
