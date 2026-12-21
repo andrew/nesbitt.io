@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T08:28:06Z",
-  "cutoff": "2026-11-21T08:28:00Z",
+  "generated": "2026-12-21T09:26:19Z",
+  "cutoff": "2026-11-21T09:26:06Z",
   "feed_count": 104,
   "item_count": 264,
   "categories": [
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.45.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.45.1",
+      "published": "2026-12-21T09:18:45Z",
+      "preview": "45.45.1 (2026-12-21) Build System deps: update dependency got to v16.3.2 (main) ( #49123 ) ( f096add ) deps: update dependency node-html-parser to v9.0.22 (main) ( #49124 ) ( 8c4190f )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "45.45.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.45.0",
+      "published": "2026-12-21T08:51:54Z",
+      "preview": "45.45.0 (2026-12-21) Features static-data: add 6 new mise tools ( #49120 ) ( c4f0ec1 ) Documentation add table of depType values by manager ( #48612 ) ( 4f277dd ), closes #48603 Miscellaneous Chores util/exec: log the current working directory ( #49021 ) ( 2280396 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "published": "2026-12-21T08:46:08Z",
+      "preview": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "2.1.4",
       "url": "https://github.com/sbt/sbt/releases/tag/v2.1.4",
@@ -167,28 +191,12 @@
       "category": "Infrastructure"
     },
     {
-      "title": "45.43.7",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.7",
-      "published": "2026-12-19T14:02:20Z",
-      "preview": "45.43.7 (2026-12-19) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.47 (main) ( #49096 ) ( cfb46ae ) Build System deps: update dependency got to v16.3.1 (main) ( #49048 ) ( 9fd3876 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
       "title": "v2026.12.13: Grouped upgrade pull requests, a rebase box, and a prompt setting that fails instead of asking",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.13",
       "published": "2026-12-19T13:00:03Z",
       "preview": "Upgrade pull requests can now be declared as groups in mise.toml , opened by any mise deps upgrade provider, rebased on demand with a checkbox, and closed once they go stale. A new prompt setting makes mise fail instead of waiting on a question nobody will answer. This release also fixes bugs in registry version caps, self-update downloads, skills, dotfiles and identity-layout installs. Added Upgrade pull requests (experimental) Groups in mise.toml . An [upgrade_prs] table declares groups, and one mise upgrade --pr opens a pull request per group on mise/upgrade-<group> . A tool or package goes",
       "source": "mise releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "45.43.6",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.43.6",
-      "published": "2026-12-19T12:47:05Z",
-      "preview": "45.43.6 (2026-12-19) Bug Fixes deps: update renovate-base-image to v14.16.7 (main) ( #49095 ) ( e8d8de1 ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.46 (main) ( #49094 ) ( 820d2a5 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "mise-system-v2026.12.16",
@@ -452,14 +460,6 @@
       "published": "2026-12-17T18:49:45Z",
       "preview": "chore: update versions (next-9) ( #6572 )",
       "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-      "published": "2026-12-17T17:45:23Z",
-      "preview": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
       "category": "JavaScript"
     },
     {
