@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-21T11:22:29Z",
-  "cutoff": "2026-11-21T11:22:20Z",
+  "generated": "2026-12-21T12:27:41Z",
+  "cutoff": "2026-11-21T12:27:23Z",
   "feed_count": 104,
-  "item_count": 263,
+  "item_count": 264,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "2.36.0 (21-Dec-2026)",
+      "url": "https://github.com/conan-io/conan/releases/tag/2.36.0",
+      "published": "2026-12-21T12:25:28Z",
+      "preview": "Feature: Support version 27.3 of macOS, iOS, watchOS, tvOS and visionOS. ( #20661 ) Feature: Add GCC 17 and 17.1 to the gcc compiler versions of the default settings.yml . ( #20660 ) Feature: Add core.graph:compatibility_plugin=conancenter to use ConanCenter binaries of older apple-clang / msvc . ( #20655 ). Docs: 📃 Feature: Say how to fix common errors like version conflicts, test() in cross-builds and remote connection failures. ( #20646 ) Feature: Unify the look of the Conan HTML reports and add light and dark themes. ( #20632 ) Feature: Add filters to the conan audit HTML report to hide pa",
+      "source": "Conan releases",
+      "category": "C/C++"
+    },
     {
       "title": "pixi-build-mojo-v0.3.0",
       "url": "https://github.com/prefix-dev/pixi/releases/tag/pixi-build-mojo-v0.3.0",
