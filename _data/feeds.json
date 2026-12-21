@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T20:23:38Z",
-  "cutoff": "2026-11-21T20:23:32Z",
+  "generated": "2026-12-21T21:22:07Z",
+  "cutoff": "2026-11-21T21:22:02Z",
   "feed_count": 104,
   "item_count": 256,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.15: Experimental native Nix support, host settings and apt removal in bootstrap, and auto-merge for upgrade PRs",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.15",
+      "published": "2026-12-21T21:12:11Z",
+      "preview": "mise gains experimental native Nix support: a nix: backend, local flakes and mise nix , with no system Nix install needed. mise bootstrap can now hand a root-only server over to its maintenance account, set the hostname and timezone, assign sub-UID/sub-GID ranges, and remove apt packages and sources. Upgrade pull requests can turn on GitHub auto-merge and keep CI fixup commits. Many bootstrap fixes cover firewalls, services, file ownership and Homebrew taps. Highlights Nix without Nix: pinned Nix packages, flake dev shells and mise nix commands run on a private, verified store. Server provisio",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "7.0.22",
       "url": "https://github.com/Homebrew/brew/releases/tag/7.0.22",
@@ -45,14 +53,6 @@
       "preview": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
-    },
-    {
-      "title": "v2026.12.15",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.15",
-      "published": "2026-12-21T17:22:22Z",
-      "preview": "(bootstrap) hand a root-only host over to its inventory user wi…",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "mise-oci-v2026.12.18",
@@ -1690,7 +1690,7 @@
       "title": "0.13.12",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
       "published": "2026-12-01T22:25:48Z",
-      "preview": "Release Notes Released on 2026-12-01. Python Update the latest managed CPython 3.11 through 3.16 builds to include OpenSSL 3.5.10 ( astral-sh/uv#23494 ) Preview features Warn when version-scoped overrides or exclusions target dynamic local packages, and reject them with reject-dynamic-version-exact enabled ( astral-sh/uv#23380 ) Documentation Quote version specifiers in shell commands so shells pass them to uv instead of treating > as redirection ( astral-sh/uv#23479 ) Install uv 0.13.12 Install prebuilt binaries via shell script curl --proto ' =https ' --tlsv1.2 -LsSf https://releases.astral.",
+      "preview": "Release Notes Released on 2026-12-01. Python Update the latest managed CPython 3.11 through 3.16 builds to include OpenSSL 3.5.10 ( astral-sh/uv#23494 ) Preview features Warn when version-scoped overrides or exclusions target dynamic local packages, and reject them with reject-dynamic-version-exact enabled ( astral-sh/uv#23380 ) Documentation Quote version specifiers in shell commands so shells pass them to uv instead of treating > as redirection ( astral-sh/uv#23479 ) Install uv 0.13.12 Install prebuilt binaries via shell script curl --proto '=https' --tlsv1.2 -LsSf https://releases.astral.sh",
       "source": "uv releases",
       "category": "Python"
     },
