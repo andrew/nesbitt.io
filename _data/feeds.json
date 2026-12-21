@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-21T17:22:28Z",
-  "cutoff": "2026-11-21T17:22:16Z",
+  "generated": "2026-12-21T18:24:51Z",
+  "cutoff": "2026-11-21T18:24:40Z",
   "feed_count": 104,
-  "item_count": 264,
+  "item_count": 255,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,94 @@
     "System"
   ],
   "items": [
+    {
+      "title": "Issue timeline preview on by default and draft issue status",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+      "published": "2026-12-21T18:07:50Z",
+      "preview": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "v2026.12.15",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.15",
+      "published": "2026-12-21T17:22:22Z",
+      "preview": "(bootstrap) hand a root-only host over to its inventory user wi…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.18",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.18",
+      "published": "2026-12-21T17:21:28Z",
+      "preview": "Release mise-oci 2026.12.18",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.18",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.18",
+      "published": "2026-12-21T17:21:02Z",
+      "preview": "Release mise-system 2026.12.18",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.18",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.18",
+      "published": "2026-12-21T17:20:36Z",
+      "preview": "Release vfox 2026.12.18",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.18",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.18",
+      "published": "2026-12-21T17:20:10Z",
+      "preview": "Release mise-system-packages 2026.12.18",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.18",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.18",
+      "published": "2026-12-21T17:19:45Z",
+      "preview": "Release mise-ui 2026.12.18",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.18",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.18",
+      "published": "2026-12-21T17:19:21Z",
+      "preview": "Release mise-util 2026.12.18",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.18",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.18",
+      "published": "2026-12-21T17:18:54Z",
+      "preview": "Release mise-sigstore 2026.12.18",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.18",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.18",
+      "published": "2026-12-21T17:18:27Z",
+      "preview": "Release mise-settings 2026.12.18",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-lsp-v2026.12.3",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-lsp-v2026.12.3",
+      "published": "2026-12-21T17:17:26Z",
+      "preview": "Release mise-lsp 2026.12.3",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "45.47.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.47.1",
@@ -175,92 +263,12 @@
       "category": "Infrastructure"
     },
     {
-      "title": "v2026.12.14: Per-host HTTP credentials for private mirrors and PyPI indexes",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.14",
-      "published": "2026-12-19T21:33:57Z",
-      "preview": "A new http.credentials setting lets mise get a login for a private mirror from a command or a git credential helper, so you don't have to store it in ~/.netrc . mise also passes that login to uv for private PyPI indexes. Experimental [upgrade_prs] groups gain several matching options and a new docs page. The release also fixes a credential-helper deadlock, unreadable files in apps installed from HFS+ DMGs, and pruning after mise upgrade . Added http.credentials for private mirrors. mise can now fetch a login for a host when it makes the request. It runs a shell command , or git credential fill",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.17",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.17",
-      "published": "2026-12-19T19:11:13Z",
-      "preview": "Release mise-system 2026.12.17",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.17",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.17",
-      "published": "2026-12-19T19:10:53Z",
-      "preview": "Release vfox 2026.12.17",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.17",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.17",
-      "published": "2026-12-19T19:10:13Z",
-      "preview": "Release mise-ui 2026.12.17",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.17",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.17",
-      "published": "2026-12-19T19:09:54Z",
-      "preview": "Release mise-util 2026.12.17",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "1.22.0",
       "url": "https://github.com/pypa/pipx/releases/tag/1.22.0",
       "published": "2026-12-19T15:47:55Z",
       "preview": "Features Read UTF-16 requirements files with a byte order mark in pipx inject --requirement ( #2789 ) by @DheerajPiduru52 and @gaborbernat . Bug fixes Fix a false package replacement error in pipx inject when uv links the same wheel into another environment ( #2788 ) by @gaborbernat . Security Mask tokens and passwords in URL fragments such as #access_token=... in logs and verbose output by Yu Mingxuan. New Contributors @amazon-yu made their first contribution in #2787 🐍 PyPI release 📜 Full Changelog",
       "source": "pipx releases",
       "category": "Python"
-    },
-    {
-      "title": "v2026.12.13: Grouped upgrade pull requests, a rebase box, and a prompt setting that fails instead of asking",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.13",
-      "published": "2026-12-19T13:00:03Z",
-      "preview": "Upgrade pull requests can now be declared as groups in mise.toml , opened by any mise deps upgrade provider, rebased on demand with a checkbox, and closed once they go stale. A new prompt setting makes mise fail instead of waiting on a question nobody will answer. This release also fixes bugs in registry version caps, self-update downloads, skills, dotfiles and identity-layout installs. Added Upgrade pull requests (experimental) Groups in mise.toml . An [upgrade_prs] table declares groups, and one mise upgrade --pr opens a pull request per group on mise/upgrade-<group> . A tool or package goes",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.16",
-      "published": "2026-12-19T10:27:36Z",
-      "preview": "Release mise-system 2026.12.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.16",
-      "published": "2026-12-19T10:27:17Z",
-      "preview": "Release vfox 2026.12.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.16",
-      "published": "2026-12-19T10:26:39Z",
-      "preview": "Release mise-ui 2026.12.16",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.16",
-      "published": "2026-12-19T10:26:21Z",
-      "preview": "Release mise-util 2026.12.16",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-17-a",
@@ -381,14 +389,6 @@
       "preview": "Release Notes Released on 2026-12-17. As uv matures, we're increasingly focused on making its behavior consistent and predictable. Since we released uv 0.13.0 in October, we've accumulated a number of changes that improve correctness, security, and reproducibility. With this release, we've also realized our long-standing goal of making uv's cache content-addressed, which provides significant space savings at scale. As in previous releases, we've marked many of these changes as breaking out of an abundance of caution. We expect most users to be able to upgrade without making changes. Breaking c",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "List GitHub Code Quality findings with the GitHub MCP server",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-      "published": "2026-12-17T21:38:38Z",
-      "preview": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
     },
     {
       "title": "1.21.7",
@@ -1527,6 +1527,14 @@
       "category": "Python"
     },
     {
+      "title": "3.3.9",
+      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
+      "published": "2026-12-04T14:05:56Z",
+      "preview": "apt Debian release 3.3.9",
+      "source": "APT releases",
+      "category": "System"
+    },
+    {
       "title": "v0.86.0",
       "url": "https://github.com/prefix-dev/pixi/releases/tag/v0.86.0",
       "published": "2026-12-04T10:58:16Z",
@@ -2052,86 +2060,6 @@
       "published": "2026-11-22T00:00:00Z",
       "preview": "This release adds pnpm edit, pnpm catalog migrate, and pnpm link --hard, and moves deprecation warnings into the install summary. Platform variants are removed, so packages that publish them need to move to optionalDependencies. It also carries security fixes: pnpm no longer reads otp from...",
       "source": "pnpm Blog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "2026-11-21",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/2026-11-21",
-      "published": "2026-11-21T17:35:22Z",
-      "preview": "2026-11-21",
-      "source": "Yarn releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@yarnpkg/shell/4.1.4",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/%40yarnpkg%2Fshell%2F4.1.4",
-      "published": "2026-11-21T17:35:22Z",
-      "preview": "@yarnpkg/shell",
-      "source": "Yarn releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@yarnpkg/plugin-nm/4.1.2",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/%40yarnpkg%2Fplugin-nm%2F4.1.2",
-      "published": "2026-11-21T17:35:21Z",
-      "preview": "@yarnpkg/plugin-nm",
-      "source": "Yarn releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@yarnpkg/plugin-npm-cli/4.6.0",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/%40yarnpkg%2Fplugin-npm-cli%2F4.6.0",
-      "published": "2026-11-21T17:35:21Z",
-      "preview": "@yarnpkg/plugin-npm-cli",
-      "source": "Yarn releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@yarnpkg/plugin-npm/3.8.0",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/%40yarnpkg%2Fplugin-npm%2F3.8.0",
-      "published": "2026-11-21T17:35:21Z",
-      "preview": "@yarnpkg/plugin-npm",
-      "source": "Yarn releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@yarnpkg/plugin-pnp/4.2.2",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/%40yarnpkg%2Fplugin-pnp%2F4.2.2",
-      "published": "2026-11-21T17:35:21Z",
-      "preview": "@yarnpkg/plugin-pnp",
-      "source": "Yarn releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@yarnpkg/plugin-pnpm/2.3.2",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/%40yarnpkg%2Fplugin-pnpm%2F2.3.2",
-      "published": "2026-11-21T17:35:21Z",
-      "preview": "@yarnpkg/plugin-pnpm",
-      "source": "Yarn releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@yarnpkg/pnp/4.1.8",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/%40yarnpkg%2Fpnp%2F4.1.8",
-      "published": "2026-11-21T17:35:21Z",
-      "preview": "@yarnpkg/pnp",
-      "source": "Yarn releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@yarnpkg/pnpify/4.1.8",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/%40yarnpkg%2Fpnpify%2F4.1.8",
-      "published": "2026-11-21T17:35:21Z",
-      "preview": "@yarnpkg/pnpify",
-      "source": "Yarn releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "@yarnpkg/sdks/3.3.2",
-      "url": "https://github.com/yarnpkg/berry/releases/tag/%40yarnpkg%2Fsdks%2F3.3.2",
-      "published": "2026-11-21T17:35:21Z",
-      "preview": "@yarnpkg/sdks",
-      "source": "Yarn releases",
       "category": "JavaScript"
     }
   ]
