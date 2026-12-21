@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-21T12:27:41Z",
-  "cutoff": "2026-11-21T12:27:23Z",
+  "generated": "2026-12-21T14:23:18Z",
+  "cutoff": "2026-11-21T14:23:13Z",
   "feed_count": 104,
-  "item_count": 264,
+  "item_count": 265,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.46.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.46.0",
+      "published": "2026-12-21T14:20:51Z",
+      "preview": "45.46.0 (2026-12-21) Features deps: update renovate-base-image to v14.17.0 (main) ( #49132 ) ( 93ce690 ) Documentation announce our birthday ( #49122 ) ( 38ff440 ) Miscellaneous Chores deps: update dependency knip to v6.56.0 (main) ( #49129 ) ( 65c2b06 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "2.36.0 (21-Dec-2026)",
       "url": "https://github.com/conan-io/conan/releases/tag/2.36.0",
@@ -95,6 +103,14 @@
       "category": "Registries"
     },
     {
+      "title": "SBOMs for conda",
+      "url": "https://conda.org/blog/sboms-for-conda",
+      "published": "2026-12-21T00:00:00Z",
+      "preview": "We follow one NumPy build from recipe to SBOM to show which conda metadata reaches the inventory today and where the link to its upstream release gets lost.",
+      "source": "Conda Blog",
+      "category": "Multi-language"
+    },
+    {
       "title": "8.3.0.16",
       "url": "https://github.com/NuGet/NuGet.Client/releases/tag/8.3.0.16",
       "published": "2026-12-20T18:48:13Z",
@@ -157,14 +173,6 @@
       "preview": "A new http.credentials setting lets mise get a login for a private mirror from a command or a git credential helper, so you don't have to store it in ~/.netrc . mise also passes that login to uv for private PyPI indexes. Experimental [upgrade_prs] groups gain several matching options and a new docs page. The release also fixes a credential-helper deadlock, unreadable files in apps installed from HFS+ DMGs, and pruning after mise upgrade . Added http.credentials for private mirrors. mise can now fetch a login for a host when it makes the request. It runs a shell command , or git credential fill",
       "source": "mise releases",
       "category": "Multi-language"
-    },
-    {
-      "title": "45.44.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.44.0",
-      "published": "2026-12-19T19:59:48Z",
-      "preview": "45.44.0 (2026-12-19) Features presets/workarounds: add Mend Renovate Self-Hosted image versioning ( #49016 ) ( 1e1a51f ) Documentation docker-build-process: correct commands ( #48933 ) ( 2b422d0 ) major-release: add missing reference for GitLab runner ( #48802 ) ( 8e67f55 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "mise-system-v2026.12.17",
