@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T22:22:40Z",
-  "cutoff": "2026-11-21T22:22:35Z",
+  "generated": "2026-12-21T23:22:59Z",
+  "cutoff": "2026-11-21T23:22:53Z",
   "feed_count": 104,
   "item_count": 256,
   "categories": [
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.47.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.47.3",
+      "published": "2026-12-21T23:08:21Z",
+      "preview": "45.47.3 (2026-12-21) Bug Fixes deps: update renovate-base-image to v14.17.1 (main) ( #49139 ) ( ed01bb2 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "45.47.2",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.47.2",
+      "published": "2026-12-21T22:45:45Z",
+      "preview": "45.47.2 (2026-12-21) Build System deps: update dependency google-auth-library to v11.4.1 (main) ( #49138 ) ( 73a3f15 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "Email notification fixes on github.com",
+      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "published": "2026-12-21T22:29:48Z",
+      "preview": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
@@ -263,22 +287,6 @@
       "category": "Infrastructure"
     },
     {
-      "title": "45.44.4",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.44.4",
-      "published": "2026-12-20T04:24:53Z",
-      "preview": "45.44.4 (2026-12-20) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.50 (main) ( #49108 ) ( 828db65 ) Build System deps: update dependency node-html-parser to v9.0.21 (main) ( #49109 ) ( 640ec42 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.44.3",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.44.3",
-      "published": "2026-12-20T03:45:20Z",
-      "preview": "45.44.3 (2026-12-20) Bug Fixes deps: update renovate-base-image to v14.16.12 (main) ( #49107 ) ( 0dc37f8 ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.49 (main) ( #49106 ) ( 49ffac8 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
       "title": "1.22.0",
       "url": "https://github.com/pypa/pipx/releases/tag/1.22.0",
       "published": "2026-12-19T15:47:55Z",
@@ -365,14 +373,6 @@
       "preview": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. To start things off, our guest contributor shares the story of building a real-time object detector in Swift and how it compares to an earlier version written in Python: Hi, I’m Mihai. Earlier this year I blogged about running Swift on an NVIDIA Jetson for AI inference, and I’ve been running it ever since. It started with a simple problem: I park my motorcycle on the street and wanted to know if anyone was messing with it or riding off with it. I have a $20 Wi-Fi camera i",
       "source": "Swift Blog",
       "category": "Registries"
-    },
-    {
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-      "published": "2026-12-18T00:58:37Z",
-      "preview": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
     },
     {
       "title": "crates.io: API changes for crate versions",
