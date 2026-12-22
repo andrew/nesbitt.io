@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-22T00:38:25Z",
-  "cutoff": "2026-11-22T00:38:20Z",
+  "generated": "2026-12-22T01:23:17Z",
+  "cutoff": "2026-11-22T01:23:12Z",
   "feed_count": 104,
-  "item_count": 255,
+  "item_count": 256,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,11 +23,27 @@
   ],
   "items": [
     {
+      "title": "45.47.4",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.47.4",
+      "published": "2026-12-22T01:22:37Z",
+      "preview": "45.47.4 (2026-12-22) Build System deps: update dependency markdown-it to v15.1.0 (main) ( #49141 ) ( 0a50e83 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
       "title": "v4.1.3",
       "url": "https://github.com/ruby/rubygems/releases/tag/v4.1.3",
       "published": "2026-12-22T00:30:36Z",
       "preview": "RubyGems Enhancements: Update vendored uri, net-http and fileutils. Pull request #10225 by Hiroshi SHIBATA Clean executable names printed by gem uninstall. Pull request #10224 by Hiroshi SHIBATA and parel Installs bundler 4.1.3 as a default gem. Bug fixes: Keep prereleases under --force when no stable version exists. Pull request #10210 by Atlearia Read single-quoted scalars whose closing quote starts a line. Pull request #10217 by Hiroshi SHIBATA Read \"!\"-tagged quoted scalars containing \": \" in YAMLSerializer. Pull request #10218 by Hiroshi SHIBATA Show each matching path once in gem which -",
       "source": "RubyGems releases",
+      "category": "Ruby"
+    },
+    {
+      "title": "4.1.3 Released",
+      "url": "https://blog.rubygems.org/2026/12/22/4.1.3-released.html",
+      "published": "2026-12-22T00:00:00Z",
+      "preview": "RubyGems and Bundler 4.1.3 include enhancements and bug fixes. To update to the latest RubyGems you can run: gem update --system [--pre] To update to the latest Bundler you can run: gem install bundler [--pre] bundle update --bundler=4.1.3 Release Notes RubyGems Enhancements: Update vendored uri, net-http and fileutils. Pull request #10225 by Hiroshi SHIBATA Clean executable names printed by gem uninstall. Pull request #10224 by Hiroshi SHIBATA and parel Installs bundler 4.1.3 as a default gem. Bug fixes: Keep prereleases under –force when no stable version exists. Pull request #10210 by Atlea",
+      "source": "RubyGems Blog",
       "category": "Ruby"
     },
     {
@@ -285,14 +301,6 @@
       "preview": "Tag build swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-18-a",
       "source": "Swift Package Manager releases",
       "category": "Registries"
-    },
-    {
-      "title": "45.44.5",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.44.5",
-      "published": "2026-12-20T06:39:13Z",
-      "preview": "45.44.5 (2026-12-20) Bug Fixes deps: update renovate-base-image to v14.16.13 (main) ( #49112 ) ( 55504c7 ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.51 (main) ( #49110 ) ( b7556a8 ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.52 (main) ( #49111 ) ( e7aadf1 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "1.22.0",
