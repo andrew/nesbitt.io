@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T05:24:35Z",
-  "cutoff": "2026-11-22T05:24:31Z",
+  "generated": "2026-12-22T06:31:32Z",
+  "cutoff": "2026-11-22T06:31:26Z",
   "feed_count": 104,
   "item_count": 257,
   "categories": [
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.48.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.48.0",
+      "published": "2026-12-22T06:28:02Z",
+      "preview": "45.48.0 (2026-12-22) Features deps: update renovate-base-image to v14.18.0 (main) ( #49144 ) ( 4719bc0 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-22T06:25:40Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
     {
       "title": "v2.30.0",
       "url": "https://github.com/pdm-project/pdm/releases/tag/2.30.0",
@@ -117,14 +133,6 @@
       "preview": "What's Changed Restore the default positional parameter limit by @MikeMcQuaid in #24975 Restore the default RSpec helper limit by @MikeMcQuaid in #24976 formula_installer: don't require unpinning kept dependencies by @HaraldNordgren in #24979 Retry reading a tag after pushing its index by @MikeMcQuaid in #24983 Refresh the Sigstore trusted root daily by @MikeMcQuaid in #24978 cask: keep the old version when rollback fails by @hyuraku in #24984 Detect Carafe by invocation, not presence by @p-linnane in #24987 Serialise docs.brew.sh deployments by @p-linnane in #24988 create: prompt for a valid ",
       "source": "Homebrew releases",
       "category": "System"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-21T19:16:42Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "Issue timeline preview on by default and draft issue status",
@@ -259,14 +267,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.45.3",
       "published": "2026-12-21T10:33:32Z",
       "preview": "45.45.3 (2026-12-21) Bug Fixes deps: update renovate-base-image to v14.16.16 (main) ( #49128 ) ( eceb704 ) Miscellaneous Chores deps: update dependency vite to v8.4.3 (main) ( #49127 ) ( 20e4abd )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.45.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.45.2",
-      "published": "2026-12-21T09:42:13Z",
-      "preview": "45.45.2 (2026-12-21) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.53 (main) ( #49126 ) ( ce6725e ) Build System deps: update dependency prettier to v3.10.3 (main) ( #49125 ) ( 0e3ff12 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
