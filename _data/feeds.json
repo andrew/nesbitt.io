@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-22T09:24:08Z",
-  "cutoff": "2026-11-22T09:24:01Z",
+  "generated": "2026-12-22T10:24:31Z",
+  "cutoff": "2026-11-22T10:24:19Z",
   "feed_count": 104,
-  "item_count": 257,
+  "item_count": 256,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.48.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.48.3",
+      "published": "2026-12-22T10:13:57Z",
+      "preview": "45.48.3 (2026-12-22) Bug Fixes deps: update renovate-base-image to v14.18.2 (main) ( #49148 ) ( 9183c43 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.48.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.48.2",
@@ -235,14 +243,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.47.1",
       "published": "2026-12-21T15:58:19Z",
       "preview": "45.47.1 (2026-12-21) Build System deps: update dependency cronstrue to v3.69.0 (main) ( #49133 ) ( 4d4f000 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.47.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.47.0",
-      "published": "2026-12-21T15:37:03Z",
-      "preview": "45.47.0 (2026-12-21) Features presets/replacements: jactionlint was renamed arbitre ( #49116 ) ( 43f9241 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -1557,14 +1557,6 @@
       "preview": "Release Notes Released on 2026-12-04. Enhancements Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv#23504 ) Accept wasm32-pyemscripten_2025_0 as an alias for the Pyodide 2025 target triple ( astral-sh/uv#23505 ) Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ( astral-sh/uv#23484 ) Preview features Allow proxy-for to select an upstream index by URL instead of requiring a named index ( astral-sh/uv#23449 ) Allow the default index to be a proxy while retaining upstream URLs in uv.lock ( astral-sh/uv#23490 ) Configure proxy indexes with en",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "3.3.9",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
-      "published": "2026-12-04T14:05:56Z",
-      "preview": "apt Debian release 3.3.9",
-      "source": "APT releases",
-      "category": "System"
     },
     {
       "title": "v0.86.0",
