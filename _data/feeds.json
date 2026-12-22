@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-22T14:23:19Z",
-  "cutoff": "2026-11-22T14:23:14Z",
+  "generated": "2026-12-22T15:24:03Z",
+  "cutoff": "2026-11-22T15:23:57Z",
   "feed_count": 104,
-  "item_count": 259,
+  "item_count": 261,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,6 +23,38 @@
   ],
   "items": [
     {
+      "title": "v1.13.13",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
+      "published": "2026-12-22T15:08:45Z",
+      "preview": "SECURITY ADVISORIES: Resolved GHSA-3mc8-9hxh-qf8w Full Changelog : v1.13.12...v1.13.13",
+      "source": "OpenTofu releases",
+      "category": "Infrastructure as Code"
+    },
+    {
+      "title": "v2.9.10",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
+      "published": "2026-12-22T15:00:04Z",
+      "preview": "2.9.10 / 2026.12.22 feat(publish): run the jsr CLI for deno publish and deno pack ( #37096 ) fix(core): keep tick/immediate/timer info backing stores ( #37405 ) fix(ext/crypto): validate raw EC public keys on import ( #37211 ) fix(ext/http): make native response handles GC-owned ( #37404 ) fix(ext/node): ignore user-supplied cachedData in node:vm ( #37410 ) fix(ext/node): preserve onread user buffer window on resizable ArrayBuffer ( #37411 ) fix(node/http): stop freed HTTP parser from delivering pipelined requests ( #37408 ) fix: keep cache and lockfile keys stable across url 2.5.9 ( #37409 ) ",
+      "source": "Deno releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "v1.12.15",
+      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.15",
+      "published": "2026-12-22T14:56:10Z",
+      "preview": "SECURITY ADVISORIES: Resolved GHSA-3mc8-9hxh-qf8w Full Changelog : v1.12.14...v1.12.15",
+      "source": "OpenTofu releases",
+      "category": "Infrastructure as Code"
+    },
+    {
+      "title": "45.49.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.49.0",
+      "published": "2026-12-22T14:54:18Z",
+      "preview": "45.49.0 (2026-12-22) Features presets: add workarounds:zigCodeberg ( #49158 ) ( 708ff94 ) Continuous Integration build: upload test results to Codecov from a separate job ( #49151 ) ( 4b4dffa ) build: use an Environment for release credentials ( #49152 ) ( 7078d66 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
       "title": "45.48.5",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.48.5",
       "published": "2026-12-22T13:56:31Z",
@@ -37,14 +69,6 @@
       "preview": "No release body provided.",
       "source": "Cabal releases",
       "category": "Registries"
-    },
-    {
-      "title": "v2.9.10: 2.9.10 (#37413)",
-      "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
-      "published": "2026-12-22T11:51:15Z",
-      "preview": "Bumped versions for 2.9.10 Co-authored-by: bartlomieju bartlomieju@users.noreply.github.com",
-      "source": "Deno releases",
-      "category": "JavaScript"
     },
     {
       "title": "45.48.4",
@@ -133,14 +157,6 @@
       "preview": "RubyGems and Bundler 4.1.3 include enhancements and bug fixes. To update to the latest RubyGems you can run: gem update --system [--pre] To update to the latest Bundler you can run: gem install bundler [--pre] bundle update --bundler=4.1.3 Release Notes RubyGems Enhancements: Update vendored uri, net-http and fileutils. Pull request #10225 by Hiroshi SHIBATA Clean executable names printed by gem uninstall. Pull request #10224 by Hiroshi SHIBATA and parel Installs bundler 4.1.3 as a default gem. Bug fixes: Keep prereleases under –force when no stable version exists. Pull request #10210 by Atlea",
       "source": "RubyGems Blog",
       "category": "Ruby"
-    },
-    {
-      "title": "45.47.3",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.47.3",
-      "published": "2026-12-21T23:08:21Z",
-      "preview": "45.47.3 (2026-12-21) Bug Fixes deps: update renovate-base-image to v14.17.1 (main) ( #49139 ) ( ed01bb2 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "Email notification fixes on github.com",
