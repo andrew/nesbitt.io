@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-22T12:27:28Z",
-  "cutoff": "2026-11-22T12:27:14Z",
+  "generated": "2026-12-22T13:23:25Z",
+  "cutoff": "2026-11-22T13:23:20Z",
   "feed_count": 104,
-  "item_count": 258,
+  "item_count": 259,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-22T12:57:00Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
     {
       "title": "v2.9.10: 2.9.10 (#37413)",
       "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
@@ -69,14 +77,6 @@
       "preview": "45.48.0 (2026-12-22) Features deps: update renovate-base-image to v14.18.0 (main) ( #49144 ) ( 4719bc0 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-22T06:25:40Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "v2.30.0",
@@ -1573,6 +1573,14 @@
       "preview": "Release Notes Released on 2026-12-04. Enhancements Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv#23504 ) Accept wasm32-pyemscripten_2025_0 as an alias for the Pyodide 2025 target triple ( astral-sh/uv#23505 ) Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ( astral-sh/uv#23484 ) Preview features Allow proxy-for to select an upstream index by URL instead of requiring a named index ( astral-sh/uv#23449 ) Allow the default index to be a proxy while retaining upstream URLs in uv.lock ( astral-sh/uv#23490 ) Configure proxy indexes with en",
       "source": "uv releases",
       "category": "Python"
+    },
+    {
+      "title": "3.3.9",
+      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
+      "published": "2026-12-04T14:05:56Z",
+      "preview": "apt Debian release 3.3.9",
+      "source": "APT releases",
+      "category": "System"
     },
     {
       "title": "v0.86.0",
