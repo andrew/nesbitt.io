@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23T21:23:14Z",
-  "cutoff": "2026-11-23T21:23:08Z",
+  "generated": "2026-12-23T22:22:49Z",
+  "cutoff": "2026-11-23T22:22:43Z",
   "feed_count": 103,
-  "item_count": 263,
+  "item_count": 262,
   "categories": [
     ".NET",
     "C/C++",
@@ -2117,14 +2117,6 @@
       "preview": "On November 23, 2026, an unauthorized third party exploited a vulnerability in hex.pm that let them run commands on our web servers. We blocked the traffic and deployed a fix within 20 minutes. Shortly afterwards we received a report of this exact vulnerability.",
       "source": "Hex Blog",
       "category": "Elixir"
-    },
-    {
-      "title": "26.4",
-      "url": "https://github.com/pypa/packaging/releases/tag/26.4",
-      "published": "2026-11-23T22:08:59Z",
-      "preview": "What's Changed Removals Drop support for EOL Python 3.9. ( #1354 ) Features Add prepare_environment() and Marker.evaluate_prepared() to evaluate many markers against one prepared environment. Pylock.select() now uses them. ( #1469 ) Add __replace__ to Requirement , Specifier , and SpecifierSet , for copy.replace() on Python 3.13+. ( #1377 , #1457 ) Add VersionRange.from_bounds() to make a range from explicit bounds. ( #1475 ) Add VersionRange.snap_bounds() to move range endpoints onto known versions. ( #1477 ) Add VersionRange.relation() and RangeRelation , which give containment and disjointn",
-      "source": "packaging releases",
-      "category": "Python"
     }
   ]
 }
