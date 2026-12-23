@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23T04:24:59Z",
-  "cutoff": "2026-11-23T04:24:54Z",
+  "generated": "2026-12-23T05:23:06Z",
+  "cutoff": "2026-11-23T05:23:01Z",
   "feed_count": 104,
-  "item_count": 261,
+  "item_count": 265,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,6 +23,22 @@
   ],
   "items": [
     {
+      "title": "v4.0.26",
+      "url": "https://github.com/ruby/rubygems/releases/tag/v4.0.26",
+      "published": "2026-12-23T05:14:27Z",
+      "preview": "RubyGems 4.0.26 Bug fixes: Find an API key that a plugin added with a trailing slash. Pull request #10255 by Hiroshi SHIBATA Exit with 1 when gem unpack rejects a file name. Pull request #10252 by Hiroshi SHIBATA Use limit_read in Gem::Package.raw_spec. Pull request #10243 by Hiroshi SHIBATA Check the symlink parent right before creating the symlink. Pull request #10242 by Hiroshi SHIBATA Unpack a local gem into a directory named after its file. Pull request #10240 by Hiroshi SHIBATA Find the API key of a host written with a trailing slash. Pull request #10247 by Hiroshi SHIBATA Bundler 4.0.26",
+      "source": "RubyGems releases",
+      "category": "Ruby"
+    },
+    {
+      "title": "v4.1.4",
+      "url": "https://github.com/ruby/rubygems/releases/tag/v4.1.4",
+      "published": "2026-12-23T05:14:05Z",
+      "preview": "RubyGems Enhancements: Installs bundler 4.1.4 as a default gem. Bug fixes: Find an API key that a plugin added with a trailing slash. Pull request #10255 by Hiroshi SHIBATA Exit with 1 when gem unpack rejects a file name. Pull request #10252 by Hiroshi SHIBATA Read nested flow sequences in Gem::YAMLSerializer in one pass. Pull request #10245 by Hiroshi SHIBATA Use limit_read in Gem::Package.raw_spec. Pull request #10243 by Hiroshi SHIBATA Check the symlink parent right before creating the symlink. Pull request #10242 by Hiroshi SHIBATA Unpack a local gem into a directory named after its file. ",
+      "source": "RubyGems releases",
+      "category": "Ruby"
+    },
+    {
       "title": "45.49.5",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.49.5",
       "published": "2026-12-23T03:53:49Z",
@@ -37,6 +53,22 @@
       "preview": "45.49.4 (2026-12-23) Miscellaneous Chores deps: update dependency vale to v3.33.1 (main) ( #49166 ) ( 95b705d ) Build System deps: update dependency sax to v1.6.2 (main) ( #49169 ) ( adfb6b7 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
+    },
+    {
+      "title": "4.0.26 Released",
+      "url": "https://blog.rubygems.org/2026/12/23/4.0.26-released.html",
+      "published": "2026-12-23T00:00:00Z",
+      "preview": "RubyGems 4.0.26 includes bug fixes and Bundler 4.0.26 includes bug fixes and a security fix. The security fix stops a compromised gem source from replacing a checksum recorded in the CHECKSUMS section of Gemfile.lock . See GHSA-f5cg-m332-p2w3 for the affected versions. To update to the latest RubyGems you can run: gem update --system [--pre] To update to the latest Bundler you can run: gem install bundler [--pre] bundle update --bundler=4.0.26 RubyGems Release Notes Bug fixes: Find an API key that a plugin added with a trailing slash. Pull request #10255 by Hiroshi SHIBATA Exit with 1 when gem",
+      "source": "RubyGems Blog",
+      "category": "Ruby"
+    },
+    {
+      "title": "4.1.4 Released",
+      "url": "https://blog.rubygems.org/2026/12/23/4.1.4-released.html",
+      "published": "2026-12-23T00:00:00Z",
+      "preview": "RubyGems and Bundler 4.1.4 include enhancements, bug fixes and a security fix. The security fix stops a compromised gem source from replacing a checksum recorded in the CHECKSUMS section of Gemfile.lock . See GHSA-f5cg-m332-p2w3 for the affected versions. To update to the latest RubyGems you can run: gem update --system [--pre] To update to the latest Bundler you can run: gem install bundler [--pre] bundle update --bundler=4.1.4 Release Notes RubyGems Enhancements: Installs bundler 4.1.4 as a default gem. Bug fixes: Find an API key that a plugin added with a trailing slash. Pull request #10255",
+      "source": "RubyGems Blog",
+      "category": "Ruby"
     },
     {
       "title": "45.49.3",
