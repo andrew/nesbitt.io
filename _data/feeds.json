@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23T17:22:32Z",
-  "cutoff": "2026-11-23T17:22:20Z",
+  "generated": "2026-12-23T18:25:28Z",
+  "cutoff": "2026-11-23T18:25:23Z",
   "feed_count": 103,
-  "item_count": 263,
+  "item_count": 264,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,20 +23,20 @@
   ],
   "items": [
     {
+      "title": "v2026.12.16: Task daemon lifecycle, project-only task tools, bootstrap skip/on_change, and distro-aware auto_env",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.16",
+      "published": "2026-12-23T18:13:07Z",
+      "preview": "This release adds more control over tasks and their environment: daemons can now stop when a task run ends, tasks can be limited to project-declared tools, and [deps] providers can be skipped or checked with a command. Bootstrap gains skip = true , on_change commands, locked plugin commits and opt-in pacman -Syu . auto_env now recognizes Linux distro families and WSL. Many fixes cover Homebrew taps and casks, daemons in monorepos and worktrees, zsh and Nushell integration, and Windows shims. gix is updated to fix GHSA-q54r-jf2p-rfr2 . Highlights Tasks and dependencies: stop daemons when a run ",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
       "title": "45.49.9",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.49.9",
       "published": "2026-12-23T16:53:36Z",
       "preview": "45.49.9 (2026-12-23) Build System deps: update dependency cronstrue to v3.70.0 (main) ( #49197 ) ( 28a21a8 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v2026.12.16",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.16",
-      "published": "2026-12-23T15:28:08Z",
-      "preview": "(bootstrap) add opt-in full -Syu upgrades for pacman and AUR he…",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "mise-daemons-v2026.12.19",
@@ -1645,6 +1645,14 @@
       "preview": "Release Notes Released on 2026-12-04. Enhancements Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv#23504 ) Accept wasm32-pyemscripten_2025_0 as an alias for the Pyodide 2025 target triple ( astral-sh/uv#23505 ) Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ( astral-sh/uv#23484 ) Preview features Allow proxy-for to select an upstream index by URL instead of requiring a named index ( astral-sh/uv#23449 ) Allow the default index to be a proxy while retaining upstream URLs in uv.lock ( astral-sh/uv#23490 ) Configure proxy indexes with en",
       "source": "uv releases",
       "category": "Python"
+    },
+    {
+      "title": "3.3.9",
+      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
+      "published": "2026-12-04T14:05:56Z",
+      "preview": "apt Debian release 3.3.9",
+      "source": "APT releases",
+      "category": "System"
     },
     {
       "title": "v0.86.0",
