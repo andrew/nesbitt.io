@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23T07:24:56Z",
-  "cutoff": "2026-11-23T07:24:50Z",
-  "feed_count": 104,
-  "item_count": 264,
+  "generated": "2026-12-23T13:23:27Z",
+  "cutoff": "2026-11-23T13:23:20Z",
+  "feed_count": 103,
+  "item_count": 263,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.49.7",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.49.7",
+      "published": "2026-12-23T12:54:03Z",
+      "preview": "45.49.7 (2026-12-23) Bug Fixes deps: update renovate-base-image to v14.18.9 (main) ( #49181 ) ( fca6073 ) versioning/composer: keep every hyphen part of a constraint ( #48799 ) ( ae5a84b ) Miscellaneous Chores deps: update dependency knip to v6.56.2 (main) ( #49176 ) ( aac4fd4 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.49.6",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.49.6",
@@ -179,14 +187,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.48.4",
       "published": "2026-12-22T11:39:02Z",
       "preview": "45.48.4 (2026-12-22) Bug Fixes deps: update renovate-base-image to v14.18.3 (main) ( #49149 ) ( 33bf218 ) Miscellaneous Chores deps: update dependency rimraf to v6.1.5 (main) ( #49104 ) ( 98e6d69 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.48.3",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.48.3",
-      "published": "2026-12-22T10:13:57Z",
-      "preview": "45.48.3 (2026-12-22) Bug Fixes deps: update renovate-base-image to v14.18.2 (main) ( #49148 ) ( 9183c43 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -2125,14 +2125,6 @@
       "preview": "1.13.10 SECURITY ADVISORIES: Upgrade Go toolchain to 1.27.4 to address GO-2026-6859, an HTTP/1 server crash due to a MaxBytesReader header race. ( #4831 ) BUG FIXES: Overriding resources for indexed modules now works correctly during tofu test . ( #4859 ) Fix symbol libraries preventing plan when used in modules. ( #4816 Fix symbol libraries crash when uninitialized. ( #4861 ) Full Changelog : v1.13.9...v1.13.10",
       "source": "OpenTofu releases",
       "category": "Infrastructure as Code"
-    },
-    {
-      "title": "7.0.16",
-      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.16",
-      "published": "2026-11-23T12:58:56Z",
-      "preview": "What's Changed Recommend CLT 16.4 on Sequoia by @p-linnane in #24686 dependencies_helpers: key test cache by root by @hyuraku in #24670 Skip runner Docker image jobs on release by @p-linnane in #24684 Add Homebrew/NoUntypedKeywordRest cop by @dduugg in #24678 info: list installed build dependents by @HaraldNordgren in #24681 Add shared formula DSL helpers by @MikeMcQuaid in #24672 Resolve installed formula prefixes offline by @MikeMcQuaid in #24692 Keep prefix libexec optional during post-install by @MikeMcQuaid in #24691 Preserve name-only and run-only API services by @MikeMcQuaid in #24690 b",
-      "source": "Homebrew releases",
-      "category": "System"
     }
   ]
 }
