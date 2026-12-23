@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23T18:25:28Z",
-  "cutoff": "2026-11-23T18:25:23Z",
+  "generated": "2026-12-23T19:22:57Z",
+  "cutoff": "2026-11-23T19:22:51Z",
   "feed_count": 103,
-  "item_count": 264,
+  "item_count": 263,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,22 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.49.10",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.49.10",
+      "published": "2026-12-23T18:37:40Z",
+      "preview": "45.49.10 (2026-12-23) Miscellaneous Chores deps: update codecov/codecov-action action to v7.2.0 (main) ( #49199 ) ( 9b22d25 ) Code Refactoring platform: share matchesState and PR list matching across platforms ( #46160 ) ( 712275c ) Build System deps: update dependency sax to v1.7.0 (main) ( #49198 ) ( 9dfce20 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "published": "2026-12-23T18:35:45Z",
+      "preview": "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
     {
       "title": "v2026.12.16: Task daemon lifecycle, project-only task tools, bootstrap skip/on_change, and distro-aware auto_env",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.16",
@@ -263,14 +279,6 @@
       "category": "Infrastructure as Code"
     },
     {
-      "title": "45.49.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.49.0",
-      "published": "2026-12-22T14:54:18Z",
-      "preview": "45.49.0 (2026-12-22) Features presets: add workarounds:zigCodeberg ( #49158 ) ( 708ff94 ) Continuous Integration build: upload test results to Codecov from a separate job ( #49151 ) ( 4b4dffa ) build: use an Environment for release credentials ( #49152 ) ( 7078d66 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
       "published": "2026-12-22T12:57:00Z",
@@ -467,14 +475,6 @@
       "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
       "published": "2026-12-18T19:13:01Z",
       "preview": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "Gemini Helium in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-      "published": "2026-12-18T18:58:43Z",
-      "preview": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
@@ -2125,14 +2125,6 @@
       "preview": "What's Changed Removals Drop support for EOL Python 3.9. ( #1354 ) Features Add prepare_environment() and Marker.evaluate_prepared() to evaluate many markers against one prepared environment. Pylock.select() now uses them. ( #1469 ) Add __replace__ to Requirement , Specifier , and SpecifierSet , for copy.replace() on Python 3.13+. ( #1377 , #1457 ) Add VersionRange.from_bounds() to make a range from explicit bounds. ( #1475 ) Add VersionRange.snap_bounds() to move range endpoints onto known versions. ( #1477 ) Add VersionRange.relation() and RangeRelation , which give containment and disjointn",
       "source": "packaging releases",
       "category": "Python"
-    },
-    {
-      "title": "v1.13.10",
-      "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.10",
-      "published": "2026-11-23T19:10:12Z",
-      "preview": "1.13.10 SECURITY ADVISORIES: Upgrade Go toolchain to 1.27.4 to address GO-2026-6859, an HTTP/1 server crash due to a MaxBytesReader header race. ( #4831 ) BUG FIXES: Overriding resources for indexed modules now works correctly during tofu test . ( #4859 ) Fix symbol libraries preventing plan when used in modules. ( #4816 Fix symbol libraries crash when uninitialized. ( #4861 ) Full Changelog : v1.13.9...v1.13.10",
-      "source": "OpenTofu releases",
-      "category": "Infrastructure as Code"
     }
   ]
 }
