@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T15:22:55Z",
-  "cutoff": "2026-11-23T15:22:48Z",
+  "generated": "2026-12-23T16:23:36Z",
+  "cutoff": "2026-11-23T16:23:31Z",
   "feed_count": 103,
   "item_count": 263,
   "categories": [
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.16",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.16",
+      "published": "2026-12-23T15:28:08Z",
+      "preview": "(bootstrap) add opt-in full -Syu upgrades for pacman and AUR he…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-daemons-v2026.12.19",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.19",
+      "published": "2026-12-23T15:27:43Z",
+      "preview": "Release mise-daemons 2026.12.19",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.19",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.19",
+      "published": "2026-12-23T15:27:23Z",
+      "preview": "Release mise-oci 2026.12.19",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.19",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.19",
+      "published": "2026-12-23T15:27:02Z",
+      "preview": "Release mise-system 2026.12.19",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.19",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.19",
+      "published": "2026-12-23T15:26:39Z",
+      "preview": "Release vfox 2026.12.19",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.19",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.19",
+      "published": "2026-12-23T15:26:18Z",
+      "preview": "Release mise-system-packages 2026.12.19",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.19",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.19",
+      "published": "2026-12-23T15:25:51Z",
+      "preview": "Release mise-ui 2026.12.19",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.19",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.19",
+      "published": "2026-12-23T15:25:31Z",
+      "preview": "Release mise-util 2026.12.19",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.19",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.19",
+      "published": "2026-12-23T15:25:09Z",
+      "preview": "Release mise-sigstore 2026.12.19",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.19",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.19",
+      "published": "2026-12-23T15:24:49Z",
+      "preview": "Release mise-settings 2026.12.19",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "45.49.8",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.49.8",
@@ -239,14 +319,6 @@
       "category": "JavaScript"
     },
     {
-      "title": "v2026.12.15: Experimental native Nix support, host settings and apt removal in bootstrap, and auto-merge for upgrade PRs",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.15",
-      "published": "2026-12-21T21:12:11Z",
-      "preview": "mise gains experimental native Nix support: a nix: backend, local flakes and mise nix , with no system Nix install needed. mise bootstrap can now hand a root-only server over to its maintenance account, set the hostname and timezone, assign sub-UID/sub-GID ranges, and remove apt packages and sources. Upgrade pull requests can turn on GitHub auto-merge and keep CI fixup commits. Many bootstrap fixes cover firewalls, services, file ownership and Homebrew taps. Highlights Nix without Nix: pinned Nix packages, flake dev shells and mise nix commands run on a private, verified store. Server provisio",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "7.0.22",
       "url": "https://github.com/Homebrew/brew/releases/tag/7.0.22",
       "published": "2026-12-21T20:16:06Z",
@@ -261,78 +333,6 @@
       "preview": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
-    },
-    {
-      "title": "mise-oci-v2026.12.18",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.18",
-      "published": "2026-12-21T17:21:28Z",
-      "preview": "Release mise-oci 2026.12.18",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.18",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.18",
-      "published": "2026-12-21T17:21:02Z",
-      "preview": "Release mise-system 2026.12.18",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.18",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.18",
-      "published": "2026-12-21T17:20:36Z",
-      "preview": "Release vfox 2026.12.18",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.18",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.18",
-      "published": "2026-12-21T17:20:10Z",
-      "preview": "Release mise-system-packages 2026.12.18",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.18",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.18",
-      "published": "2026-12-21T17:19:45Z",
-      "preview": "Release mise-ui 2026.12.18",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.18",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.18",
-      "published": "2026-12-21T17:19:21Z",
-      "preview": "Release mise-util 2026.12.18",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.18",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.18",
-      "published": "2026-12-21T17:18:54Z",
-      "preview": "Release mise-sigstore 2026.12.18",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.18",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.18",
-      "published": "2026-12-21T17:18:27Z",
-      "preview": "Release mise-settings 2026.12.18",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-lsp-v2026.12.3",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-lsp-v2026.12.3",
-      "published": "2026-12-21T17:17:26Z",
-      "preview": "Release mise-lsp 2026.12.3",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "GPT-Ada is now in private preview for GitHub Copilot",
