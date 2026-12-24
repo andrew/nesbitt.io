@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-24T07:23:04Z",
-  "cutoff": "2026-11-24T07:22:56Z",
+  "generated": "2026-12-24T10:24:48Z",
+  "cutoff": "2026-11-24T10:24:43Z",
   "feed_count": 103,
-  "item_count": 261,
+  "item_count": 259,
   "categories": [
     ".NET",
     "C/C++",
@@ -2093,22 +2093,6 @@
       "preview": "Security fixes: Prevent a compromised or malicious app/runtime/extension with extra-data from creating setuid root files on the host system when installed (CVE-2026-133842, GHSA-p4mw-6jfq-r82r ; thanks to RoyalOughtness) Prevent a compromised or malicious app from escaping the sandbox by manipulating file descriptor passing via flatpak-portal (CVE-2026-133845, GHSA-5jrj-948r-2wx6 ; thanks to refi64) Git-EVTag-v0-SHA512: db7d5b822b53c10d3ab26d3b989a45648860ab754da917f5710d818534472b33bf81d7a5e25ec7b97a9dddd7115e3c17e09820ea7655f385752dac83174f5ea9",
       "source": "Flatpak releases",
       "category": "System"
-    },
-    {
-      "title": "2.11.3",
-      "url": "https://github.com/composer/composer/releases/tag/2.11.3",
-      "published": "2026-11-24T09:24:30Z",
-      "preview": "Security: Fixed arbitrary code execution when running Composer in a directory whose composer.json and vendor directory were prepared by an attacker, a bypass of the CVE-2024-24821 fix ( GHSA-374h-4mh9-7rpm ) Security: Fixed package metadata such as descriptions, support links or license names being rendered as console markup, which could also make show , licenses , audit or even install / update fail on an invalid style tag ( #13292 ) Security: Fixed credentials embedded in repository URLs showing up in download error messages when curl is not available ( #13266 ) Improved performance of secur",
-      "source": "Composer releases",
-      "category": "PHP"
-    },
-    {
-      "title": "2.2.33",
-      "url": "https://github.com/composer/composer/releases/tag/2.2.33",
-      "published": "2026-11-24T09:24:06Z",
-      "preview": "Security: Fixed code execution when running Composer in an untrusted project with a crafted vendor directory, bypassing the fix for CVE-2024-24821 ( GHSA-374h-4mh9-7rpm ) Security: Fixed package metadata such as descriptions, support/funding links and license names being rendered as console markup, an invalid style tag in them could also make show , licenses , audit and even install / update fail ( #13293 ) Security: Sanitize URL-embedded credentials in RemoteFilesystem error messages ( #13267 ) Fixed a crash on PHP < 5.5 on Windows when downloading over HTTPS with curl ( #13277 ) Full Changel",
-      "source": "Composer releases",
-      "category": "PHP"
     }
   ]
 }
