@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T19:22:38Z",
-  "cutoff": "2026-11-24T19:22:33Z",
+  "generated": "2026-12-24T20:22:54Z",
+  "cutoff": "2026-11-24T20:22:49Z",
   "feed_count": 103,
   "item_count": 255,
   "categories": [
@@ -22,6 +22,102 @@
     "System"
   ],
   "items": [
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-24T19:52:32Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
+    {
+      "title": "v2026.12.17",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.17",
+      "published": "2026-12-24T19:37:03Z",
+      "preview": "(backend) unpack .dmg and .pkg files in every backend by @jdx i…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-interactive-config-v2026.12.0",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-interactive-config-v2026.12.0",
+      "published": "2026-12-24T19:36:43Z",
+      "preview": "Release mise-interactive-config 2026.12.0",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.20",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.20",
+      "published": "2026-12-24T19:36:05Z",
+      "preview": "Release mise-oci 2026.12.20",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.20",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.20",
+      "published": "2026-12-24T19:35:39Z",
+      "preview": "Release mise-system 2026.12.20",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "published": "2026-12-24T19:35:18Z",
+      "preview": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .",
+      "source": "npm Changelog",
+      "category": "JavaScript"
+    },
+    {
+      "title": "vfox-v2026.12.20",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.20",
+      "published": "2026-12-24T19:35:13Z",
+      "preview": "Release vfox 2026.12.20",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.20",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.20",
+      "published": "2026-12-24T19:34:48Z",
+      "preview": "Release mise-system-packages 2026.12.20",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.20",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.20",
+      "published": "2026-12-24T19:34:16Z",
+      "preview": "Release mise-ui 2026.12.20",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.20",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.20",
+      "published": "2026-12-24T19:33:52Z",
+      "preview": "Release mise-util 2026.12.20",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.20",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.20",
+      "published": "2026-12-24T19:33:28Z",
+      "preview": "Release mise-sigstore 2026.12.20",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.20",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.20",
+      "published": "2026-12-24T19:33:06Z",
+      "preview": "Release mise-settings 2026.12.20",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "45.51.1",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.51.1",
@@ -143,86 +239,6 @@
       "category": "JavaScript"
     },
     {
-      "title": "v2026.12.16: Task daemon lifecycle, project-only task tools, bootstrap skip/on_change, and distro-aware auto_env",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.16",
-      "published": "2026-12-23T18:13:07Z",
-      "preview": "This release adds more control over tasks and their environment: daemons can now stop when a task run ends, tasks can be limited to project-declared tools, and [deps] providers can be skipped or checked with a command. Bootstrap gains skip = true , on_change commands, locked plugin commits and opt-in pacman -Syu . auto_env now recognizes Linux distro families and WSL. Many fixes cover Homebrew taps and casks, daemons in monorepos and worktrees, zsh and Nushell integration, and Windows shims. gix is updated to fix GHSA-q54r-jf2p-rfr2 . Highlights Tasks and dependencies: stop daemons when a run ",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-daemons-v2026.12.19",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.19",
-      "published": "2026-12-23T15:27:43Z",
-      "preview": "Release mise-daemons 2026.12.19",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.19",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.19",
-      "published": "2026-12-23T15:27:23Z",
-      "preview": "Release mise-oci 2026.12.19",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.19",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.19",
-      "published": "2026-12-23T15:27:02Z",
-      "preview": "Release mise-system 2026.12.19",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.19",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.19",
-      "published": "2026-12-23T15:26:39Z",
-      "preview": "Release vfox 2026.12.19",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.19",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.19",
-      "published": "2026-12-23T15:26:18Z",
-      "preview": "Release mise-system-packages 2026.12.19",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.19",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.19",
-      "published": "2026-12-23T15:25:51Z",
-      "preview": "Release mise-ui 2026.12.19",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.19",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.19",
-      "published": "2026-12-23T15:25:31Z",
-      "preview": "Release mise-util 2026.12.19",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.19",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.19",
-      "published": "2026-12-23T15:25:09Z",
-      "preview": "Release mise-sigstore 2026.12.19",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.19",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.19",
-      "published": "2026-12-23T15:24:49Z",
-      "preview": "Release mise-settings 2026.12.19",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
       "title": "v4.0.26",
       "url": "https://github.com/ruby/rubygems/releases/tag/v4.0.26",
       "published": "2026-12-23T05:14:27Z",
@@ -309,14 +325,6 @@
       "preview": "SECURITY ADVISORIES: Resolved GHSA-3mc8-9hxh-qf8w Full Changelog : v1.12.14...v1.12.15",
       "source": "OpenTofu releases",
       "category": "Infrastructure as Code"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-22T12:57:00Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "v2.30.0",
@@ -499,14 +507,6 @@
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
       "published": "2026-12-18T19:18:01Z",
       "preview": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
-      "source": "npm Changelog",
-      "category": "JavaScript"
-    },
-    {
-      "title": "GitHub Apps now trust Actions workflows as credentials",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "published": "2026-12-18T19:13:01Z",
-      "preview": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog .",
       "source": "npm Changelog",
       "category": "JavaScript"
     },
