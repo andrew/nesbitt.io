@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T23:22:44Z",
-  "cutoff": "2026-11-23T23:22:32Z",
+  "generated": "2026-12-24T00:38:57Z",
+  "cutoff": "2026-11-24T00:38:44Z",
   "feed_count": 103,
   "item_count": 261,
   "categories": [
@@ -1647,6 +1647,14 @@
       "category": "Python"
     },
     {
+      "title": "3.3.9",
+      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
+      "published": "2026-12-04T14:05:56Z",
+      "preview": "apt Debian release 3.3.9",
+      "source": "APT releases",
+      "category": "System"
+    },
+    {
       "title": "v0.86.0",
       "url": "https://github.com/prefix-dev/pixi/releases/tag/v0.86.0",
       "published": "2026-12-04T10:58:16Z",
@@ -2101,14 +2109,6 @@
       "preview": "Security: Fixed code execution when running Composer in an untrusted project with a crafted vendor directory, bypassing the fix for CVE-2024-24821 ( GHSA-374h-4mh9-7rpm ) Security: Fixed package metadata such as descriptions, support/funding links and license names being rendered as console markup, an invalid style tag in them could also make show , licenses , audit and even install / update fail ( #13293 ) Security: Sanitize URL-embedded credentials in RemoteFilesystem error messages ( #13267 ) Fixed a crash on PHP < 5.5 on Windows when downloading over HTTPS with curl ( #13277 ) Full Changel",
       "source": "Composer releases",
       "category": "PHP"
-    },
-    {
-      "title": "Security incident on hex.pm",
-      "url": "https://hex.pm/blog/security-incident-on-hexpm",
-      "published": "2026-11-24T00:00:00Z",
-      "preview": "On November 23, 2026, an unauthorized third party exploited a vulnerability in hex.pm that let them run commands on our web servers. We blocked the traffic and deployed a fix within 20 minutes. Shortly afterwards we received a report of this exact vulnerability.",
-      "source": "Hex Blog",
-      "category": "Elixir"
     }
   ]
 }
