@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T22:22:29Z",
-  "cutoff": "2026-11-24T22:22:22Z",
+  "generated": "2026-12-24T23:22:30Z",
+  "cutoff": "2026-11-24T23:22:23Z",
   "feed_count": 103,
   "item_count": 252,
   "categories": [
@@ -25,16 +25,16 @@
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-24T19:52:32Z",
+      "published": "2026-12-24T23:04:25Z",
       "preview": "No release body provided.",
       "source": "Cabal releases",
       "category": "Registries"
     },
     {
-      "title": "v2026.12.17",
+      "title": "v2026.12.17: GitHub Actions artifact installs, per-task mise_env, and tighter project trust",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.17",
-      "published": "2026-12-24T19:37:03Z",
-      "preview": "(backend) unpack .dmg and .pkg files in every backend by @jdx i…",
+      "published": "2026-12-24T22:58:50Z",
+      "preview": "mise can now install builds from GitHub Actions workflow artifacts, unpack .dmg / .pkg downloads in every backend, pin a task to a config environment with mise_env , and search conda packages. Project trust is stricter in several places, the revoked Node.js release key is no longer accepted, and a long list of fixes covers PyPI registries, parallel installs, hooks and monorepo task runs. A few of these changes can affect existing setups. They are listed under Breaking Changes . Highlights Trust and supply chain: untrusted configs can no longer select unpublished Git commits for npm: / pypi: / ",
       "source": "mise releases",
       "category": "Multi-language"
     },
