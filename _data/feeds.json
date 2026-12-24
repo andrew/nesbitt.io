@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T14:22:52Z",
-  "cutoff": "2026-11-24T14:22:41Z",
+  "generated": "2026-12-24T15:23:31Z",
+  "cutoff": "2026-11-24T15:23:20Z",
   "feed_count": 103,
   "item_count": 257,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v0.20.3",
+      "url": "https://github.com/asdf-vm/asdf/releases/tag/v0.20.3",
+      "published": "2026-12-24T15:03:21Z",
+      "preview": "0.20.3 (2026-12-24) Bug Fixes ensure versions are always treated as a single path segment ( #2375 ) ( 9ad49ee ) ignore .tool-versions lines containing control characters ( #2378 ) ( fde6e33 ) ignore relative path versions when resolving shim executables ( #2379 ) ( b3da9ac ) pass command and expression arguments as positional parameters ( #2377 ) ( 9b60d79 )",
+      "source": "asdf releases",
+      "category": "Multi-language"
+    },
     {
       "title": "0.102.0",
       "url": "https://github.com/rust-lang/cargo/releases/tag/0.102.0",
@@ -2069,14 +2077,6 @@
       "preview": "Bugfixes Fixed a bug where read-only containers using secrets could fail to start ( #30301 ). Fixed a bug where podman exec could fail to set oom_score_adj as rootless user ( #30245 ). Fixed a bug where the podman machine start command could create a VM that cannot be connected to on Windows if the host was shut down or restarted when the VM was running ( #29971 ).",
       "source": "Podman releases",
       "category": "Containers"
-    },
-    {
-      "title": "Transparency log  & first stage of organizations",
-      "url": "https://blog.packagist.com/transparency-log-first-stage-of-organizations/",
-      "published": "2026-11-24T15:02:33Z",
-      "preview": "With funding from the Sovereign Tech Agency &apos;s Sovereign Tech Fund, through the PHP Foundation , we built a public transparency log for Packagist. It records the security-relevant history of every package and maintainer account. We also made stable versions immutable and laid the foundation for organizations, which make",
-      "source": "Packagist Blog",
-      "category": "PHP"
     }
   ]
 }
