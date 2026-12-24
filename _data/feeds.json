@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T02:25:41Z",
-  "cutoff": "2026-11-24T02:25:28Z",
+  "generated": "2026-12-24T04:24:51Z",
+  "cutoff": "2026-11-24T04:24:45Z",
   "feed_count": 103,
   "item_count": 261,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.50.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.50.1",
+      "published": "2026-12-24T03:52:17Z",
+      "preview": "45.50.1 (2026-12-24) Bug Fixes deps: update renovate-base-image to v14.19.1 (main) ( #49211 ) ( 945744b ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.57 (main) ( #49210 ) ( 6d69d9a )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.50.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.50.0",
@@ -205,14 +213,6 @@
       "preview": "RubyGems Enhancements: Installs bundler 4.1.4 as a default gem. Bug fixes: Find an API key that a plugin added with a trailing slash. Pull request #10255 by Hiroshi SHIBATA Exit with 1 when gem unpack rejects a file name. Pull request #10252 by Hiroshi SHIBATA Read nested flow sequences in Gem::YAMLSerializer in one pass. Pull request #10245 by Hiroshi SHIBATA Use limit_read in Gem::Package.raw_spec. Pull request #10243 by Hiroshi SHIBATA Check the symlink parent right before creating the symlink. Pull request #10242 by Hiroshi SHIBATA Unpack a local gem into a directory named after its file. ",
       "source": "RubyGems releases",
       "category": "Ruby"
-    },
-    {
-      "title": "45.49.5",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.49.5",
-      "published": "2026-12-23T03:53:49Z",
-      "preview": "45.49.5 (2026-12-23) Bug Fixes deps: update renovate-base-image to v14.18.7 (main) ( #49171 ) ( d7ae5f8 ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.55 (main) ( #49170 ) ( 2269c49 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "v9.10.0-M3",
