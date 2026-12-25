@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-24T23:22:30Z",
-  "cutoff": "2026-11-24T23:22:23Z",
+  "generated": "2026-12-25T00:39:39Z",
+  "cutoff": "2026-11-25T00:39:33Z",
   "feed_count": 103,
-  "item_count": 252,
+  "item_count": 250,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,30 @@
     "System"
   ],
   "items": [
+    {
+      "title": "get-pnpm@0.2.1",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/get-pnpm%400.2.1",
+      "published": "2026-12-25T00:24:32Z",
+      "preview": "=get-pnpm@0.2.1",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "pnpr@0.1.0-alpha.25",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.25",
+      "published": "2026-12-25T00:24:18Z",
+      "preview": "=pnpr@0.1.0-alpha.25",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "v12.31.0",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.31.0",
+      "published": "2026-12-25T00:24:03Z",
+      "preview": "=v12.31.0",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
@@ -1271,22 +1295,6 @@
       "category": "Containers"
     },
     {
-      "title": "pnpr 0.1.0-alpha.23",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.23",
-      "published": "2026-12-10T01:35:06Z",
-      "preview": "pnpr 0.1.0-alpha.23 adds a Maven repository and applies minimumReleaseAge to npm upstream registries. Browser sessions now last 30 days for reads, and the container image serves the web UI. It carries a security fix for a stack overflow that crafted JSON could trigger. Minor Changes The ghcr.io/pnpm/pnpr container image now includes the web UI and serves it at /-/ui/ without a ui.dir setting. The new --ui-dir flag and PNPR_UI_DIR environment variable override ui.dir . The image sets PNPR_UI_DIR , so a container that served a mounted UI through ui.dir must set PNPR_UI_DIR to that directory inst",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "pnpm 12.29",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
-      "published": "2026-12-10T00:48:31Z",
-      "preview": "This release lets pnpm install --filter install only selected dependencies, builds the executables of crate: development dependencies, and adds rustup as a tool dependency. Crates that pnpm builds now honor minimumReleaseAge . Minor Changes pnpm install --filter accepts a selector that names direct dependencies, such as --filter \".>eslint\" or --filter \"app>:prod\" . pnpm then installs only those dependencies of the selected projects, from the lockfile. A CI job can install the tools it needs without installing every dependency. A crate:<name>@<requirement> entry of devDependencies now builds th",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
       "title": "swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a",
       "url": "https://github.com/swiftlang/swift-package-manager/releases/tag/swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a",
       "published": "2026-12-09T21:03:29Z",
@@ -1565,14 +1573,6 @@
       "preview": "On December 2, the NSA published an advisory that made the move to post-quantum cryptography (PQC) much more urgent. CISA and several large technology companies backed it. Other language ecosystems, such as Rust and Python , have begun to publish where they stand. PHP runs a large part of the web, so it is only fair that we are asked the same question. The PHP Foundation knows how much this matters and treats it as a priority. This post is a short status update. Where things stand today On every currently supported PHP version, outgoing TLS connections through streams and the cURL extension ne",
       "source": "PHP Foundation Blog",
       "category": "PHP"
-    },
-    {
-      "title": "pnpm 12.28",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
-      "published": "2026-12-07T21:14:40Z",
-      "preview": "This release installs aqua: and gh-release: tools globally, shows progress while pnpm resolves peer dependencies, and warns about settings that pnpm 13 will not read. It carries a security fix for a stack overflow that crafted JSON could trigger. Minor Changes pnpm add -g installs aqua: and gh-release: tools, such as pnpm add -g just@aqua:casey/just . Their commands are linked into the global bin directory as executables, and pnpm update -g , pnpm remove -g , pnpm list -g , and pnpm outdated -g handle them. pnpm now warns about settings in pnpm-workspace.yaml that pnpm 13 will not read, and na",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "7.0.20",
@@ -2020,22 +2020,6 @@
       "published": "2026-11-25T01:19:20Z",
       "preview": "RubyGems Enhancements: Installs bundler 4.1.1 as a default gem. Bug fixes: Fix file permissions during gem extraction. Pull request #10128 by Hiroshi SHIBATA Resolve chained symlink targets before creating them during extraction. Pull request #10119 by Hiroshi SHIBATA Keep negative any terms when PubGrub resolves conflicts. Pull request #10112 by Hiroshi SHIBATA Serialize concurrent installs of the same gem. Pull request #10107 by Hiroshi SHIBATA Keep resolved prereleases when sorting install requests. Pull request #10100 by Hiroshi SHIBATA Forward keyword arguments in the IPv4 fallback TCPSoc",
       "source": "RubyGems releases",
-      "category": "Ruby"
-    },
-    {
-      "title": "4.0.25 Released",
-      "url": "https://blog.rubygems.org/2026/11/25/4.0.25-released.html",
-      "published": "2026-11-25T00:00:00Z",
-      "preview": "RubyGems 4.0.25 includes bug fixes and Bundler 4.0.25 includes bug fixes. To update to the latest RubyGems you can run: gem update --system [--pre] To update to the latest Bundler you can run: gem install bundler [--pre] bundle update --bundler=4.0.25 RubyGems Release Notes Bug fixes: Fix file permissions during gem extraction. Pull request #10128 by Hiroshi SHIBATA Resolve chained symlink targets before creating them during extraction. Pull request #10119 by Hiroshi SHIBATA Forward keyword arguments in the IPv4 fallback TCPSocket#initialize. Pull request #10098 by Hiroshi SHIBATA Bundler Rele",
-      "source": "RubyGems Blog",
-      "category": "Ruby"
-    },
-    {
-      "title": "4.1.1 Released",
-      "url": "https://blog.rubygems.org/2026/11/25/4.1.1-released.html",
-      "published": "2026-11-25T00:00:00Z",
-      "preview": "RubyGems and Bundler 4.1.1 include enhancements, bug fixes and documentation. To update to the latest RubyGems you can run: gem update --system [--pre] To update to the latest Bundler you can run: gem install bundler [--pre] bundle update --bundler=4.1.1 Release Notes RubyGems Enhancements: Installs bundler 4.1.1 as a default gem. Bug fixes: Fix file permissions during gem extraction. Pull request #10128 by Hiroshi SHIBATA Resolve chained symlink targets before creating them during extraction. Pull request #10119 by Hiroshi SHIBATA Keep negative any terms when PubGrub resolves conflicts. Pull ",
-      "source": "RubyGems Blog",
       "category": "Ruby"
     }
   ]
