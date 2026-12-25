@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T10:22:26Z",
-  "cutoff": "2026-11-25T10:22:13Z",
+  "generated": "2026-12-25T11:22:15Z",
+  "cutoff": "2026-11-25T11:22:09Z",
   "feed_count": 103,
   "item_count": 249,
   "categories": [
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v2026.12.18",
+      "title": "v2026.12.18: Self-configuring update pull requests, mise nix lock, and a Claude Code plugin",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.18",
-      "published": "2026-12-25T09:23:57Z",
-      "preview": "(agents) add a Claude Code plugin for the shell hook and mise s…",
+      "published": "2026-12-25T10:46:39Z",
+      "preview": "Update pull requests ( mise upgrade --pr ) now cover a whole project without configuration, show readable versions with release links, and let security fixes skip the release age. The experimental Nix backend can now write flake.lock itself and installs more tools, a Claude Code plugin is available, and fixes cover monorepo installs, agent skills, mise -C config loading and parallel tasks. Highlights Update pull requests work without setup: a bare mise upgrade --pr opens one pull request per provider, installs arbitre when it needs it, lists the advisories each update fixes, and keeps pull req",
       "source": "mise releases",
       "category": "Multi-language"
     },
