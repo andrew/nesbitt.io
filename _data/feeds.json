@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-26T10:22:28Z",
-  "cutoff": "2026-11-26T10:22:05Z",
+  "generated": "2026-12-26T11:21:59Z",
+  "cutoff": "2026-11-26T11:21:52Z",
   "feed_count": 103,
-  "item_count": 246,
+  "item_count": 247,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v2026.12.19",
+      "title": "v2026.12.19: Flake dev shells from mise.toml, dotfile includes and prune, and mise audit --inactive",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.19",
-      "published": "2026-12-26T09:23:16Z",
-      "preview": "(audit) add --inactive to check every installed version by @jdx …",
+      "published": "2026-12-26T10:46:17Z",
+      "preview": "Projects can now load their Nix flake dev shell from mise.toml . Dotfiles gain template includes, key pruning for merged files, partial applies and ordering after [tools] , and mise audit --inactive checks every installed version. Fixes cover monorepo lockfiles, MISE_ARCH / MISE_OS cross-platform installs, changed GitHub tool options, and pruning inside sandboxes. A few changes can affect existing setups; see Breaking Changes . Highlights Nix (experimental): a [flake] section loads the project's dev shell in activated shells and in mise exec / run / env . Builds that use files from flake input",
       "source": "mise releases",
       "category": "Multi-language"
     },
@@ -1773,6 +1773,14 @@
       "preview": "Changes In v10.3.3 this action defaulted to download from the Astral Mirror and use GitHub as a fallback for both the version manifest and the uv archives. This change introduced a bug where download-from-astral-mirror: false was adhered to for the uv archives but ignored for the version manifest. Thank you @Rudra-G-23 for contributing to this fix. 🐛 Bug fixes Respect the mirror setting when selecting the version manifest @eifinger and @Rudra-G-23 ( #1164 ) 🧰 Maintenance chore: update known checksums for 0.13.12 @ github-actions[bot] ( #1163 ) 📚 Documentation docs: update version references to",
       "source": "setup-uv releases",
       "category": "Python"
+    },
+    {
+      "title": "NixOS 26.11 released",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "published": "2026-12-03T08:00:00Z",
+      "preview": "Hey everyone, we are Scrumplex and yayayayaka , the release managers of the newest release of NixOS. We are very proud to announce the public availability of NixOS 26.11 \"Zokor\". NixOS is a Linux distribution. Its underlying package repository Nixpkgs can also be used on other Linux systems and macOS with the Nix package manager. This release will receive bugfixes and security updates for seven months (up until 2027-06-30). The old release 26.05 \"Yarara\" is now officially deprecated and will reach its end-of-life and stop receiving security updates after 2026-12-31. NixOS Release Notes Highlig",
+      "source": "NixOS Blog",
+      "category": "System"
     },
     {
       "title": "v1.9.0",
