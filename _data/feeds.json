@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T07:22:47Z",
-  "cutoff": "2026-11-26T07:22:22Z",
+  "generated": "2026-12-26T08:23:25Z",
+  "cutoff": "2026-11-26T08:23:14Z",
   "feed_count": 103,
   "item_count": 247,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.54.4",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.54.4",
+      "published": "2026-12-26T07:49:18Z",
+      "preview": "45.54.4 (2026-12-26) Bug Fixes deps: update renovate-base-image to v14.23.2 (main) ( #49257 ) ( 76e64ff )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.54.3",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.54.3",
@@ -197,14 +205,6 @@
       "preview": "This release lets pnpm fetch --filter work from the lockfile alone, adds pnpm permissions check , removes unused patches and permissions automatically with unused: prune , and lowers the peak memory use of pnpm install . It carries security fixes, listed first under Patch Changes. Minor Changes pnpm fetch --filter and --filter-prod now resolve path and graph selectors such as {packages/app}... from pnpm-lock.yaml when the workspace uses a shared lockfile. A filtered fetch no longer needs the projects' package.json files on disk, so a Docker build can fetch dependencies after copying only the l",
       "source": "pnpm releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "45.51.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.51.2",
-      "published": "2026-12-25T00:54:43Z",
-      "preview": "45.51.2 (2026-12-25) Bug Fixes deps: update renovate-base-image to v14.20.1 (main) ( #49227 ) ( 971ef47 ) Miscellaneous Chores deps: update dependency typescript to v7.1.2 (main) ( #49225 ) ( 7c03275 ) Build System deps: update dependency minimatch to v11.0.16 (main) ( #49226 ) ( ed15585 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "get-pnpm@0.2.1",
