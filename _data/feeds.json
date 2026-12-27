@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-27T14:22:20Z",
-  "cutoff": "2026-11-27T14:22:14Z",
+  "generated": "2026-12-27T15:22:41Z",
+  "cutoff": "2026-11-27T15:21:58Z",
   "feed_count": 103,
-  "item_count": 245,
+  "item_count": 243,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.56.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.56.1",
+      "published": "2026-12-27T14:49:07Z",
+      "preview": "45.56.1 (2026-12-27) Bug Fixes deps: update renovate-base-image to v14.24.1 (main) ( #49281 ) ( 3e94f9e )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "v2026.12.20: Coding agent plugins, tool-shipped completion files, and safer deferred pruning",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.20",
@@ -267,14 +275,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.54.2",
       "published": "2026-12-26T03:55:12Z",
       "preview": "45.54.2 (2026-12-26) Bug Fixes deps: update renovate-base-image to v14.23.1 (main) ( #49254 ) ( 2b3ae5a ) Miscellaneous Chores deps: update dependency tsdown to v0.23.11 (main) ( #49252 ) ( d13e620 ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.60 (main) ( #49253 ) ( 4f0c9cb )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.54.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.54.1",
-      "published": "2026-12-26T02:47:28Z",
-      "preview": "45.54.1 (2026-12-26) Build System deps: update dependency markdown-it to v15.1.1 (main) ( #49251 ) ( 0ffa88f )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -1965,22 +1965,6 @@
       "preview": null,
       "source": "pnpm Blog",
       "category": "JavaScript"
-    },
-    {
-      "title": "9.9.3",
-      "url": "https://github.com/gradle/gradle/releases/tag/v9.9.3",
-      "published": "2026-11-27T15:07:42Z",
-      "preview": "The Gradle team is excited to announce Gradle 9.9.3. Here are the highlights of this release: Performance improvements for Kotlin DSL compilation Test filtering for non-method JUnit Platform tests Wrapper settings preserved on upgrade Predefined groups in the Problems API Read the Release Notes We would like to thank the following community members for their contributions to this release of Gradle: Aurimas , devareddy05 , DragonFSKY , fru1tworld , Ivan Khanas , Jeremy Schoemaker , John Burns , Labh R Jethe , Marcin Mycek , monkey , Nelson Osacky , Roberto Perez Alcolea , Róbert Papp , SeungTae",
-      "source": "Gradle releases",
-      "category": "Maven"
-    },
-    {
-      "title": "7.0.17",
-      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.17",
-      "published": "2026-11-27T14:44:12Z",
-      "preview": "What's Changed Disallow line breaks inside interpolation by @MikeMcQuaid in #24742 Detect managed Homebrew and delayed package feeds by @MikeMcQuaid in #24739 Disable all RuboCop extension suggestions by @p-linnane in #24748 Update receipts when a redirect renames a tap by @bevanjkay in #24600 uninstall: skip unavailable cask formula deps by @hyuraku in #24738 info: look up installed kegs once for dependents by @HaraldNordgren in #24744 linkage_checker: fail CI run on undeclared_deps by @cho-m in #24741 brew.sh: reject download domains that look like options by @carlocab in #24756 update-repor",
-      "source": "Homebrew releases",
-      "category": "System"
     }
   ]
 }
