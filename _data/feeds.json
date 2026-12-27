@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-27T11:22:35Z",
-  "cutoff": "2026-11-27T11:22:29Z",
+  "generated": "2026-12-27T12:26:54Z",
+  "cutoff": "2026-11-27T12:26:49Z",
   "feed_count": 103,
-  "item_count": 246,
+  "item_count": 245,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.20",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.20",
+      "published": "2026-12-27T11:23:55Z",
+      "preview": "(completions) load completion files shipped with the active too…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-daemons-v2026.12.23",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.23",
+      "published": "2026-12-27T11:23:30Z",
+      "preview": "Release mise-daemons 2026.12.23",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.23",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.23",
+      "published": "2026-12-27T11:23:02Z",
+      "preview": "Release mise-oci 2026.12.23",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.23",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.23",
+      "published": "2026-12-27T11:22:34Z",
+      "preview": "Release mise-system 2026.12.23",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.23",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.23",
+      "published": "2026-12-27T11:22:03Z",
+      "preview": "Release vfox 2026.12.23",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.23",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.23",
+      "published": "2026-12-27T11:21:34Z",
+      "preview": "Release mise-system-packages 2026.12.23",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.23",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.23",
+      "published": "2026-12-27T11:21:05Z",
+      "preview": "Release mise-ui 2026.12.23",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.23",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.23",
+      "published": "2026-12-27T11:20:39Z",
+      "preview": "Release mise-util 2026.12.23",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.23",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.23",
+      "published": "2026-12-27T11:20:12Z",
+      "preview": "Release mise-sigstore 2026.12.23",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.23",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.23",
+      "published": "2026-12-27T11:19:49Z",
+      "preview": "Release mise-settings 2026.12.23",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "@verdaccio/types@14.0.0-next-9.22: chore: update versions (next-9) (#6591)",
       "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Ftypes%4014.0.0-next-9.22",
@@ -165,86 +245,6 @@
       "preview": "45.54.5 (2026-12-26) Bug Fixes deps: update renovate-base-image to v14.23.3 (main) ( #49258 ) ( fa482c6 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v2026.12.19: Flake dev shells from mise.toml, dotfile includes and prune, and mise audit --inactive",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.19",
-      "published": "2026-12-26T10:46:17Z",
-      "preview": "Projects can now load their Nix flake dev shell from mise.toml . Dotfiles gain template includes, key pruning for merged files, partial applies and ordering after [tools] , and mise audit --inactive checks every installed version. Fixes cover monorepo lockfiles, MISE_ARCH / MISE_OS cross-platform installs, changed GitHub tool options, and pruning inside sandboxes. A few changes can affect existing setups; see Breaking Changes . Highlights Nix (experimental): a [flake] section loads the project's dev shell in activated shells and in mise exec / run / env . Builds that use files from flake input",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-daemons-v2026.12.22",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.22",
-      "published": "2026-12-26T09:22:49Z",
-      "preview": "Release mise-daemons 2026.12.22",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.22",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.22",
-      "published": "2026-12-26T09:22:27Z",
-      "preview": "Release mise-oci 2026.12.22",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.22",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.22",
-      "published": "2026-12-26T09:22:05Z",
-      "preview": "Release mise-system 2026.12.22",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.22",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.22",
-      "published": "2026-12-26T09:21:41Z",
-      "preview": "Release vfox 2026.12.22",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.22",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.22",
-      "published": "2026-12-26T09:21:17Z",
-      "preview": "Release mise-system-packages 2026.12.22",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.22",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.22",
-      "published": "2026-12-26T09:20:54Z",
-      "preview": "Release mise-ui 2026.12.22",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.22",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.22",
-      "published": "2026-12-26T09:20:32Z",
-      "preview": "Release mise-util 2026.12.22",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.22",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.22",
-      "published": "2026-12-26T09:20:07Z",
-      "preview": "Release mise-sigstore 2026.12.22",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.22",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.22",
-      "published": "2026-12-26T09:19:44Z",
-      "preview": "Release mise-settings 2026.12.22",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "45.54.4",
@@ -1981,14 +1981,6 @@
       "preview": "What's Changed Disallow line breaks inside interpolation by @MikeMcQuaid in #24742 Detect managed Homebrew and delayed package feeds by @MikeMcQuaid in #24739 Disable all RuboCop extension suggestions by @p-linnane in #24748 Update receipts when a redirect renames a tap by @bevanjkay in #24600 uninstall: skip unavailable cask formula deps by @hyuraku in #24738 info: look up installed kegs once for dependents by @HaraldNordgren in #24744 linkage_checker: fail CI run on undeclared_deps by @cho-m in #24741 brew.sh: reject download domains that look like options by @carlocab in #24756 update-repor",
       "source": "Homebrew releases",
       "category": "System"
-    },
-    {
-      "title": "vlt v1.9.0: vlt stage and vlt trust",
-      "url": "https://vlt.io/blog/vlt-1-9",
-      "published": "2026-11-27T12:00:00Z",
-      "preview": "vlt v1.9.0 adds vlt stage, which uploads a version for a maintainer to approve before it is published, and vlt trust, which manages the CI workflows that publish without a token.",
-      "source": "vlt Blog",
-      "category": "JavaScript"
     }
   ]
 }
