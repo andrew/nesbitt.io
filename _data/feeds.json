@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T12:26:54Z",
-  "cutoff": "2026-11-27T12:26:49Z",
+  "generated": "2026-12-27T13:23:56Z",
+  "cutoff": "2026-11-27T13:22:45Z",
   "feed_count": 103,
   "item_count": 245,
   "categories": [
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v2026.12.20",
+      "title": "v2026.12.20: Coding agent plugins, tool-shipped completion files, and safer deferred pruning",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.20",
-      "published": "2026-12-27T11:23:55Z",
-      "preview": "(completions) load completion files shipped with the active too…",
+      "published": "2026-12-27T13:11:00Z",
+      "preview": "mise now ships plugins that let OpenCode, Pi, Codex, GitHub Copilot CLI and Cursor use a project's tools and tasks, and with experimental completions enabled it can load completion scripts that come with installed tools. The automatic removal of versions replaced by mise upgrade is more careful: it no longer deletes versions that are still needed, being reinstalled, or used by a config mise can't currently read. There are also fixes for Nix locking, task daemons and task environments, and the documentation site has been redesigned. Added Coding agent plugins. Coding agents often skip the shell",
       "source": "mise releases",
       "category": "Multi-language"
     },
