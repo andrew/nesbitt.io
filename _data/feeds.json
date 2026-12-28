@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-28T09:27:24Z",
-  "cutoff": "2026-11-28T09:26:41Z",
+  "generated": "2026-12-28T10:22:40Z",
+  "cutoff": "2026-11-28T10:22:35Z",
   "feed_count": 103,
-  "item_count": 242,
+  "item_count": 243,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.21",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.21",
+      "published": "2026-12-28T09:29:39Z",
+      "preview": "(backend) install nix: tools on Linux arm64 by @jdx in [ #17660 ]…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-daemons-v2026.12.24",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.24",
+      "published": "2026-12-28T09:29:17Z",
+      "preview": "Release mise-daemons 2026.12.24",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.24",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.24",
+      "published": "2026-12-28T09:28:51Z",
+      "preview": "Release mise-oci 2026.12.24",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.24",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.24",
+      "published": "2026-12-28T09:28:25Z",
+      "preview": "Release mise-system 2026.12.24",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.24",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.24",
+      "published": "2026-12-28T09:27:58Z",
+      "preview": "Release vfox 2026.12.24",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.24",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.24",
+      "published": "2026-12-28T09:27:31Z",
+      "preview": "Release mise-system-packages 2026.12.24",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.24",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.24",
+      "published": "2026-12-28T09:27:03Z",
+      "preview": "Release mise-ui 2026.12.24",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.24",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.24",
+      "published": "2026-12-28T09:26:37Z",
+      "preview": "Release mise-util 2026.12.24",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.24",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.24",
+      "published": "2026-12-28T09:26:11Z",
+      "preview": "Release mise-sigstore 2026.12.24",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.24",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.24",
+      "published": "2026-12-28T09:25:45Z",
+      "preview": "Release mise-settings 2026.12.24",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "45.57.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.57.0",
@@ -141,86 +221,6 @@
       "preview": "45.56.1 (2026-12-27) Bug Fixes deps: update renovate-base-image to v14.24.1 (main) ( #49281 ) ( 3e94f9e )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "v2026.12.20: Coding agent plugins, tool-shipped completion files, and safer deferred pruning",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.20",
-      "published": "2026-12-27T14:16:19Z",
-      "preview": "mise now ships plugins that let OpenCode, Pi, Codex, GitHub Copilot CLI and Cursor use a project's tools and tasks, and with experimental completions enabled it can load completion scripts that come with installed tools. The automatic removal of versions replaced by mise upgrade is more careful: it no longer deletes versions that are still needed, being reinstalled, or used by a config mise can't currently read. There are also fixes for Nix locking, task daemons and task environments, and the documentation site has been redesigned. Nix (experimental) More packages and dev shells work. This rel",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-daemons-v2026.12.23",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.23",
-      "published": "2026-12-27T11:23:30Z",
-      "preview": "Release mise-daemons 2026.12.23",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.23",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.23",
-      "published": "2026-12-27T11:23:02Z",
-      "preview": "Release mise-oci 2026.12.23",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.23",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.23",
-      "published": "2026-12-27T11:22:34Z",
-      "preview": "Release mise-system 2026.12.23",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.23",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.23",
-      "published": "2026-12-27T11:22:03Z",
-      "preview": "Release vfox 2026.12.23",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.23",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.23",
-      "published": "2026-12-27T11:21:34Z",
-      "preview": "Release mise-system-packages 2026.12.23",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.23",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.23",
-      "published": "2026-12-27T11:21:05Z",
-      "preview": "Release mise-ui 2026.12.23",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.23",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.23",
-      "published": "2026-12-27T11:20:39Z",
-      "preview": "Release mise-util 2026.12.23",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.23",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.23",
-      "published": "2026-12-27T11:20:12Z",
-      "preview": "Release mise-sigstore 2026.12.23",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.23",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.23",
-      "published": "2026-12-27T11:19:49Z",
-      "preview": "Release mise-settings 2026.12.23",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "45.56.0",
@@ -1677,6 +1677,14 @@
       "preview": "Release Notes Released on 2026-12-04. Enhancements Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv#23504 ) Accept wasm32-pyemscripten_2025_0 as an alias for the Pyodide 2025 target triple ( astral-sh/uv#23505 ) Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ( astral-sh/uv#23484 ) Preview features Allow proxy-for to select an upstream index by URL instead of requiring a named index ( astral-sh/uv#23449 ) Allow the default index to be a proxy while retaining upstream URLs in uv.lock ( astral-sh/uv#23490 ) Configure proxy indexes with en",
       "source": "uv releases",
       "category": "Python"
+    },
+    {
+      "title": "3.3.9",
+      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
+      "published": "2026-12-04T14:05:56Z",
+      "preview": "apt Debian release 3.3.9",
+      "source": "APT releases",
+      "category": "System"
     },
     {
       "title": "v0.86.0",
