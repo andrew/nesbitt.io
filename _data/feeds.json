@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-28T10:22:40Z",
-  "cutoff": "2026-11-28T10:22:35Z",
+  "generated": "2026-12-28T12:28:43Z",
+  "cutoff": "2026-11-28T12:28:36Z",
   "feed_count": 103,
-  "item_count": 243,
+  "item_count": 244,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,10 +23,18 @@
   ],
   "items": [
     {
-      "title": "v2026.12.21",
+      "title": "2.5.4",
+      "url": "https://github.com/python-poetry/poetry/releases/tag/2.5.4",
+      "published": "2026-12-28T11:46:32Z",
+      "preview": "Changed Fail if an abbreviated commit hash of a git dependency is ambiguous or if the commit is not part of a branch or tag ( #11437 ). Fixed Fix an issue where poetry install installed a different commit of a git dependency if the remote had a tag or branch named like the locked commit hash ( #11438 ). Fix an issue where an abbreviated commit hash of a git dependency was resolved to a commit from a pull request with the same prefix ( #11437 ). Fix an issue where the submodules of the default branch were used instead of the submodules of the requested revision of a git dependency if system-git",
+      "source": "Poetry releases",
+      "category": "Python"
+    },
+    {
+      "title": "v2026.12.21: Nix on Linux arm64, safe-mode includes, and new update providers for Compose, submodules and flakes",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.21",
-      "published": "2026-12-28T09:29:39Z",
-      "preview": "(backend) install nix: tools on Linux arm64 by @jdx in [ #17660 ]…",
+      "published": "2026-12-28T11:37:43Z",
+      "preview": "nix: tools now install on Linux arm64, more Nix packages install and run, and mise nix build / run keep working when the binary cache is down. mise upgrade --pr and mise deps upgrade can now update Compose images, git submodules and flake inputs, and update pull requests get release notes, conflict repair and an optional dashboard. Safe mode now reads a project's safe includes, so Renovate keeps shared tools in mise.lock . On Windows, safe mode no longer contacts network shares that an unreviewed checkout points at. Several of these changes alter existing behavior; see Breaking Changes . Highl",
       "source": "mise releases",
       "category": "Multi-language"
     },
