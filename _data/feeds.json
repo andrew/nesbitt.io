@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-28T08:27:58Z",
-  "cutoff": "2026-11-28T08:27:53Z",
+  "generated": "2026-12-28T09:27:24Z",
+  "cutoff": "2026-11-28T09:26:41Z",
   "feed_count": 103,
-  "item_count": 243,
+  "item_count": 242,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,6 +23,94 @@
   ],
   "items": [
     {
+      "title": "45.57.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.57.0",
+      "published": "2026-12-28T09:17:16Z",
+      "preview": "45.57.0 (2026-12-28) Features static-data: add 2 new mise tools ( #49298 ) ( 8d9c136 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
+    {
+      "title": "@verdaccio/tarball@14.0.0-next-9.53",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Ftarball%4014.0.0-next-9.53",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "@verdaccio/test-helper@5.0.0-next-9.54",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Ftest-helper%405.0.0-next-9.54",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "@verdaccio/ui-theme@9.0.0-next-9.53",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Fui-theme%409.0.0-next-9.53",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "@verdaccio/url@14.0.0-next-9.53",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Furl%4014.0.0-next-9.53",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "@verdaccio/web@9.0.0-next-9.53",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/%40verdaccio%2Fweb%409.0.0-next-9.53",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio-audit@14.0.0-next-9.53",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-audit%4014.0.0-next-9.53",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio-auth-memory@14.0.0-next-9.53",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-auth-memory%4014.0.0-next-9.53",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio-htpasswd@14.0.0-next-9.53",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-htpasswd%4014.0.0-next-9.53",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio-memory@14.0.0-next-9.53",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-memory%4014.0.0-next-9.53",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "verdaccio@9.0.0-next-9.53",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio%409.0.0-next-9.53",
+      "published": "2026-12-28T08:26:11Z",
+      "preview": "chore: update versions (next-9) ( #6638 )",
+      "source": "Verdaccio releases",
+      "category": "JavaScript"
+    },
+    {
       "title": "45.56.4",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.56.4",
       "published": "2026-12-28T03:56:03Z",
@@ -37,46 +125,6 @@
       "preview": "45.56.3 (2026-12-28) Bug Fixes deps: update renovate-base-image to v14.24.3 (main) ( #49290 ) ( fd57bdb ) Documentation update references to google-github-actions/auth to v3.1.0 (main) ( #49291 ) ( f9feb29 ) update references to python to df4a117 (main) ( #49288 ) ( 94e089c ) update references to renovatebot/github-action to v48.0.4 (main) ( #49289 ) ( 95bc9fa ) Miscellaneous Chores deps: update dependency rimraf to v6.1.6 (main) ( #49286 ) ( 45342e5 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "verdaccio-audit@14.0.0-next-9.52",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-audit%4014.0.0-next-9.52",
-      "published": "2026-12-27T23:03:52Z",
-      "preview": "chore: update versions (next-9) ( #6617 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-auth-memory@14.0.0-next-9.52",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-auth-memory%4014.0.0-next-9.52",
-      "published": "2026-12-27T23:03:52Z",
-      "preview": "chore: update versions (next-9) ( #6617 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-htpasswd@14.0.0-next-9.52",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-htpasswd%4014.0.0-next-9.52",
-      "published": "2026-12-27T23:03:52Z",
-      "preview": "chore: update versions (next-9) ( #6617 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-memory@14.0.0-next-9.52",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-memory%4014.0.0-next-9.52",
-      "published": "2026-12-27T23:03:52Z",
-      "preview": "chore: update versions (next-9) ( #6617 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio@9.0.0-next-9.52",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio%409.0.0-next-9.52",
-      "published": "2026-12-27T23:03:52Z",
-      "preview": "chore: update versions (next-9) ( #6617 )",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
     },
     {
       "title": "45.56.2",
@@ -175,46 +223,6 @@
       "category": "Multi-language"
     },
     {
-      "title": "verdaccio-audit@14.0.0-next-9.51: chore: update versions (next-9) (#6591)",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-audit%4014.0.0-next-9.51",
-      "published": "2026-12-27T10:42:05Z",
-      "preview": "chore: update versions (next-9) chore(deps): update pnpm to 12.30.1 and http-cache-semantics to 4.3.0 Co-authored-by: jotadeveloper 116422+jotadeveloper@users.noreply.github.com",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-auth-memory@14.0.0-next-9.51: chore: update versions (next-9) (#6591)",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-auth-memory%4014.0.0-next-9.51",
-      "published": "2026-12-27T10:42:05Z",
-      "preview": "chore: update versions (next-9) chore(deps): update pnpm to 12.30.1 and http-cache-semantics to 4.3.0 Co-authored-by: jotadeveloper 116422+jotadeveloper@users.noreply.github.com",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-htpasswd@14.0.0-next-9.51: chore: update versions (next-9) (#6591)",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-htpasswd%4014.0.0-next-9.51",
-      "published": "2026-12-27T10:42:05Z",
-      "preview": "chore: update versions (next-9) chore(deps): update pnpm to 12.30.1 and http-cache-semantics to 4.3.0 Co-authored-by: jotadeveloper 116422+jotadeveloper@users.noreply.github.com",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio-memory@14.0.0-next-9.51: chore: update versions (next-9) (#6591)",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio-memory%4014.0.0-next-9.51",
-      "published": "2026-12-27T10:42:05Z",
-      "preview": "chore: update versions (next-9) chore(deps): update pnpm to 12.30.1 and http-cache-semantics to 4.3.0 Co-authored-by: jotadeveloper 116422+jotadeveloper@users.noreply.github.com",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "verdaccio@9.0.0-next-9.51: chore: update versions (next-9) (#6591)",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/verdaccio%409.0.0-next-9.51",
-      "published": "2026-12-27T10:42:05Z",
-      "preview": "chore: update versions (next-9) chore(deps): update pnpm to 12.30.1 and http-cache-semantics to 4.3.0 Co-authored-by: jotadeveloper 116422+jotadeveloper@users.noreply.github.com",
-      "source": "Verdaccio releases",
-      "category": "JavaScript"
-    },
-    {
       "title": "45.56.0",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.56.0",
       "published": "2026-12-27T09:59:25Z",
@@ -267,14 +275,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.54.6",
       "published": "2026-12-26T13:50:12Z",
       "preview": "45.54.6 (2026-12-26) Bug Fixes deps: update renovate-base-image to v14.23.4 (main) ( #49259 ) ( f0807a8 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.54.5",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.54.5",
-      "published": "2026-12-26T12:47:17Z",
-      "preview": "45.54.5 (2026-12-26) Bug Fixes deps: update renovate-base-image to v14.23.3 (main) ( #49258 ) ( fa482c6 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -1677,14 +1677,6 @@
       "preview": "Release Notes Released on 2026-12-04. Enhancements Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv#23504 ) Accept wasm32-pyemscripten_2025_0 as an alias for the Pyodide 2025 target triple ( astral-sh/uv#23505 ) Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ( astral-sh/uv#23484 ) Preview features Allow proxy-for to select an upstream index by URL instead of requiring a named index ( astral-sh/uv#23449 ) Allow the default index to be a proxy while retaining upstream URLs in uv.lock ( astral-sh/uv#23490 ) Configure proxy indexes with en",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "3.3.9",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
-      "published": "2026-12-04T14:05:56Z",
-      "preview": "apt Debian release 3.3.9",
-      "source": "APT releases",
-      "category": "System"
     },
     {
       "title": "v0.86.0",
