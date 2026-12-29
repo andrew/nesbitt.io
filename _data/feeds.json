@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-29T00:48:04Z",
-  "cutoff": "2026-11-29T00:47:58Z",
+  "generated": "2026-12-29T07:24:08Z",
+  "cutoff": "2026-11-29T07:24:03Z",
   "feed_count": 103,
-  "item_count": 245,
+  "item_count": 246,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2.30.1",
+      "url": "https://github.com/pdm-project/pdm/releases/tag/2.30.1",
+      "published": "2026-12-29T07:20:19Z",
+      "preview": "Bug Fixes Propagate configured pypi.ca_certs to build backend subprocesses via SSL_CERT_FILE (or SSL_CERT_DIR for a directory) when not already set in the environment. ( #3317 ) Look up each package on the index only once per resolution, which makes pdm lock faster when the resolver has to backtrack. ( #3667 ) When running commands in a virtual environment, do not pass through a host PYTHONPATH that can expose packages outside the project environment. ( #3742 ) Allow importing a Poetry project that has no [tool.poetry.dependencies] table instead of failing with a missing dependencies key error",
+      "source": "PDM releases",
+      "category": "Python"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
