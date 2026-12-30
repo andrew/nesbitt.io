@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T19:22:58Z",
-  "cutoff": "2026-11-30T19:22:34Z",
+  "generated": "2026-12-30T21:23:29Z",
+  "cutoff": "2026-11-30T21:23:22Z",
   "feed_count": 103,
   "item_count": 239,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v13.0.0-alpha.1",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.1",
+      "published": "2026-12-30T21:14:56Z",
+      "preview": "=v13.0.0-alpha.1",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
     {
       "title": "pnpm 11.29.2",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v11.29.2",
@@ -1237,14 +1245,6 @@
       "preview": "It's been a while since there has been a dedicated devroom for PHP at FOSDEM, so we're very glad to be back! Given the events of 2026, and with open source security in the spotlight more than ever, we decided to build a schedule around this theme and invite expert speakers to share knowledge and connect with the community. The event details for the PHP devroom are: Date: Sunday, January 31, 2027 Time: 9:00 am - 12:45 pm Location: ULB Solbosch Campus, Av. F. D. Roosevelt 50, 1050 Brussels, Belgium Room: AY2.112 Cost: Free Schedule: https://fosdem.org/2027/schedule/track/php/ Live-streaming: Ava",
       "source": "PHP Foundation Blog",
       "category": "PHP"
-    },
-    {
-      "title": "pnpm 11.29.1",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v11.29.1",
-      "published": "2026-12-10T19:47:08Z",
-      "preview": "This release carries security fixes. It updates vulnerable dependencies, makes pnpm read package tarballs the way npm does, and removes terminal control characters from pnpm list --long output. It also stops installs from changing the directory that a node_modules symlink or junction points to. Patch Changes Updated cross-spawn , tar , glob , and minimatch in pnpm to patched releases. pnpm now reads a directory entry in a package tarball as having no content, as npm does. A tarball whose directory entry declared a nonzero size could install different files with pnpm than with npm. A regular fi",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "8.3.0.11",
