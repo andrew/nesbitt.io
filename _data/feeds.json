@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T09:24:50Z",
-  "cutoff": "2026-11-30T09:24:05Z",
+  "generated": "2026-12-30T10:24:02Z",
+  "cutoff": "2026-11-30T10:23:01Z",
   "feed_count": 103,
   "item_count": 242,
   "categories": [
@@ -22,6 +22,86 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v2026.12.22",
+      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.22",
+      "published": "2026-12-30T09:27:23Z",
+      "preview": "(agents) stop the Claude Code plugin from reloading mise for ev…",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-oci-v2026.12.25",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.25",
+      "published": "2026-12-30T09:26:23Z",
+      "preview": "Release mise-oci 2026.12.25",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-v2026.12.25",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.25",
+      "published": "2026-12-30T09:25:54Z",
+      "preview": "Release mise-system 2026.12.25",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "vfox-v2026.12.25",
+      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.25",
+      "published": "2026-12-30T09:25:24Z",
+      "preview": "Release vfox 2026.12.25",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-system-packages-v2026.12.25",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.25",
+      "published": "2026-12-30T09:24:56Z",
+      "preview": "Release mise-system-packages 2026.12.25",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-ui-v2026.12.25",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.25",
+      "published": "2026-12-30T09:24:19Z",
+      "preview": "Release mise-ui 2026.12.25",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-util-v2026.12.25",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.25",
+      "published": "2026-12-30T09:23:53Z",
+      "preview": "Release mise-util 2026.12.25",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-sigstore-v2026.12.25",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.25",
+      "published": "2026-12-30T09:23:23Z",
+      "preview": "Release mise-sigstore 2026.12.25",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-settings-v2026.12.25",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.25",
+      "published": "2026-12-30T09:22:54Z",
+      "preview": "Release mise-settings 2026.12.25",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
+    {
+      "title": "mise-lsp-v2026.12.4",
+      "url": "https://github.com/jdx/mise/releases/tag/mise-lsp-v2026.12.4",
+      "published": "2026-12-30T09:21:50Z",
+      "preview": "Release mise-lsp 2026.12.4",
+      "source": "mise releases",
+      "category": "Multi-language"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
@@ -157,86 +237,6 @@
       "preview": "Changed Fail if an abbreviated commit hash of a git dependency is ambiguous or if the commit is not part of a branch or tag ( #11437 ). Fixed Fix an issue where poetry install installed a different commit of a git dependency if the remote had a tag or branch named like the locked commit hash ( #11438 ). Fix an issue where an abbreviated commit hash of a git dependency was resolved to a commit from a pull request with the same prefix ( #11437 ). Fix an issue where the submodules of the default branch were used instead of the submodules of the requested revision of a git dependency if system-git",
       "source": "Poetry releases",
       "category": "Python"
-    },
-    {
-      "title": "v2026.12.21: Nix on Linux arm64, safe-mode includes, and new update providers for Compose, submodules and flakes",
-      "url": "https://github.com/jdx/mise/releases/tag/v2026.12.21",
-      "published": "2026-12-28T11:37:43Z",
-      "preview": "nix: tools now install on Linux arm64, more Nix packages install and run, and mise nix build / run keep working when the binary cache is down. mise upgrade --pr and mise deps upgrade can now update Compose images, git submodules and flake inputs, and update pull requests get release notes, conflict repair and an optional dashboard. Safe mode now reads a project's safe includes, so Renovate keeps shared tools in mise.lock . On Windows, safe mode no longer contacts network shares that an unreviewed checkout points at. Several of these changes alter existing behavior; see Breaking Changes . Highl",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-daemons-v2026.12.24",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-daemons-v2026.12.24",
-      "published": "2026-12-28T09:29:17Z",
-      "preview": "Release mise-daemons 2026.12.24",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-oci-v2026.12.24",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-oci-v2026.12.24",
-      "published": "2026-12-28T09:28:51Z",
-      "preview": "Release mise-oci 2026.12.24",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-v2026.12.24",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-v2026.12.24",
-      "published": "2026-12-28T09:28:25Z",
-      "preview": "Release mise-system 2026.12.24",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "vfox-v2026.12.24",
-      "url": "https://github.com/jdx/mise/releases/tag/vfox-v2026.12.24",
-      "published": "2026-12-28T09:27:58Z",
-      "preview": "Release vfox 2026.12.24",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-system-packages-v2026.12.24",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-system-packages-v2026.12.24",
-      "published": "2026-12-28T09:27:31Z",
-      "preview": "Release mise-system-packages 2026.12.24",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-ui-v2026.12.24",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-ui-v2026.12.24",
-      "published": "2026-12-28T09:27:03Z",
-      "preview": "Release mise-ui 2026.12.24",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-util-v2026.12.24",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-util-v2026.12.24",
-      "published": "2026-12-28T09:26:37Z",
-      "preview": "Release mise-util 2026.12.24",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-sigstore-v2026.12.24",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-sigstore-v2026.12.24",
-      "published": "2026-12-28T09:26:11Z",
-      "preview": "Release mise-sigstore 2026.12.24",
-      "source": "mise releases",
-      "category": "Multi-language"
-    },
-    {
-      "title": "mise-settings-v2026.12.24",
-      "url": "https://github.com/jdx/mise/releases/tag/mise-settings-v2026.12.24",
-      "published": "2026-12-28T09:25:45Z",
-      "preview": "Release mise-settings 2026.12.24",
-      "source": "mise releases",
-      "category": "Multi-language"
     },
     {
       "title": "45.57.0",
