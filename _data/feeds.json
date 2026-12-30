@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T10:24:02Z",
-  "cutoff": "2026-11-30T10:23:01Z",
+  "generated": "2026-12-30T11:23:48Z",
+  "cutoff": "2026-11-30T11:22:52Z",
   "feed_count": 103,
   "item_count": 242,
   "categories": [
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v2026.12.22",
+      "title": "v2026.12.22: Dependency updates for more ecosystems and Git hosts, static shims, and Nix source builds",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.22",
-      "published": "2026-12-30T09:27:23Z",
-      "preview": "(agents) stop the Claude Code plugin from reloading mise for ev…",
+      "published": "2026-12-30T11:04:19Z",
+      "preview": "mise deps upgrade now covers most common package ecosystems, and update pull requests also work on GitLab, Forgejo and Gitea. Global tools can opt into shims that skip mise startup, and nix: tools missing from the binary cache can be built locally. Locked mode is stricter, and several defaults changed; see Breaking Changes before upgrading. Highlights Dependency updates (experimental): ten new providers, from Terraform and Helm to Maven, Gradle and Poetry, plus rules shared between repositories and daily security-only pull requests. Less mise overhead: static shims, cached environments for cod",
       "source": "mise releases",
       "category": "Multi-language"
     },
