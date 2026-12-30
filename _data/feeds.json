@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T22:22:24Z",
-  "cutoff": "2026-11-30T22:22:20Z",
+  "generated": "2026-12-30T23:22:40Z",
+  "cutoff": "2026-11-30T23:22:23Z",
   "feed_count": 103,
-  "item_count": 239,
+  "item_count": 238,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,18 +23,18 @@
   ],
   "items": [
     {
-      "title": "pnpm 13 Alpha 1",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.1",
-      "published": "2026-12-30T22:13:06Z",
-      "preview": "This prerelease applies overrides to packages installed under an npm: alias, adds experimental security scanners, and speeds up installs from the store. It also fixes ! entries in minimumReleaseAgeExclude and trustPolicyExclude , which did not take a package out of the exclusion list. Major Changes An override now also applies to a dependency that installs the overridden package under an npm: alias. With overrides: { foo: \"2.0.0\" } , a dependency declared as \"foo-cjs\": \"npm:foo@^1.0.0\" resolves foo@2.0.0 under the same alias. Earlier, an override matched such a dependency only by the alias nam",
+      "title": "pnpm 10.34.11",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v10.34.11",
+      "published": "2026-12-30T22:29:11Z",
+      "preview": "This release fixes security issues in Node.js downloads, .npmrc files, and package installs. Patch Changes pnpm now accepts signatures from the Node.js release key revoked in December 2026 only for known checksum files from before the revocation. Earlier releases such as Node.js 22.22.0 still install. 76ad9e4 : Project and workspace .npmrc files could leak environment variables through registry URLs, proxy URLs, or credentials. pnpm now blocks JSON escapes and section headers from bypassing the protections added for CVE-2026-55180 . be01823 : URL, Git, and local path dependencies could share a",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
     {
-      "title": "v10.34.11",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v10.34.11",
-      "published": "2026-12-30T22:06:17Z",
-      "preview": "=v10.34.11",
+      "title": "pnpm 13 Alpha 1",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.1",
+      "published": "2026-12-30T22:13:06Z",
+      "preview": "This prerelease applies overrides to packages installed under an npm: alias, adds experimental security scanners, and speeds up installs from the store. It also fixes ! entries in minimumReleaseAgeExclude and trustPolicyExclude , which did not take a package out of the exclusion list. Major Changes An override now also applies to a dependency that installs the overridden package under an npm: alias. With overrides: { foo: \"2.0.0\" } , a dependency declared as \"foo-cjs\": \"npm:foo@^1.0.0\" resolves foo@2.0.0 under the same alias. Earlier, an override matched such a dependency only by the alias nam",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
@@ -1733,14 +1733,6 @@
       "preview": "Release Notes Released on 2026-12-04. Enhancements Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv#23504 ) Accept wasm32-pyemscripten_2025_0 as an alias for the Pyodide 2025 target triple ( astral-sh/uv#23505 ) Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ( astral-sh/uv#23484 ) Preview features Allow proxy-for to select an upstream index by URL instead of requiring a named index ( astral-sh/uv#23449 ) Allow the default index to be a proxy while retaining upstream URLs in uv.lock ( astral-sh/uv#23490 ) Configure proxy indexes with en",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "3.3.9",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
-      "published": "2026-12-04T14:05:56Z",
-      "preview": "apt Debian release 3.3.9",
-      "source": "APT releases",
-      "category": "System"
     },
     {
       "title": "v0.86.0",
