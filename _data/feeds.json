@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T16:22:21Z",
-  "cutoff": "2026-11-30T16:22:16Z",
+  "generated": "2026-12-30T17:24:08Z",
+  "cutoff": "2026-11-30T17:23:02Z",
   "feed_count": 103,
   "item_count": 238,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "v11.29.2",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v11.29.2",
+      "published": "2026-12-30T17:12:33Z",
+      "preview": "=v11.29.2",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
     {
       "title": "45.60.2",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.2",
@@ -1227,14 +1235,6 @@
       "url": "https://github.com/pnpm/pnpm/releases/tag/v11.29.1",
       "published": "2026-12-10T19:47:08Z",
       "preview": "This release carries security fixes. It updates vulnerable dependencies, makes pnpm read package tarballs the way npm does, and removes terminal control characters from pnpm list --long output. It also stops installs from changing the directory that a node_modules symlink or junction points to. Patch Changes Updated cross-spawn , tar , glob , and minimatch in pnpm to patched releases. pnpm now reads a directory entry in a package tarball as having no content, as npm does. A tarball whose directory entry declared a nonzero size could install different files with pnpm than with npm. A regular fi",
-      "source": "pnpm releases",
-      "category": "JavaScript"
-    },
-    {
-      "title": "pnpm 10.34.10",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v10.34.10",
-      "published": "2026-12-10T19:28:33Z",
-      "preview": "This release fixes a Windows command injection through cross-spawn and strips terminal control characters from package metadata output. A lockfile that relies on very large YAML merges must be regenerated. Patch Changes ae1139e : pnpm now limits YAML merge work when reading lockfiles and uses a parser with a fix for ordered maps. A lockfile with more than 100 sources in one merge, or more than 10,000 combined merge sources and merged keys per document, must be regenerated #18246 . d5933c6 : pnpm no longer expands environment variables in the userAgent setting of pnpm-workspace.yaml . A userAge",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
