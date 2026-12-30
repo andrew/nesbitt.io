@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T17:24:08Z",
-  "cutoff": "2026-11-30T17:23:02Z",
+  "generated": "2026-12-30T18:26:49Z",
+  "cutoff": "2026-11-30T18:25:30Z",
   "feed_count": 103,
   "item_count": 238,
   "categories": [
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v11.29.2",
+      "title": "pnpm 11.29.2",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v11.29.2",
-      "published": "2026-12-30T17:12:33Z",
-      "preview": "=v11.29.2",
+      "published": "2026-12-30T18:03:01Z",
+      "preview": "This release carries security fixes. It limits trust in a Node.js release key that may have been stolen, and updates the tar and minimatch packages that ship with pnpm. It also trusts the newest Node.js release key, fixes engineStrict checks for projects that pin Node.js, and uses less memory in large workspaces. Patch Changes pnpm now rejects a Node.js release signed with a release key that the Node.js project revoked in December 2026, because the key may have been stolen. The releases that key signed earlier, such as Node.js 22.22.0, still install. Fixed known security vulnerabilities in the",
       "source": "pnpm releases",
       "category": "JavaScript"
     },
