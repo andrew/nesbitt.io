@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T00:39:45Z",
-  "cutoff": "2026-11-30T00:39:38Z",
+  "generated": "2026-12-30T03:25:50Z",
+  "cutoff": "2026-11-30T03:25:45Z",
   "feed_count": 103,
   "item_count": 245,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.60.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.0",
+      "published": "2026-12-30T02:46:45Z",
+      "preview": "45.60.0 (2026-12-30) Features deps: update renovate-base-image to v14.27.0 (main) ( #49327 ) ( a58b811 ) Miscellaneous Chores deps: update zizmor (main) ( #49325 ) ( c9bb398 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
@@ -317,14 +325,6 @@
       "preview": "chore: update versions (next-9) ( #6638 )",
       "source": "Verdaccio releases",
       "category": "JavaScript"
-    },
-    {
-      "title": "45.56.4",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.56.4",
-      "published": "2026-12-28T03:56:03Z",
-      "preview": "45.56.4 (2026-12-28) Documentation update references to prom/prometheus to v3.17.0 (main) ( #49293 ) ( 0b71153 ) update references to renovate/renovate (main) ( #49294 ) ( e657f12 ) Miscellaneous Chores deps: update dependency tar to v8.1.12 (main) ( #49296 ) ( 582d797 ) Build System deps: update dependency minimatch to v11.0.20 (main) ( #49295 ) ( 2c64548 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "Secret scanning adds Anthropic and Baseten detectors",
