@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T13:23:24Z",
-  "cutoff": "2026-11-30T13:23:18Z",
+  "generated": "2026-12-30T14:24:21Z",
+  "cutoff": "2026-11-30T14:24:16Z",
   "feed_count": 103,
-  "item_count": 241,
+  "item_count": 242,
   "categories": [
     ".NET",
     "C/C++",
@@ -1709,6 +1709,14 @@
       "preview": "This release installs aqua: and gh-release: tools globally, shows progress while pnpm resolves peer dependencies, and warns about settings that pnpm 13 will not read. It carries a security fix for a stack overflow that crafted JSON could trigger.",
       "source": "pnpm Blog",
       "category": "JavaScript"
+    },
+    {
+      "title": "Reproducible Builds in November 2026",
+      "url": "https://reproducible-builds.org/reports/2026-11/",
+      "published": "2026-12-06T19:23:47Z",
+      "preview": "Welcome to the November 2026 report from the Reproducible Builds project! In our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap about what problem our project intends to solve, whilst anyone may inspect the source code of free software for malicious flaws, almost all software is distributed to end users as pre-compiled binaries. The motivation behind the reproducible builds effort is to ensure no flaws have been introduced during this compilation process by promising identical results are always generated from a given source, ",
+      "source": "Reproducible Builds Blog",
+      "category": "Infrastructure"
     },
     {
       "title": "0.13.13",
