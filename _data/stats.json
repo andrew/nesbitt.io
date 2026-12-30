@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T07:53:29Z",
-  "total_posts": 251,
-  "total_words": 355887,
-  "reading_minutes": 1780,
+  "generated_at": "2026-12-30T09:27:01Z",
+  "total_posts": 252,
+  "total_words": 357399,
+  "reading_minutes": 1787,
   "average_words": 1418,
   "longest_post": {
     "title": "Skills Registry Threat Models",
@@ -20,16 +20,16 @@
     "date": "2017-02-24"
   },
   "last_post": {
-    "title": "This Week in Source Control: 23 December 2026",
-    "url": "/2026/12/23/this-week-in-source-control.html",
-    "date": "2026-12-23"
+    "title": "This Week in Package Management: 26 December 2026",
+    "url": "/2026/12/26/this-week-in-package-management.html",
+    "date": "2026-12-26"
   },
   "years_active": 9.8,
   "posts_per_month": 2.1,
   "posts_by_year": [
     {
       "year": 2026,
-      "count": 211
+      "count": 212
     },
     {
       "year": 2025,
@@ -55,7 +55,7 @@
   "posts_by_month": [
     {
       "month": "2026-12",
-      "count": 10
+      "count": 11
     },
     {
       "month": "2026-11",
@@ -137,12 +137,12 @@
     "wednesday": 34,
     "thursday": 42,
     "friday": 40,
-    "saturday": 49
+    "saturday": 50
   },
   "tags": [
     {
       "name": "package-managers",
-      "count": 167
+      "count": 168
     },
     {
       "name": "security",
@@ -154,7 +154,7 @@
     },
     {
       "name": "weekly",
-      "count": 40
+      "count": 41
     },
     {
       "name": "reference",
@@ -162,7 +162,7 @@
     },
     {
       "name": "twipm",
-      "count": 31
+      "count": 32
     },
     {
       "name": "git",
@@ -1884,16 +1884,24 @@
       "inbound_from": [
         "/2026/12/23/this-week-in-source-control.html"
       ]
+    },
+    {
+      "url": "/2026/12/23/this-week-in-source-control.html",
+      "title": "This Week in Source Control: 23 December 2026",
+      "inbound_count": 1,
+      "inbound_from": [
+        "/2026/12/26/this-week-in-package-management.html"
+      ]
     }
   ],
   "external_links": {
-    "total": 6780,
-    "unique": 5509,
+    "total": 6849,
+    "unique": 5574,
     "domains": [
       {
         "host": "github.com",
-        "count": 2345,
-        "posts": 191
+        "count": 2392,
+        "posts": 192
       },
       {
         "host": "en.wikipedia.org",
@@ -1907,13 +1915,13 @@
       },
       {
         "host": "arxiv.org",
-        "count": 80,
-        "posts": 43
+        "count": 84,
+        "posts": 44
       },
       {
         "host": "pnpm.io",
-        "count": 70,
-        "posts": 42
+        "count": 71,
+        "posts": 43
       },
       {
         "host": "nvd.nist.gov",
@@ -1932,18 +1940,18 @@
       },
       {
         "host": "blog.rubygems.org",
-        "count": 34,
-        "posts": 26
+        "count": 37,
+        "posts": 27
       },
       {
         "host": "blog.rust-lang.org",
-        "count": 33,
-        "posts": 28
+        "count": 34,
+        "posts": 29
       },
       {
         "host": "go.dev",
-        "count": 32,
-        "posts": 32
+        "count": 33,
+        "posts": 33
       },
       {
         "host": "chaoss.community",
@@ -1967,8 +1975,8 @@
       },
       {
         "host": "fzakaria.com",
-        "count": 26,
-        "posts": 15
+        "count": 27,
+        "posts": 16
       },
       {
         "host": "blog.github.com",
@@ -2056,6 +2064,11 @@
         "posts": 9
       },
       {
+        "host": "doi.org",
+        "count": 13,
+        "posts": 10
+      },
+      {
         "host": "pypi.org",
         "count": 13,
         "posts": 10
@@ -2086,11 +2099,6 @@
         "posts": 7
       },
       {
-        "host": "doi.org",
-        "count": 12,
-        "posts": 9
-      },
-      {
         "host": "snyk.io",
         "count": 12,
         "posts": 12
@@ -2113,7 +2121,7 @@
       {
         "host": "mastodon.social",
         "count": 11,
-        "posts": 67
+        "posts": 68
       },
       {
         "host": "medium.com",
@@ -2251,6 +2259,11 @@
         "posts": 11
       },
       {
+        "host": "conda.org",
+        "count": 8,
+        "posts": 8
+      },
+      {
         "host": "cyclonedx.org",
         "count": 8,
         "posts": 9
@@ -2299,11 +2312,6 @@
         "host": "blog.yossarian.net",
         "count": 7,
         "posts": 11
-      },
-      {
-        "host": "conda.org",
-        "count": 7,
-        "posts": 7
       },
       {
         "host": "devblogs.microsoft.com",
@@ -3516,6 +3524,11 @@
         "posts": 1
       },
       {
+        "host": "security-tracker.debian.org",
+        "count": 2,
+        "posts": 2
+      },
+      {
         "host": "security.snyk.io",
         "count": 2,
         "posts": 2
@@ -3664,6 +3677,11 @@
         "host": "www.openpolicyagent.org",
         "count": 2,
         "posts": 2
+      },
+      {
+        "host": "www.openwall.com",
+        "count": 2,
+        "posts": 6
       },
       {
         "host": "www.phoronix.com",
@@ -4424,6 +4442,11 @@
         "host": "dependencytrack.org",
         "count": 1,
         "posts": 2
+      },
+      {
+        "host": "depot.dev",
+        "count": 1,
+        "posts": 1
       },
       {
         "host": "deps.dev",
@@ -5456,6 +5479,11 @@
         "posts": 1
       },
       {
+        "host": "mike.daless.io",
+        "count": 1,
+        "posts": 1
+      },
+      {
         "host": "miketheman.github.io",
         "count": 1,
         "posts": 1
@@ -6071,11 +6099,6 @@
         "posts": 1
       },
       {
-        "host": "security-tracker.debian.org",
-        "count": 1,
-        "posts": 1
-      },
-      {
         "host": "security.erlef.org",
         "count": 1,
         "posts": 1
@@ -6342,6 +6365,11 @@
       },
       {
         "host": "tom.preston-werner.com",
+        "count": 1,
+        "posts": 1
+      },
+      {
+        "host": "tracker.debian.org",
         "count": 1,
         "posts": 1
       },
@@ -7014,11 +7042,6 @@
         "host": "www.opensourcestories.org",
         "count": 1,
         "posts": 1
-      },
-      {
-        "host": "www.openwall.com",
-        "count": 1,
-        "posts": 5
       },
       {
         "host": "www.pantsbuild.org",
