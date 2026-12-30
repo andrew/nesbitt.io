@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T21:23:29Z",
-  "cutoff": "2026-11-30T21:23:22Z",
+  "generated": "2026-12-30T22:22:24Z",
+  "cutoff": "2026-11-30T22:22:20Z",
   "feed_count": 103,
   "item_count": 239,
   "categories": [
@@ -23,12 +23,28 @@
   ],
   "items": [
     {
-      "title": "v13.0.0-alpha.1",
+      "title": "pnpm 13 Alpha 1",
       "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.1",
-      "published": "2026-12-30T21:14:56Z",
-      "preview": "=v13.0.0-alpha.1",
+      "published": "2026-12-30T22:13:06Z",
+      "preview": "This prerelease applies overrides to packages installed under an npm: alias, adds experimental security scanners, and speeds up installs from the store. It also fixes ! entries in minimumReleaseAgeExclude and trustPolicyExclude , which did not take a package out of the exclusion list. Major Changes An override now also applies to a dependency that installs the overridden package under an npm: alias. With overrides: { foo: \"2.0.0\" } , a dependency declared as \"foo-cjs\": \"npm:foo@^1.0.0\" resolves foo@2.0.0 under the same alias. Earlier, an override matched such a dependency only by the alias nam",
       "source": "pnpm releases",
       "category": "JavaScript"
+    },
+    {
+      "title": "v10.34.11",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v10.34.11",
+      "published": "2026-12-30T22:06:17Z",
+      "preview": "=v10.34.11",
+      "source": "pnpm releases",
+      "category": "JavaScript"
+    },
+    {
+      "title": "45.60.3",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.3",
+      "published": "2026-12-30T21:46:22Z",
+      "preview": "45.60.3 (2026-12-30) Miscellaneous Chores deps: update dependency knip to v6.58.0 (main) ( #49345 ) ( b14d1f1 ) deps: update dependency re2js@>=2.2.0 <2.8.7 to v2.13.0 (main) ( #49342 ) ( 7807ccc ) deps: update dependency tsdown to v0.23.12 (main) ( #49344 ) ( a17c200 ) Build System deps: update dependency @renovatebot/good-enough-parser to v4.0.5 (main) ( #49347 ) ( 2464106 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
     },
     {
       "title": "pnpm 11.29.2",
@@ -219,14 +235,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.57.3",
       "published": "2026-12-29T11:58:30Z",
       "preview": "45.57.3 (2026-12-29) Miscellaneous Chores deps: update dependency re2js@>=2.2.0 <2.8.7 to v2.12.0 (main) ( #49314 ) ( 3b677a3 ) Build System deps: update dependency markdown-it to v15.2.0 (main) ( #49313 ) ( 41d8d7f )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.57.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.57.2",
-      "published": "2026-12-29T10:54:58Z",
-      "preview": "45.57.2 (2026-12-29) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.68 (main) ( #49312 ) ( 340a114 ) Build System deps: update dependency minimatch to v11.0.21 (main) ( #49311 ) ( 646a6b2 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -1181,14 +1189,6 @@
       "preview": "image proxy 0.0.4-dev",
       "source": "pub.dev releases",
       "category": "Registries"
-    },
-    {
-      "title": "pnpm 13 Alpha 0",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0",
-      "published": "2026-12-11T15:00:26Z",
-      "preview": "The first pnpm 13 prerelease uses the global virtual store and the v13 lockfile format by default. Peer dependencies now come only from the project that depends on them, and many deprecated settings are gone. pnpm is no longer published as @pnpm/exe . Major Changes Installing pnpm pnpm is no longer published as @pnpm/exe . Install the pnpm package. It is the same native executable and needs no Node.js. If you installed @pnpm/exe globally with npm, run npm uninstall -g @pnpm/exe before npm install -g pnpm . A globally installed pnpm from v11.0.0 to v11.19.x fails to switch to a project that pin",
-      "source": "pnpm releases",
-      "category": "JavaScript"
     },
     {
       "title": "swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a",
