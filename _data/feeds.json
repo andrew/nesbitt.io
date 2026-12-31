@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T10:23:07Z",
-  "cutoff": "2026-12-01T10:23:01Z",
+  "generated": "2026-12-31T13:23:39Z",
+  "cutoff": "2026-12-01T13:23:34Z",
   "feed_count": 103,
   "item_count": 236,
   "categories": [
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v2026.12.23",
+      "title": "v2026.12.23: Scheduled update pull requests, one-command dependency upgrades, and broader Nix flake support",
       "url": "https://github.com/jdx/mise/releases/tag/v2026.12.23",
-      "published": "2026-12-31T09:28:03Z",
-      "preview": "(bootstrap) use a custom SSH config file for remote hosts by @j …",
+      "published": "2026-12-31T12:55:54Z",
+      "preview": "Update pull requests now follow a schedule in mise.toml and hold breaking updates for review, and mise deps upgrade can run all of a project's providers at once. This release also fixes a 2026.12.22 regression that made some commands exit 0 silently when a connection broke. See Breaking Changes before upgrading, especially if a workflow passes --pr-security . Highlights Dependency updates (experimental): per-group schedules, conditional bumps, grouped breaking updates, and a configurable provider list for mise deps upgrade . Bootstrap: project-owned SSH config files, secrets for Compose projec",
       "source": "mise releases",
       "category": "Multi-language"
     },
