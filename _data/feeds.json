@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31T06:33:27Z",
-  "cutoff": "2026-12-01T06:33:21Z",
+  "generated": "2026-12-31T08:25:58Z",
+  "cutoff": "2026-12-01T08:25:22Z",
   "feed_count": 103,
-  "item_count": 237,
+  "item_count": 236,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.60.5",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.5",
+      "published": "2026-12-31T07:48:54Z",
+      "preview": "45.60.5 (2026-12-31) Bug Fixes deps: update renovate-base-image to v14.27.6 (main) ( #49356 ) ( 7415fee ) Miscellaneous Chores deps: update dependency vite to v8.4.6 (main) ( #49354 ) ( 613ae14 ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.72 (main) ( #49355 ) ( 8c83c22 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "cabal-head",
       "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
@@ -221,14 +229,6 @@
       "preview": "Tag 8.3.0.27",
       "source": "NuGet Client releases",
       "category": ".NET"
-    },
-    {
-      "title": "45.58.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.58.0",
-      "published": "2026-12-29T18:40:11Z",
-      "preview": "45.58.0 (2026-12-29) Features deps: update renovate-base-image to v14.26.3 (main) ( #49319 ) ( bc33be7 ) Miscellaneous Chores deps: update jdx/mise-action action to v5.8.0 (main) ( #49318 ) ( 81be85b ) deps: update linters to v1.98.0 (main) ( #49131 ) ( c3885a8 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
     },
     {
       "title": "7.0.24",
@@ -1909,14 +1909,6 @@
       "preview": "Your agents can now connect to the vlt.io registry. Add the vlt.io MCP server to Claude, ChatGPT, Codex, VS Code and more, sign in with OAuth, and manage packages and trusted publishers with the same access your role gives you.",
       "source": "vlt Blog",
       "category": "JavaScript"
-    },
-    {
-      "title": "2026-11-30 Release",
-      "url": "https://github.com/microsoft/vcpkg-tool/releases/tag/2026-11-30",
-      "published": "2026-12-01T07:37:18Z",
-      "preview": "What's Changed OpenBSD: Use getexecpath(3) when available in get_exe_path_of_current_process() by c2qd in #2161 x-add-version: Remove the \"version tree shortcut\" by Billy O'Neal (@BillyONeal) in #2169 Write a BOM to the z-applocal tlog by Koi (@ck0i) in #2179 Add end-to-end coverage for MSBuild install property forwarding by Billy O'Neal (@BillyONeal) in #2158 Avoid listing installed packages for no-op manifest installs by Osyotr (@Osyotr) in #2180 Fix test-features cascade suggestion catch-22 by Billy O'Neal (@BillyONeal) in #2181 test-features: add --[no-]enforce-cascades by Billy O'Neal (@B",
-      "source": "vcpkg releases",
-      "category": "C/C++"
     }
   ]
 }
