@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31T15:23:16Z",
-  "cutoff": "2026-12-01T15:23:11Z",
+  "generated": "2026-12-31T19:22:20Z",
+  "cutoff": "2026-12-01T19:22:15Z",
   "feed_count": 103,
-  "item_count": 236,
+  "item_count": 235,
   "categories": [
     ".NET",
     "C/C++",
@@ -698,7 +698,7 @@
       "title": "Bun v1.5",
       "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
       "published": "2026-12-18T22:06:04Z",
-      "preview": "To install Bun v1.5 curl -fsSL https://bun.com/install | bash # or you can use npm # npm install -g bun Windows: powershell -c \" irm bun.com/install.ps1|iex \" To upgrade to Bun v1.5.0: bun upgrade Read the blog post : Thank you Bun is free, open source, and MIT-licensed. We receive a lot of contributions from the community, and we'd like to thank everyone who fixed a bug or contributed since Bun v1.4. @0xh3x @1cedsoda @alex-mextner @alii @ankur-arch @aphrody-dev @Artoria2e5 @bompus @C0casio45 @cirospaciari @CliffLin @davidhevn @deepshekhardas @Dex4Sure @dylan-conway @eastlondoner @EffortlessSt",
+      "preview": "To install Bun v1.5 curl -fsSL https://bun.com/install | bash # or you can use npm # npm install -g bun Windows: powershell -c \"irm bun.com/install.ps1|iex\" To upgrade to Bun v1.5.0: bun upgrade Read the blog post : Thank you Bun is free, open source, and MIT-licensed. We receive a lot of contributions from the community, and we'd like to thank everyone who fixed a bug or contributed since Bun v1.4. @0xh3x @1cedsoda @alex-mextner @alii @ankur-arch @aphrody-dev @Artoria2e5 @bompus @C0casio45 @cirospaciari @CliffLin @davidhevn @deepshekhardas @Dex4Sure @dylan-conway @eastlondoner @EffortlessStev",
       "source": "Bun releases",
       "category": "JavaScript"
     },
@@ -1899,14 +1899,6 @@
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
       "published": "2026-12-01T22:25:48Z",
       "preview": "Release Notes Released on 2026-12-01. Python Update the latest managed CPython 3.11 through 3.16 builds to include OpenSSL 3.5.10 ( astral-sh/uv#23494 ) Preview features Warn when version-scoped overrides or exclusions target dynamic local packages, and reject them with reject-dynamic-version-exact enabled ( astral-sh/uv#23380 ) Documentation Quote version specifiers in shell commands so shells pass them to uv instead of treating > as redirection ( astral-sh/uv#23479 ) Install uv 0.13.12 Install prebuilt binaries via shell script curl --proto ' =https ' --tlsv1.2 -LsSf https://releases.astral.",
-      "source": "uv releases",
-      "category": "Python"
-    },
-    {
-      "title": "0.13.11",
-      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.11",
-      "published": "2026-12-01T18:57:58Z",
-      "preview": "Release Notes Released on 2026-12-01. Preview features Require preview features recorded in uv.lock to be enabled before using its resolution, including with --frozen ( astral-sh/uv#23382 ) Allow uv check to select ty 1.x by default when no version is locked or requested ( astral-sh/uv#23482 ) Accept PEP 825 wheel variant dependency markers without applying variant-aware evaluation ( astral-sh/uv#23374 ) Bug fixes Select credentials from the most specific matching URL path prefix ( astral-sh/uv#23456 ) Preserve full versions when normalizing wildcard requirements that omit the dot before * ( a",
       "source": "uv releases",
       "category": "Python"
     }
