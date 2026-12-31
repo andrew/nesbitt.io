@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31T21:22:29Z",
-  "cutoff": "2026-12-01T21:22:22Z",
+  "generated": "2026-12-31T23:22:32Z",
+  "cutoff": "2026-12-01T23:22:27Z",
   "feed_count": 103,
-  "item_count": 235,
+  "item_count": 234,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.60.7",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.7",
+      "published": "2026-12-31T22:48:17Z",
+      "preview": "45.60.7 (2026-12-31) Miscellaneous Chores deps: update jdx/arbitre action to v3.3.0 (main) ( #49363 ) ( 11cc7e4 ) Build System deps: update dependency croner to v11.2.1 (main) ( #49366 ) ( fa257bd )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "8.3.0.28",
       "url": "https://github.com/NuGet/NuGet.Client/releases/tag/8.3.0.28",
@@ -227,14 +235,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.59.0",
       "published": "2026-12-29T21:28:03Z",
       "preview": "45.59.0 (2026-12-29) Features nuget: support custom lock file locations ( #48838 ) ( 9f86a67 )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.58.2",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.58.2",
-      "published": "2026-12-29T20:50:08Z",
-      "preview": "45.58.2 (2026-12-29) Build System deps: update dependency re2 to v1.27.3 (main) ( #49322 ) ( a1e591c )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -1893,14 +1893,6 @@
       "preview": "This release installs command-line tools such as jq and the GitHub CLI from their publishers' releases. It also adds separate supportedArchitectures lists for lockfile coverage and local downloads, and adds sideEffectsCache.key for builds that target other runtimes. The release carries security...",
       "source": "pnpm Blog",
       "category": "JavaScript"
-    },
-    {
-      "title": "0.13.12",
-      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
-      "published": "2026-12-01T22:25:48Z",
-      "preview": "Release Notes Released on 2026-12-01. Python Update the latest managed CPython 3.11 through 3.16 builds to include OpenSSL 3.5.10 ( astral-sh/uv#23494 ) Preview features Warn when version-scoped overrides or exclusions target dynamic local packages, and reject them with reject-dynamic-version-exact enabled ( astral-sh/uv#23380 ) Documentation Quote version specifiers in shell commands so shells pass them to uv instead of treating > as redirection ( astral-sh/uv#23479 ) Install uv 0.13.12 Install prebuilt binaries via shell script curl --proto ' =https ' --tlsv1.2 -LsSf https://releases.astral.",
-      "source": "uv releases",
-      "category": "Python"
     }
   ]
 }
