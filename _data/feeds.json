@@ -1,8 +1,8 @@
 {
-  "generated": "2027-01-01T07:23:42Z",
-  "cutoff": "2026-12-02T07:23:37Z",
+  "generated": "2027-01-01T08:25:15Z",
+  "cutoff": "2026-12-02T08:25:09Z",
   "feed_count": 103,
-  "item_count": 231,
+  "item_count": 230,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.61.0",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.61.0",
+      "published": "2027-01-01T07:46:06Z",
+      "preview": "45.61.0 (2027-01-01) Features deps: update renovate-base-image to v14.28.0 (main) ( #49371 ) ( 2cf6d76 )",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "45.60.9",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.9",
@@ -219,14 +227,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.1",
       "published": "2026-12-30T14:32:45Z",
       "preview": "45.60.1 (2026-12-30) Miscellaneous Chores deps: update dependency tar to v8.2.1 [security] (main) ( #49329 ) ( 56b10e7 ) deps: update dependency tar to v8.2.2 [security] (main) ( #49332 ) ( d20d23f ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.69 (main) ( #49333 ) ( 340fb9e ) Build System deps: update dependency markdown-it to v15.2.1 (main) ( #49336 ) ( a0df8ac ) deps: update dependency node-html-parser to v9.0.23 (main) ( #49337 ) ( 52bc72a )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.60.0",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.0",
-      "published": "2026-12-30T02:46:45Z",
-      "preview": "45.60.0 (2026-12-30) Features deps: update renovate-base-image to v14.27.0 (main) ( #49327 ) ( a58b811 ) Miscellaneous Chores deps: update zizmor (main) ( #49325 ) ( c9bb398 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
@@ -1861,14 +1861,6 @@
       "preview": "What's Changed Test casks in taps created by brew tap-new by @MikeMcQuaid in #24844 Fix the recurring expense link for maintainers by @MikeMcQuaid in #24855 command_path: print paths only when all found by @hyuraku in #24854 analytics: batch install reports after download by @iMichka in #24561 cask: stop reinstalling current self-updating casks by @HaraldNordgren in #24853 brew.rb: exit 141 when piped output is closed early by @krehel in #24852 os/mac/hardware/cpu: add M6 by @fxcoudert in #24857 Require descriptions in homebrew/cask by @MikeMcQuaid in #24851 Stabilise the launchctl uninstall s",
       "source": "Homebrew releases",
       "category": "System"
-    },
-    {
-      "title": "v0.52.0",
-      "url": "https://github.com/obi1kenobi/cargo-semver-checks/releases/tag/v0.52.0",
-      "published": "2026-12-02T07:35:49Z",
-      "preview": "In this release 20 new lints! Seven check for breaking changes by default, and thirteen are opt-in checks for API additions. One older lint has been retired, bringing the total to 279. 51 existing lints received fixes to avoid false-positives and cover more cases , covering methods, associated constants, enums, traits, and derives. Support for checking procedural macro crates, both in workspaces and when selected with --package . Windows ARM64 users can now install a native binary with cargo binstall cargo-semver-checks . ✨ This adorable animation was made by @dekirisu ✨ This release requires ",
-      "source": "cargo-semver-checks releases",
-      "category": "Rust"
     }
   ]
 }
