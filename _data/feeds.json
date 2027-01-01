@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31T23:22:32Z",
-  "cutoff": "2026-12-01T23:22:27Z",
+  "generated": "2027-01-01T00:43:37Z",
+  "cutoff": "2026-12-02T00:43:31Z",
   "feed_count": 103,
-  "item_count": 234,
+  "item_count": 233,
   "categories": [
     ".NET",
     "C/C++",
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "cabal-head",
+      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
+      "published": "2026-12-31T23:33:31Z",
+      "preview": "No release body provided.",
+      "source": "Cabal releases",
+      "category": "Registries"
+    },
     {
       "title": "45.60.7",
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.7",
@@ -141,14 +149,6 @@
       "preview": "45.60.5 (2026-12-31) Bug Fixes deps: update renovate-base-image to v14.27.6 (main) ( #49356 ) ( 7415fee ) Miscellaneous Chores deps: update dependency vite to v8.4.6 (main) ( #49354 ) ( 613ae14 ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.72 (main) ( #49355 ) ( 8c83c22 )",
       "source": "Renovate releases",
       "category": "Infrastructure"
-    },
-    {
-      "title": "cabal-head",
-      "url": "https://github.com/haskell/cabal/releases/tag/cabal-head",
-      "published": "2026-12-31T06:14:43Z",
-      "preview": "No release body provided.",
-      "source": "Cabal releases",
-      "category": "Registries"
     },
     {
       "title": "45.60.4",
@@ -1885,14 +1885,6 @@
       "preview": "In this release C-ABI variadic functions are new in Rust 1.99, and this is the first time a new language feature has had immediate SemVer linting support in the corresponding cargo-semver-checks release 🎉 Six new lints for variadic functions: function_no_longer_variadic function_now_variadic inherent_method_no_longer_variadic inherent_method_now_variadic trait_method_no_longer_variadic trait_method_now_variadic Bugfix in inherent_method_now_doc_hidden when multiple impl blocks for the same type have the same method name Support for symlinks inside git repos used by the --baseline-rev flag Than",
       "source": "cargo-semver-checks releases",
       "category": "Rust"
-    },
-    {
-      "title": "pnpm 12.26.0",
-      "url": "https://pnpm.io/blog/releases/12.26.0",
-      "published": "2026-12-02T00:00:00Z",
-      "preview": "This release installs command-line tools such as jq and the GitHub CLI from their publishers' releases. It also adds separate supportedArchitectures lists for lockfile coverage and local downloads, and adds sideEffectsCache.key for builds that target other runtimes. The release carries security...",
-      "source": "pnpm Blog",
-      "category": "JavaScript"
     }
   ]
 }
