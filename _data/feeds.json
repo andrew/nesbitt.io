@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T03:24:29Z",
-  "cutoff": "2026-12-03T03:24:25Z",
+  "generated": "2027-01-02T05:22:55Z",
+  "cutoff": "2026-12-03T05:22:49Z",
   "feed_count": 103,
   "item_count": 228,
   "categories": [
@@ -22,6 +22,14 @@
     "System"
   ],
   "items": [
+    {
+      "title": "45.61.1",
+      "url": "https://github.com/renovatebot/renovate/releases/tag/45.61.1",
+      "published": "2027-01-02T04:43:41Z",
+      "preview": "45.61.1 (2027-01-02) Bug Fixes deps: update renovate-base-image to v14.28.1 (main) ( #49382 ) ( afac2d0 ) Miscellaneous Chores deps: update cbrgm/pr-size-labeler-action action to v1.4.3 (main) ( #49372 ) ( 6b01abe ) deps: update dependency katex@>=0.11.0 <0.18.2 to v0.19.2 (main) ( #49376 ) ( 97fba23 ) deps: update dependency re2js@>=2.2.0 <2.8.7 to v2.13.1 (main) ( #49378 ) ( 6f57efc ) deps: update dependency vale to v3.34.0 (main) ( #49377 ) ( a9be85f ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.74 (main) ( #49380 ) ( ecb78bb ) deps: update jdx/mise-action action to ",
+      "source": "Renovate releases",
+      "category": "Infrastructure"
+    },
     {
       "title": "v2027.1.0: Bootstrap for Windows and faster Nix flake shells",
       "url": "https://github.com/jdx/mise/releases/tag/v2027.1.0",
@@ -219,14 +227,6 @@
       "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.2",
       "published": "2026-12-30T15:56:25Z",
       "preview": "45.60.2 (2026-12-30) Bug Fixes deps: update renovate-base-image to v14.27.4 (main) ( #49340 ) ( 5220122 ) Miscellaneous Chores deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.70 (main) ( #49339 ) ( 9f6bc3d )",
-      "source": "Renovate releases",
-      "category": "Infrastructure"
-    },
-    {
-      "title": "45.60.1",
-      "url": "https://github.com/renovatebot/renovate/releases/tag/45.60.1",
-      "published": "2026-12-30T14:32:45Z",
-      "preview": "45.60.1 (2026-12-30) Miscellaneous Chores deps: update dependency tar to v8.2.1 [security] (main) ( #49329 ) ( 56b10e7 ) deps: update dependency tar to v8.2.2 [security] (main) ( #49332 ) ( d20d23f ) deps: update ghcr.io/containerbase/devcontainer docker tag to v15.1.69 (main) ( #49333 ) ( 340fb9e ) Build System deps: update dependency markdown-it to v15.2.1 (main) ( #49336 ) ( a0df8ac ) deps: update dependency node-html-parser to v9.0.23 (main) ( #49337 ) ( 52bc72a )",
       "source": "Renovate releases",
       "category": "Infrastructure"
     },
