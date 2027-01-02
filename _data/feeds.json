@@ -1,8 +1,8 @@
 {
-  "generated": "2027-01-02T11:22:05Z",
-  "cutoff": "2026-12-03T11:21:59Z",
+  "generated": "2027-01-02T13:22:34Z",
+  "cutoff": "2026-12-03T13:22:29Z",
   "feed_count": 103,
-  "item_count": 227,
+  "item_count": 226,
   "categories": [
     ".NET",
     "C/C++",
@@ -1829,14 +1829,6 @@
       "preview": "Update translations from weblate tests: Add localhost SAN to HTTPS test certificates check-upgrade: Report packages that replace an installed package Port dnf5daemon-server unit tests to behave integration suite argument_parser: fix aliases of aliases Bump libpkgmanifest dependency dnf5daemon-server: Apply repo_ids option in rpm distro_sync repo-gpgcheck.feature: test downloading and importing changed repo key ci-dnf-stack: repo signing step: automatically answer yes to prompts cmake: Don't hardcode /etc in bash completion fallback dir repoquery --queryformat: interpret \\t dnf5daemon-server: R",
       "source": "DNF5 releases",
       "category": "System"
-    },
-    {
-      "title": "0.19.4-beta",
-      "url": "https://github.com/elm/compiler/releases/tag/0.19.4",
-      "published": "2026-12-03T12:32:21Z",
-      "preview": "Please give the binaries a try and let me know how it goes! It should work just like any other 0.19.x release, but faster and with better error messages. The main changes are: Improved type inference code, especially around record types. I figured out how to preserve field order information through inference in more cases, and the error messages for record field mismatches should be better overall. Compiling my 850k line test application has gone from 2.840 seconds with 0.19.1 to 1.890 seconds with 0.19.4! I am very glad the techniques I learned with the Acadia compiler are working, and I have",
-      "source": "Elm releases",
-      "category": "Registries"
     }
   ]
 }
