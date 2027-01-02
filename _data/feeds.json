@@ -1,8 +1,8 @@
 {
-  "generated": "2027-01-01T20:22:25Z",
-  "cutoff": "2026-12-02T20:22:20Z",
+  "generated": "2027-01-02T01:22:44Z",
+  "cutoff": "2026-12-03T01:22:28Z",
   "feed_count": 103,
-  "item_count": 229,
+  "item_count": 228,
   "categories": [
     ".NET",
     "C/C++",
@@ -23,10 +23,10 @@
   ],
   "items": [
     {
-      "title": "v2027.1.0",
+      "title": "v2027.1.0: Bootstrap for Windows and faster Nix flake shells",
       "url": "https://github.com/jdx/mise/releases/tag/v2027.1.0",
-      "published": "2027-01-01T18:33:27Z",
-      "preview": "(bootstrap) keep a Mac awake while bootstrap remote sets it up …",
+      "published": "2027-01-02T01:21:52Z",
+      "preview": "mise bootstrap can now set up a Windows machine's files, services, accounts, firewall rules, computer name and time zone, and can show you another repository's setup before running it. Flake shells rebuild far less and show progress. Several commands now fail where they used to continue silently; see Breaking Changes before upgrading. Highlights Bootstrap: most system sections now work on Windows, --from --review asks before running a repository's setup, and packages outdated lists available updates. Nix (experimental): finished builds and shells are reused, larger flakes and public Go modules",
       "source": "mise releases",
       "category": "Multi-language"
     },
@@ -1741,14 +1741,6 @@
       "preview": "Release Notes Released on 2026-12-04. Enhancements Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv#23504 ) Accept wasm32-pyemscripten_2025_0 as an alias for the Pyodide 2025 target triple ( astral-sh/uv#23505 ) Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ( astral-sh/uv#23484 ) Preview features Allow proxy-for to select an upstream index by URL instead of requiring a named index ( astral-sh/uv#23449 ) Allow the default index to be a proxy while retaining upstream URLs in uv.lock ( astral-sh/uv#23490 ) Configure proxy indexes with en",
       "source": "uv releases",
       "category": "Python"
-    },
-    {
-      "title": "3.3.9",
-      "url": "https://salsa.debian.org/apt-team/apt/-/tags/3.3.9",
-      "published": "2026-12-04T14:05:56Z",
-      "preview": "apt Debian release 3.3.9",
-      "source": "APT releases",
-      "category": "System"
     },
     {
       "title": "v0.86.0",
