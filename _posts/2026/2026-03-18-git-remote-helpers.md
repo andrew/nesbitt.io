@@ -45,6 +45,7 @@ Git ships with remote helpers for its standard network transports, and they foll
 - [**git-remote-s3**](https://github.com/awslabs/git-remote-s3) from AWS Labs uses S3 as a serverless git server with LFS support. Written in Rust. There are several other S3-backed helpers floating around but this is the most complete.
 - [**git-remote-codecommit**](https://github.com/aws/git-remote-codecommit) provides authenticated access to AWS CodeCommit repositories without needing to configure SSH keys or manage HTTPS credentials manually.
 - [**git-remote-rclone**](https://github.com/datalad/git-remote-rclone) pushes and fetches through [rclone](https://rclone.org/), so it gets rclone's 70+ cloud storage providers for free: Google Drive, Azure Blob Storage, Backblaze B2, and the rest.
+- [**git-remote-syncfolder**](https://github.com/git-remote-syncfolder/git-remote-syncfolder) uses a synced folder (Syncthing, Dropbox, iCloud, OneDrive, ...) as a remote. You can push offline and sync later; unlike in a bare repository, concurrent pushes are kept as conflict branches.
 
 ### Encryption
 
